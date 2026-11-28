@@ -1,7 +1,7 @@
 {
   "season": "2026/27",
   "source": "J.League Data Site",
-  "generated_at": "2026-11-28T17:37:08.974Z",
+  "generated_at": "2026-11-28T23:43:21.826Z",
   "teams": [
     {
       "team_id": "j90-b41dbc5583c2",
@@ -5044,5 +5044,5 @@
       }
     }
   ],
-  "dataset_id": "64771fa72d6b002a2004d2718d4568a59d8b7e55c3f380955d82ecb9ea93ae2a"
+  "dataset_id": "cd5f3dcb884bf0949f1868aa5c2d701bec68e2e95d0201cf57bc751de619966e"
 }

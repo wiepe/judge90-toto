@@ -4,9 +4,9 @@
   "product_id": "01",
   "sales_open_at": "2026-11-28T08:00:00+09:00",
   "sales_close_at": "2026-12-05T12:50:00+09:00",
-  "source_fetched_at": "2026-11-28T17:37:10.525Z",
-  "source_digest": "b316581c39982aebeb1a53fe308091d44df6dbcb3666442a5678d3e764728191",
-  "updated_at": "2026-11-28T17:37:32.238Z",
+  "source_fetched_at": "2026-11-28T23:43:23.574Z",
+  "source_digest": "54254023115b88dfedc406e41365fdcc76c8852b12a8b98184b7a33ee66d6d28",
+  "updated_at": "2026-11-28T23:43:47.193Z",
   "model": {
     "data_usage": {
       "season_results": true,
@@ -683,5 +683,5 @@
       }
     }
   ],
-  "dataset_id": "64771fa72d6b002a2004d2718d4568a59d8b7e55c3f380955d82ecb9ea93ae2a"
+  "dataset_id": "cd5f3dcb884bf0949f1868aa5c2d701bec68e2e95d0201cf57bc751de619966e"
 }
