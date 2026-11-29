@@ -1,12 +1,12 @@
 {
   "season": "2026/27",
-  "fetched_at": "2026-11-29T07:36:01.282Z",
+  "fetched_at": "2026-11-29T17:56:05.452Z",
   "leagues": [
     {
       "league": "J1",
       "source": "J.League Data Site",
       "source_url": "https://data.j-league.or.jp/SFMS01/search?competition_frame_ids=1&competition_ids=725&competition_years=2026",
-      "fetched_at": "2026-11-29T07:35:59.478Z",
+      "fetched_at": "2026-11-29T17:56:03.681Z",
       "matches": [
         {
           "season": "2026/27",
@@ -2145,9 +2145,9 @@
           "competition": "Ｊ１",
           "section": "第１７節第２日",
           "date": "2026-11-29",
-          "kickoff": "15:00",
+          "kickoff": "15:03",
           "home": "川崎Ｆ",
-          "score": null,
+          "score": "1-2",
           "away": "Ｇ大阪",
           "stadium": "Ｕ等々力",
           "home_team_id": "j90-2a7000ee7b92",
@@ -2158,9 +2158,9 @@
           "competition": "Ｊ１",
           "section": "第１７節第２日",
           "date": "2026-11-29",
-          "kickoff": "15:00",
+          "kickoff": "15:03",
           "home": "名古屋",
-          "score": null,
+          "score": "1-0",
           "away": "福岡",
           "stadium": "豊田ス",
           "home_team_id": "j90-7bb283a4ef4d",
@@ -2171,9 +2171,9 @@
           "competition": "Ｊ１",
           "section": "第１７節第２日",
           "date": "2026-11-29",
-          "kickoff": "16:00",
+          "kickoff": "16:03",
           "home": "町田",
-          "score": null,
+          "score": "4-1",
           "away": "東京Ｖ",
           "stadium": "Ｇスタ",
           "home_team_id": "j90-4529f8c8c42d",
@@ -4954,7 +4954,7 @@
       "league": "J2",
       "source": "J.League Data Site",
       "source_url": "https://data.j-league.or.jp/SFMS01/search?competition_frame_ids=2&competition_ids=727&competition_years=2026",
-      "fetched_at": "2026-11-29T07:36:00.861Z",
+      "fetched_at": "2026-11-29T17:56:05.120Z",
       "matches": [
         {
           "season": "2026/27",
@@ -7457,19 +7457,6 @@
           "competition": "Ｊ２",
           "section": "第２０節第２日",
           "date": "2026-11-29",
-          "kickoff": "14:00",
-          "home": "新潟",
-          "score": null,
-          "away": "甲府",
-          "stadium": "デンカＳ",
-          "home_team_id": "j90-868735a6181c",
-          "away_team_id": "j90-a9b9e23c515e"
-        },
-        {
-          "season": "2026/27",
-          "competition": "Ｊ２",
-          "section": "第２０節第２日",
-          "date": "2026-11-29",
           "kickoff": "14:03",
           "home": "秋田",
           "score": "1-1",
@@ -7490,6 +7477,19 @@
           "stadium": "ヤマハ",
           "home_team_id": "j90-11c847315297",
           "away_team_id": "j90-fa3fa5c01cc5"
+        },
+        {
+          "season": "2026/27",
+          "competition": "Ｊ２",
+          "section": "第２０節第２日",
+          "date": "2026-11-29",
+          "kickoff": "14:03",
+          "home": "新潟",
+          "score": "5-3",
+          "away": "甲府",
+          "stadium": "デンカＳ",
+          "home_team_id": "j90-868735a6181c",
+          "away_team_id": "j90-a9b9e23c515e"
         },
         {
           "season": "2026/27",
@@ -7548,9 +7548,9 @@
           "competition": "Ｊ２",
           "section": "第２０節第２日",
           "date": "2026-11-29",
-          "kickoff": "15:00",
+          "kickoff": "15:03",
           "home": "いわき",
-          "score": null,
+          "score": "3-1",
           "away": "札幌",
           "stadium": "ハワスタ",
           "home_team_id": "j90-9b1ebad8c178",
@@ -9902,7 +9902,7 @@
       "league": "J3",
       "source": "J.League Data Site",
       "source_url": "https://data.j-league.or.jp/SFMS01/search?competition_frame_ids=3&competition_ids=730&competition_years=2026",
-      "fetched_at": "2026-11-29T07:36:01.282Z",
+      "fetched_at": "2026-11-29T17:56:05.452Z",
       "matches": [
         {
           "season": "2026/27",
@@ -12405,19 +12405,6 @@
           "competition": "Ｊ３",
           "section": "第２０節第２日",
           "date": "2026-11-29",
-          "kickoff": "14:00",
-          "home": "滋賀",
-          "score": null,
-          "away": "愛媛",
-          "stadium": "ハトスタ",
-          "home_team_id": "j90-d3658c904709",
-          "away_team_id": "j90-809c7d83805f"
-        },
-        {
-          "season": "2026/27",
-          "competition": "Ｊ３",
-          "section": "第２０節第２日",
-          "date": "2026-11-29",
           "kickoff": "14:03",
           "home": "福島",
           "score": "0-0",
@@ -12451,6 +12438,19 @@
           "stadium": "カンセキ",
           "home_team_id": "j90-8bbce0db37b2",
           "away_team_id": "j90-95bedd0573c6"
+        },
+        {
+          "season": "2026/27",
+          "competition": "Ｊ３",
+          "section": "第２０節第２日",
+          "date": "2026-11-29",
+          "kickoff": "14:03",
+          "home": "滋賀",
+          "score": "3-1",
+          "away": "愛媛",
+          "stadium": "ハトスタ",
+          "home_team_id": "j90-d3658c904709",
+          "away_team_id": "j90-809c7d83805f"
         },
         {
           "season": "2026/27",
@@ -12496,9 +12496,9 @@
           "competition": "Ｊ３",
           "section": "第２０節第２日",
           "date": "2026-11-29",
-          "kickoff": "15:00",
+          "kickoff": "15:03",
           "home": "琉球",
-          "score": null,
+          "score": "1-2",
           "away": "山口",
           "stadium": "沖縄県陸",
           "home_team_id": "j90-c0cf4d6ddb8a",
@@ -14847,5 +14847,5 @@
       ]
     }
   ],
-  "dataset_id": "d32a7a2edb0579ae0753426e5e0755acdb850d09c079c4e4c5b23e0815b4cd97"
+  "dataset_id": "f87cb4f4019e218abbeda565148635041ae82cfb6e754d95b10eade58362151d"
 }

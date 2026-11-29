@@ -4,9 +4,9 @@
   "product_id": "01",
   "sales_open_at": "2026-11-28T08:00:00+09:00",
   "sales_close_at": "2026-12-05T12:50:00+09:00",
-  "source_fetched_at": "2026-11-29T07:36:03.091Z",
-  "source_digest": "a7c3bacc2c943a91c86638c8f2fddd91aeeab8842d291a5a2eece21cdb639eef",
-  "updated_at": "2026-11-29T07:36:26.329Z",
+  "source_fetched_at": "2026-11-29T17:56:07.528Z",
+  "source_digest": "0358277cddd3d8e8717487499e4008511eb4e085cebd6732a408e053b4f9bdad",
+  "updated_at": "2026-11-29T17:56:32.078Z",
   "model": {
     "data_usage": {
       "season_results": true,
@@ -86,13 +86,13 @@
       "league": "J1",
       "prediction": "1",
       "probabilities": {
-        "0": 0.29,
-        "1": 0.405,
-        "2": 0.305
+        "0": 0.295,
+        "1": 0.388,
+        "2": 0.317
       },
-      "confidence": 18,
+      "confidence": 13,
       "uncertainty": {
-        "level": "MEDIUM",
+        "level": "HIGH",
         "reasons": [
           "両チームの総合評価が近い",
           "ホーム側の開催地成績が優位",
@@ -138,11 +138,11 @@
       "league": "J1",
       "prediction": "2",
       "probabilities": {
-        "0": 0.291,
-        "1": 0.308,
-        "2": 0.402
+        "0": 0.284,
+        "1": 0.294,
+        "2": 0.423
       },
-      "confidence": 17,
+      "confidence": 23,
       "uncertainty": {
         "level": "MEDIUM",
         "reasons": [
@@ -342,13 +342,13 @@
       "league": "J1",
       "prediction": "2",
       "probabilities": {
-        "0": 0.275,
-        "1": 0.275,
-        "2": 0.45
+        "0": 0.279,
+        "1": 0.284,
+        "2": 0.437
       },
-      "confidence": 32,
+      "confidence": 28,
       "uncertainty": {
-        "level": "LOW",
+        "level": "MEDIUM",
         "reasons": [
           "アウェイ側の直近フォームが優位",
           "H2H直近5戦はアウェイ側が優勢（2-0-3）"
@@ -393,8 +393,8 @@
       "prediction": "1",
       "probabilities": {
         "0": 0.23,
-        "1": 0.625,
-        "2": 0.145
+        "1": 0.627,
+        "2": 0.143
       },
       "confidence": 71,
       "uncertainty": {
@@ -443,11 +443,11 @@
       "league": "J1",
       "prediction": "1",
       "probabilities": {
-        "0": 0.271,
-        "1": 0.463,
-        "2": 0.266
+        "0": 0.267,
+        "1": 0.475,
+        "2": 0.258
       },
-      "confidence": 35,
+      "confidence": 38,
       "uncertainty": {
         "level": "LOW",
         "reasons": [
@@ -491,23 +491,23 @@
       "home": "札幌",
       "away": "新潟",
       "league": "J2",
-      "prediction": "1",
+      "prediction": "2",
       "probabilities": {
-        "0": 0.308,
-        "1": 0.352,
-        "2": 0.341
+        "0": 0.303,
+        "1": 0.331,
+        "2": 0.367
       },
       "confidence": 10,
       "uncertainty": {
         "level": "HIGH",
         "reasons": [
-          "両チームの総合評価が近い",
+          "アウェイ側の直近フォームが優位",
           "H2H直近5戦はアウェイ側が優勢（0-2-3）"
         ]
       },
       "signals": {
         "season_strength": "新潟",
-        "momentum": "札幌",
+        "momentum": "新潟",
         "home_advantage": "札幌",
         "h2h": {
           "available": true,
@@ -681,5 +681,5 @@
       }
     }
   ],
-  "dataset_id": "d32a7a2edb0579ae0753426e5e0755acdb850d09c079c4e4c5b23e0815b4cd97"
+  "dataset_id": "f87cb4f4019e218abbeda565148635041ae82cfb6e754d95b10eade58362151d"
 }
