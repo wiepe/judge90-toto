@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T23:43:47.152Z",
+  "fetched_at": "2026-11-29T07:36:26.281Z",
   "source": "Open-Meteo",
   "note": "Weather is currently recorded as an environment signal. It does not directly modify prediction probabilities yet.",
   "available": "0/13",
@@ -190,7 +190,7 @@
       "reason": "coordinates_not_found"
     }
   ],
-  "dataset_id": "cd5f3dcb884bf0949f1868aa5c2d701bec68e2e95d0201cf57bc751de619966e",
+  "dataset_id": "d32a7a2edb0579ae0753426e5e0755acdb850d09c079c4e4c5b23e0815b4cd97",
   "round_id": "1676",
   "product": "toto",
   "product_id": "01",
