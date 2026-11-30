@@ -1,12 +1,12 @@
 {
   "season": "2026/27",
-  "fetched_at": "2026-11-30T00:26:27.104Z",
+  "fetched_at": "2026-11-30T10:38:50.304Z",
   "leagues": [
     {
       "league": "J1",
       "source": "J.League Data Site",
       "source_url": "https://data.j-league.or.jp/SFMS01/search?competition_frame_ids=1&competition_ids=725&competition_years=2026",
-      "fetched_at": "2026-11-30T00:26:25.689Z",
+      "fetched_at": "2026-11-30T10:38:49.147Z",
       "matches": [
         {
           "season": "2026/27",
@@ -2717,13 +2717,26 @@
           "competition": "Ｊ１",
           "section": "第２１節第２日",
           "date": "2027-02-14",
-          "kickoff": "",
+          "kickoff": "14:00",
           "home": "東京Ｖ",
           "score": null,
           "away": "浦和",
           "stadium": "MUFG国立",
           "home_team_id": "j90-8090a2dd36c6",
           "away_team_id": "j90-b1da38d84f72"
+        },
+        {
+          "season": "2026/27",
+          "competition": "Ｊ１",
+          "section": "第２２節第１日",
+          "date": "2027-02-20",
+          "kickoff": "15:00",
+          "home": "FC東京",
+          "score": null,
+          "away": "長崎",
+          "stadium": "MUFG国立",
+          "home_team_id": "j90-3700e53a6baa",
+          "away_team_id": "j90-2c90fecc4a9d"
         },
         {
           "season": "2026/27",
@@ -2763,19 +2776,6 @@
           "stadium": "フクアリ",
           "home_team_id": "j90-40ab7fc1a5a5",
           "away_team_id": "j90-2a7000ee7b92"
-        },
-        {
-          "season": "2026/27",
-          "competition": "Ｊ１",
-          "section": "第２２節第１日",
-          "date": "2027-02-20",
-          "kickoff": "",
-          "home": "FC東京",
-          "score": null,
-          "away": "長崎",
-          "stadium": "MUFG国立",
-          "home_team_id": "j90-3700e53a6baa",
-          "away_team_id": "j90-2c90fecc4a9d"
         },
         {
           "season": "2026/27",
@@ -2860,6 +2860,19 @@
           "competition": "Ｊ１",
           "section": "第２３節第１日",
           "date": "2027-02-27",
+          "kickoff": "13:55",
+          "home": "川崎Ｆ",
+          "score": null,
+          "away": "町田",
+          "stadium": "MUFG国立",
+          "home_team_id": "j90-2a7000ee7b92",
+          "away_team_id": "j90-4529f8c8c42d"
+        },
+        {
+          "season": "2026/27",
+          "competition": "Ｊ１",
+          "section": "第２３節第１日",
+          "date": "2027-02-27",
           "kickoff": "",
           "home": "水戸",
           "score": null,
@@ -2880,19 +2893,6 @@
           "stadium": "フクアリ",
           "home_team_id": "j90-40ab7fc1a5a5",
           "away_team_id": "j90-3700e53a6baa"
-        },
-        {
-          "season": "2026/27",
-          "competition": "Ｊ１",
-          "section": "第２３節第１日",
-          "date": "2027-02-27",
-          "kickoff": "",
-          "home": "川崎Ｆ",
-          "score": null,
-          "away": "町田",
-          "stadium": "MUFG国立",
-          "home_team_id": "j90-2a7000ee7b92",
-          "away_team_id": "j90-4529f8c8c42d"
         },
         {
           "season": "2026/27",
@@ -2990,13 +2990,13 @@
           "competition": "Ｊ１",
           "section": "第２４節第１日",
           "date": "2027-03-06",
-          "kickoff": "",
-          "home": "鹿島",
+          "kickoff": "15:00",
+          "home": "東京Ｖ",
           "score": null,
-          "away": "千葉",
-          "stadium": "メルスタ",
-          "home_team_id": "j90-9f1667f3fd94",
-          "away_team_id": "j90-40ab7fc1a5a5"
+          "away": "横浜FM",
+          "stadium": "MUFG国立",
+          "home_team_id": "j90-8090a2dd36c6",
+          "away_team_id": "j90-b41dbc5583c2"
         },
         {
           "season": "2026/27",
@@ -3004,12 +3004,12 @@
           "section": "第２４節第１日",
           "date": "2027-03-06",
           "kickoff": "",
-          "home": "東京Ｖ",
+          "home": "鹿島",
           "score": null,
-          "away": "横浜FM",
-          "stadium": "MUFG国立",
-          "home_team_id": "j90-8090a2dd36c6",
-          "away_team_id": "j90-b41dbc5583c2"
+          "away": "千葉",
+          "stadium": "メルスタ",
+          "home_team_id": "j90-9f1667f3fd94",
+          "away_team_id": "j90-40ab7fc1a5a5"
         },
         {
           "season": "2026/27",
@@ -3367,7 +3367,7 @@
           "competition": "Ｊ１",
           "section": "第２６節第２日",
           "date": "2027-03-14",
-          "kickoff": "",
+          "kickoff": "14:00",
           "home": "千葉",
           "score": null,
           "away": "浦和",
@@ -3497,7 +3497,7 @@
           "competition": "Ｊ１",
           "section": "第２７節第２日",
           "date": "2027-03-21",
-          "kickoff": "",
+          "kickoff": "18:00",
           "home": "清水",
           "score": null,
           "away": "鹿島",
@@ -4563,6 +4563,19 @@
           "competition": "Ｊ１",
           "section": "第３６節第１日",
           "date": "2027-05-22",
+          "kickoff": "14:00",
+          "home": "福岡",
+          "score": null,
+          "away": "鹿島",
+          "stadium": "MUFG国立",
+          "home_team_id": "j90-3cbf98a10e3e",
+          "away_team_id": "j90-9f1667f3fd94"
+        },
+        {
+          "season": "2026/27",
+          "competition": "Ｊ１",
+          "section": "第３６節第１日",
+          "date": "2027-05-22",
           "kickoff": "",
           "home": "水戸",
           "score": null,
@@ -4674,19 +4687,6 @@
           "stadium": "Ｅピース",
           "home_team_id": "j90-c735c704d4d5",
           "away_team_id": "j90-b5e1e720fe06"
-        },
-        {
-          "season": "2026/27",
-          "competition": "Ｊ１",
-          "section": "第３６節第１日",
-          "date": "2027-05-22",
-          "kickoff": "",
-          "home": "福岡",
-          "score": null,
-          "away": "鹿島",
-          "stadium": "ベススタ",
-          "home_team_id": "j90-3cbf98a10e3e",
-          "away_team_id": "j90-9f1667f3fd94"
         },
         {
           "season": "2026/27",
@@ -4954,7 +4954,7 @@
       "league": "J2",
       "source": "J.League Data Site",
       "source_url": "https://data.j-league.or.jp/SFMS01/search?competition_frame_ids=2&competition_ids=727&competition_years=2026",
-      "fetched_at": "2026-11-30T00:26:26.721Z",
+      "fetched_at": "2026-11-30T10:38:50.066Z",
       "matches": [
         {
           "season": "2026/27",
@@ -9902,7 +9902,7 @@
       "league": "J3",
       "source": "J.League Data Site",
       "source_url": "https://data.j-league.or.jp/SFMS01/search?competition_frame_ids=3&competition_ids=730&competition_years=2026",
-      "fetched_at": "2026-11-30T00:26:27.104Z",
+      "fetched_at": "2026-11-30T10:38:50.304Z",
       "matches": [
         {
           "season": "2026/27",
@@ -12899,7 +12899,7 @@
           "competition": "Ｊ３",
           "section": "第２４節第１日",
           "date": "2027-02-27",
-          "kickoff": "",
+          "kickoff": "18:30",
           "home": "福島",
           "score": null,
           "away": "金沢",
@@ -14847,5 +14847,5 @@
       ]
     }
   ],
-  "dataset_id": "d3f5e5aef317c7db4c0d54c6a89e7027784ad1f04d9ca3675b0d0ae943ef8a36"
+  "dataset_id": "0627df7d981d37d7f2c47668efdcf4080c3d9df6e5483398ca146888e90fb612"
 }
