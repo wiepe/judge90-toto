@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "generated_at": "2026-11-30T23:44:32.593Z",
+  "generated_at": "2026-12-01T05:51:35.089Z",
   "source": "J.League Data Site",
   "historical_range": "2004-2026",
   "matches": [
@@ -447,5 +447,5 @@
       }
     }
   ],
-  "dataset_id": "a95306fe7eb873a0fa4d3f23bbe16e397ba8785d85c490fb86835ed5a7d57d77"
+  "dataset_id": "f3a3931e6c1e7663665f39dabac06fda2baf1de9f5e0c8efb641f576ff504be0"
 }
