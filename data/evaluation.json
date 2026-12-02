@@ -9,7 +9,7 @@
       "snapshot_id": "d11e190e4a9b4865ce47b9fc77e26745ee7b4cd48190bcf084cd92e9cd0b3e16"
     }
   ],
-  "checked_at": "2026-12-02T02:47:52.664Z",
+  "checked_at": "2026-12-02T15:48:07.781Z",
   "scope": "Verified Pages delivery before sales close and kickoff; unique fixtures, latest eligible round snapshot",
   "logloss_floor": 1e-15,
   "overall": {
@@ -5392,7 +5392,7 @@
     }
   ],
   "diagnostics": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "long_term": {
       "calibration": {
         "by_outcome": {
@@ -5558,52 +5558,52 @@
               {
                 "lower": 0.2,
                 "upper": 0.3,
-                "n": 51,
-                "mean_probability": 0.2749898210682524,
-                "observed_rate": 0.21568627450980393
+                "n": 42,
+                "mean_probability": 0.2753382047191571,
+                "observed_rate": 0.2619047619047619
               },
               {
                 "lower": 0.3,
                 "upper": 0.4,
-                "n": 14,
-                "mean_probability": 0.30435708771423053,
-                "observed_rate": 0.2857142857142857
+                "n": 10,
+                "mean_probability": 0.3047001617001617,
+                "observed_rate": 0.3
               }
             ],
-            "ece": 0.05054584773046309
+            "ece": 0.011753965677042585
           },
           "1": {
             "bins": [
               {
                 "lower": 0.2,
                 "upper": 0.3,
-                "n": 8,
-                "mean_probability": 0.2764412656912657,
-                "observed_rate": 0.25
+                "n": 6,
+                "mean_probability": 0.27387530787530784,
+                "observed_rate": 0.16666666666666666
               },
               {
                 "lower": 0.3,
                 "upper": 0.4,
-                "n": 24,
-                "mean_probability": 0.34516620820787497,
-                "observed_rate": 0.4166666666666667
+                "n": 18,
+                "mean_probability": 0.34355518466629575,
+                "observed_rate": 0.3888888888888889
               },
               {
                 "lower": 0.4,
                 "upper": 0.5,
-                "n": 24,
-                "mean_probability": 0.4473992149408816,
+                "n": 22,
+                "mean_probability": 0.4473900526627798,
                 "observed_rate": 0.5
               },
               {
                 "lower": 0.5,
                 "upper": 0.6,
-                "n": 9,
-                "mean_probability": 0.5246095016095017,
-                "observed_rate": 0.6666666666666666
+                "n": 6,
+                "mean_probability": 0.5297475857475858,
+                "observed_rate": 0.5
               }
             ],
-            "ece": 0.06874576085345313
+            "ece": 0.053753132291593904
           },
           "2": {
             "bins": [
@@ -5617,23 +5617,23 @@
               {
                 "lower": 0.2,
                 "upper": 0.3,
-                "n": 27,
-                "mean_probability": 0.2611962534184757,
-                "observed_rate": 0.18518518518518517
+                "n": 22,
+                "mean_probability": 0.2639226746499474,
+                "observed_rate": 0.18181818181818182
               },
               {
                 "lower": 0.3,
                 "upper": 0.4,
-                "n": 25,
-                "mean_probability": 0.34090821986821984,
-                "observed_rate": 0.32
+                "n": 20,
+                "mean_probability": 0.3414849390349391,
+                "observed_rate": 0.35
               },
               {
                 "lower": 0.4,
                 "upper": 0.5,
-                "n": 10,
-                "mean_probability": 0.4268929762929763,
-                "observed_rate": 0.6
+                "n": 7,
+                "mean_probability": 0.42692633106918826,
+                "observed_rate": 0.5714285714285714
               },
               {
                 "lower": 0.5,
@@ -5643,60 +5643,60 @@
                 "observed_rate": 1
               }
             ],
-            "ece": 0.0795396088626858
+            "ece": 0.07407914892530273
           }
         },
-        "macro_ece": 0.06627707248220067,
+        "macro_ece": 0.046528748964646406,
         "warning": "等幅10ビンの記述統計。少数例のECEだけで校正成功や改善を判定しない。"
       },
       "by_outcome": {
         "0": {
-          "actual": 15,
+          "actual": 14,
           "picks": 0,
           "hits": 0,
           "precision": null,
           "recall": 0
         },
         "1": {
-          "actual": 30,
-          "picks": 45,
-          "hits": 23,
-          "precision": 0.5111111111111111,
-          "recall": 0.7666666666666667
+          "actual": 22,
+          "picks": 37,
+          "hits": 17,
+          "precision": 0.4594594594594595,
+          "recall": 0.7727272727272727
         },
         "2": {
-          "actual": 20,
-          "picks": 20,
-          "hits": 11,
-          "precision": 0.55,
-          "recall": 0.55
+          "actual": 16,
+          "picks": 15,
+          "hits": 8,
+          "precision": 0.5333333333333333,
+          "recall": 0.5
         }
       },
-      "n": 65,
-      "hits": 34,
-      "accuracy": 0.5230769230769231,
-      "logloss": 1.0254466688348585,
-      "brier": 0.6152089299127788,
-      "draw_actual": 15,
+      "n": 52,
+      "hits": 25,
+      "accuracy": 0.4807692307692308,
+      "logloss": 1.0450099283895378,
+      "brier": 0.6292639455885799,
+      "draw_actual": 14,
       "draw_picks": 0,
       "draw_hits": 0,
       "draw_precision": null,
       "draw_recall": 0,
-      "draw_brier": 0.18058571795880426,
+      "draw_brier": 0.19802146524039602,
       "draw_calibration": [
         {
           "lower": 0.2,
           "upper": 0.3,
-          "n": 51,
-          "mean_probability": 0.2749898210682524,
-          "observed_draw_rate": 0.21568627450980393
+          "n": 42,
+          "mean_probability": 0.2753382047191571,
+          "observed_draw_rate": 0.2619047619047619
         },
         {
           "lower": 0.3,
           "upper": 0.4,
-          "n": 14,
-          "mean_probability": 0.30435708771423053,
-          "observed_draw_rate": 0.2857142857142857
+          "n": 10,
+          "mean_probability": 0.3047001617001617,
+          "observed_draw_rate": 0.3
         }
       ]
     },
