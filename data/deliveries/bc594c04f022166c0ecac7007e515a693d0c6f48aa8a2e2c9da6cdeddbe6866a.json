@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-12-02T02:49:12.618Z",
+  "data_state": "success",
+  "commit": "ca97435f292ee43615aef1738056cfd0e7000909",
+  "pages_delivered": true,
+  "snapshot_id": "0bc02dc2694c5e3a4bfb7c12d587c5263024fa24e44dc5f6a3517b745a196f5e",
+  "dataset_id": "e30cbae0068e7f8df1b6cafee49c94fe89b4b5d25497fbc810243de9daae64f3",
+  "round_id": "1676",
+  "sales_close_at": "2026-12-05T12:50:00+09:00",
+  "remaining_minutes": 4380.7897,
+  "reserve_minutes": 0,
+  "on_time": true
+}
