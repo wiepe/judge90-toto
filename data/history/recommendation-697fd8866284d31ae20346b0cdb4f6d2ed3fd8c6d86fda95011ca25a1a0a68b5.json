@@ -1,0 +1,1738 @@
+{
+  "budget_comparisons": [
+    {
+      "budget_yen": 100,
+      "individual": {
+        "budget_limit_yen": 100,
+        "cost_yen": 100,
+        "combinations": 1,
+        "estimated_all_13_covered_probability": 0.000008254286417101873,
+        "prizes": {
+          "highest_prize": {
+            "1": 0.000008254286417101873,
+            "2": 0.00015953093076877877,
+            "3": 0.0014170572656355194,
+            "none": 0.9984151575171785
+          },
+          "any_ticket_exact_prize": {
+            "1": 0.000008254286417101873,
+            "2": 0.00015953093076877877,
+            "3": 0.0014170572656355194
+          },
+          "estimated_at_least_third_probability": 0.0015848424828214,
+          "assumption": "各試合が独立で、通常どおり13試合が成立する仮定。モデル確率に基づく計算で実証済み当選確率ではありません。賞金・期待収益は不明。",
+          "warning": "最高等級の1・2・3は排他的。各等級に少なくとも1口は重複し得るため合計しない。公式の中止・みなし的中裁定は未反映。",
+          "expected_return": null,
+          "payout_estimate": null
+        },
+        "tickets": [
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1"
+            ],
+            "probability": 0.000008254286417101864
+          }
+        ],
+        "objective": "同じ13試合の個別買い目から、独立仮定の全13試合的中確率を最大化。1〜3等合計や期待収益の最適化ではありません。",
+        "assumption": "各試合が独立で、通常どおり13試合が成立する仮定。モデル確率に基づく計算で実証済み当選確率ではありません。賞金・期待収益は不明。",
+        "expected_return": null,
+        "payout_estimate": null
+      },
+      "rectangular": {
+        "budget_limit_yen": 100,
+        "unit_price_yen": 100,
+        "combinations": 1,
+        "cost_yen": 100,
+        "estimated_all_13_covered_probability": 0.000008254286417101864,
+        "assumption": "Product of modeled per-match coverage probabilities, assuming independent outcomes; not a validated actual winning probability.",
+        "expected_return": null,
+        "payout_estimate": null,
+        "selections": [
+          {
+            "number": 1,
+            "type": "single",
+            "outcomes": [
+              "2"
+            ],
+            "coverage": 0.36963036963036966
+          },
+          {
+            "number": 2,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.388
+          },
+          {
+            "number": 3,
+            "type": "single",
+            "outcomes": [
+              "2"
+            ],
+            "coverage": 0.4225774225774226
+          },
+          {
+            "number": 4,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.362
+          },
+          {
+            "number": 5,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.371
+          },
+          {
+            "number": 6,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.396
+          },
+          {
+            "number": 7,
+            "type": "single",
+            "outcomes": [
+              "2"
+            ],
+            "coverage": 0.437
+          },
+          {
+            "number": 8,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.627
+          },
+          {
+            "number": 9,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.475
+          },
+          {
+            "number": 10,
+            "type": "single",
+            "outcomes": [
+              "2"
+            ],
+            "coverage": 0.36663336663336665
+          },
+          {
+            "number": 11,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.3503503503503504
+          },
+          {
+            "number": 12,
+            "type": "single",
+            "outcomes": [
+              "2"
+            ],
+            "coverage": 0.363
+          },
+          {
+            "number": 13,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.422
+          }
+        ]
+      }
+    },
+    {
+      "budget_yen": 500,
+      "individual": {
+        "budget_limit_yen": 500,
+        "cost_yen": 500,
+        "combinations": 5,
+        "estimated_all_13_covered_probability": 0.00003892886871085166,
+        "prizes": {
+          "highest_prize": {
+            "1": 0.00003892886871085166,
+            "2": 0.0006244871239136464,
+            "3": 0.004583620586454885,
+            "none": 0.9947529634209207
+          },
+          "any_ticket_exact_prize": {
+            "1": 0.00003892886871085166,
+            "2": 0.0006634159926244982,
+            "3": 0.005238782292662281
+          },
+          "estimated_at_least_third_probability": 0.005247036579079383,
+          "assumption": "各試合が独立で、通常どおり13試合が成立する仮定。モデル確率に基づく計算で実証済み当選確率ではありません。賞金・期待収益は不明。",
+          "warning": "最高等級の1・2・3は排他的。各等級に少なくとも1口は重複し得るため合計しない。公式の中止・みなし的中裁定は未反映。",
+          "expected_return": null,
+          "payout_estimate": null
+        },
+        "tickets": [
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1"
+            ],
+            "probability": 0.000008254286417101864
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "2",
+              "2",
+              "1"
+            ],
+            "probability": 0.000008042033337804965
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1"
+            ],
+            "probability": 0.000007615833324066362
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1"
+            ],
+            "probability": 0.000007572113985936425
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1"
+            ],
+            "probability": 0.000007444601645942026
+          }
+        ],
+        "objective": "同じ13試合の個別買い目から、独立仮定の全13試合的中確率を最大化。1〜3等合計や期待収益の最適化ではありません。",
+        "assumption": "各試合が独立で、通常どおり13試合が成立する仮定。モデル確率に基づく計算で実証済み当選確率ではありません。賞金・期待収益は不明。",
+        "expected_return": null,
+        "payout_estimate": null
+      },
+      "rectangular": {
+        "budget_limit_yen": 500,
+        "unit_price_yen": 100,
+        "combinations": 4,
+        "cost_yen": 400,
+        "estimated_all_13_covered_probability": 0.0000313321506889922,
+        "assumption": "Product of modeled per-match coverage probabilities, assuming independent outcomes; not a validated actual winning probability.",
+        "expected_return": null,
+        "payout_estimate": null,
+        "selections": [
+          {
+            "number": 1,
+            "type": "single",
+            "outcomes": [
+              "2"
+            ],
+            "coverage": 0.36963036963036966
+          },
+          {
+            "number": 2,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.388
+          },
+          {
+            "number": 3,
+            "type": "single",
+            "outcomes": [
+              "2"
+            ],
+            "coverage": 0.4225774225774226
+          },
+          {
+            "number": 4,
+            "type": "double",
+            "outcomes": [
+              "1",
+              "2"
+            ],
+            "coverage": 0.696
+          },
+          {
+            "number": 5,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.371
+          },
+          {
+            "number": 6,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.396
+          },
+          {
+            "number": 7,
+            "type": "single",
+            "outcomes": [
+              "2"
+            ],
+            "coverage": 0.437
+          },
+          {
+            "number": 8,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.627
+          },
+          {
+            "number": 9,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.475
+          },
+          {
+            "number": 10,
+            "type": "single",
+            "outcomes": [
+              "2"
+            ],
+            "coverage": 0.36663336663336665
+          },
+          {
+            "number": 11,
+            "type": "double",
+            "outcomes": [
+              "1",
+              "2"
+            ],
+            "coverage": 0.6916916916916918
+          },
+          {
+            "number": 12,
+            "type": "single",
+            "outcomes": [
+              "2"
+            ],
+            "coverage": 0.363
+          },
+          {
+            "number": 13,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.422
+          }
+        ]
+      }
+    },
+    {
+      "budget_yen": 1000,
+      "individual": {
+        "budget_limit_yen": 1000,
+        "cost_yen": 1000,
+        "combinations": 10,
+        "estimated_all_13_covered_probability": 0.0000756272532456536,
+        "prizes": {
+          "highest_prize": {
+            "1": 0.0000756272532456536,
+            "2": 0.0011047515336200342,
+            "3": 0.007386716716543937,
+            "none": 0.9914329044965905
+          },
+          "any_ticket_exact_prize": {
+            "1": 0.0000756272532456536,
+            "2": 0.001180378786865688,
+            "3": 0.008567095503409637
+          },
+          "estimated_at_least_third_probability": 0.008567095503409625,
+          "assumption": "各試合が独立で、通常どおり13試合が成立する仮定。モデル確率に基づく計算で実証済み当選確率ではありません。賞金・期待収益は不明。",
+          "warning": "最高等級の1・2・3は排他的。各等級に少なくとも1口は重複し得るため合計しない。公式の中止・みなし的中裁定は未反映。",
+          "expected_return": null,
+          "payout_estimate": null
+        },
+        "tickets": [
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1"
+            ],
+            "probability": 0.000008254286417101864
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "2",
+              "2",
+              "1"
+            ],
+            "probability": 0.000008042033337804965
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1"
+            ],
+            "probability": 0.000007615833324066362
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1"
+            ],
+            "probability": 0.000007572113985936425
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1"
+            ],
+            "probability": 0.000007444601645942026
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "2",
+              "2",
+              "1"
+            ],
+            "probability": 0.0000074199976100189444
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "2",
+              "1",
+              "1"
+            ],
+            "probability": 0.00000737740248344092
+          },
+          {
+            "outcomes": [
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1"
+            ],
+            "probability": 0.000007339622246558147
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1"
+            ],
+            "probability": 0.000007297590147734254
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "0",
+              "2",
+              "1"
+            ],
+            "probability": 0.000007263772047049654
+          }
+        ],
+        "objective": "同じ13試合の個別買い目から、独立仮定の全13試合的中確率を最大化。1〜3等合計や期待収益の最適化ではありません。",
+        "assumption": "各試合が独立で、通常どおり13試合が成立する仮定。モデル確率に基づく計算で実証済み当選確率ではありません。賞金・期待収益は不明。",
+        "expected_return": null,
+        "payout_estimate": null
+      },
+      "rectangular": {
+        "budget_limit_yen": 1000,
+        "unit_price_yen": 100,
+        "combinations": 9,
+        "cost_yen": 900,
+        "estimated_all_13_covered_probability": 0.00006508312652474168,
+        "assumption": "Product of modeled per-match coverage probabilities, assuming independent outcomes; not a validated actual winning probability.",
+        "expected_return": null,
+        "payout_estimate": null,
+        "selections": [
+          {
+            "number": 1,
+            "type": "single",
+            "outcomes": [
+              "2"
+            ],
+            "coverage": 0.36963036963036966
+          },
+          {
+            "number": 2,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.388
+          },
+          {
+            "number": 3,
+            "type": "single",
+            "outcomes": [
+              "2"
+            ],
+            "coverage": 0.4225774225774226
+          },
+          {
+            "number": 4,
+            "type": "triple",
+            "outcomes": [
+              "1",
+              "2",
+              "0"
+            ],
+            "coverage": 1
+          },
+          {
+            "number": 5,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.371
+          },
+          {
+            "number": 6,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.396
+          },
+          {
+            "number": 7,
+            "type": "single",
+            "outcomes": [
+              "2"
+            ],
+            "coverage": 0.437
+          },
+          {
+            "number": 8,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.627
+          },
+          {
+            "number": 9,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.475
+          },
+          {
+            "number": 10,
+            "type": "single",
+            "outcomes": [
+              "2"
+            ],
+            "coverage": 0.36663336663336665
+          },
+          {
+            "number": 11,
+            "type": "triple",
+            "outcomes": [
+              "1",
+              "2",
+              "0"
+            ],
+            "coverage": 1
+          },
+          {
+            "number": 12,
+            "type": "single",
+            "outcomes": [
+              "2"
+            ],
+            "coverage": 0.363
+          },
+          {
+            "number": 13,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.422
+          }
+        ]
+      }
+    },
+    {
+      "budget_yen": 3000,
+      "individual": {
+        "budget_limit_yen": 3000,
+        "cost_yen": 3000,
+        "combinations": 30,
+        "estimated_all_13_covered_probability": 0.00021259283602824075,
+        "prizes": {
+          "highest_prize": {
+            "1": 0.00021259283602824075,
+            "2": 0.002623131613259943,
+            "3": 0.014899666781008111,
+            "none": 0.9822646087697038
+          },
+          "any_ticket_exact_prize": {
+            "1": 0.00021259283602824075,
+            "2": 0.0028357244492881848,
+            "3": 0.017735391230296337
+          },
+          "estimated_at_least_third_probability": 0.017735391230296296,
+          "assumption": "各試合が独立で、通常どおり13試合が成立する仮定。モデル確率に基づく計算で実証済み当選確率ではありません。賞金・期待収益は不明。",
+          "warning": "最高等級の1・2・3は排他的。各等級に少なくとも1口は重複し得るため合計しない。公式の中止・みなし的中裁定は未反映。",
+          "expected_return": null,
+          "payout_estimate": null
+        },
+        "tickets": [
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1"
+            ],
+            "probability": 0.000008254286417101864
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "2",
+              "2",
+              "1"
+            ],
+            "probability": 0.000008042033337804965
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1"
+            ],
+            "probability": 0.000007615833324066362
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1"
+            ],
+            "probability": 0.000007572113985936425
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1"
+            ],
+            "probability": 0.000007444601645942026
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "2",
+              "2",
+              "1"
+            ],
+            "probability": 0.0000074199976100189444
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "2",
+              "1",
+              "1"
+            ],
+            "probability": 0.00000737740248344092
+          },
+          {
+            "outcomes": [
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1"
+            ],
+            "probability": 0.000007339622246558147
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1"
+            ],
+            "probability": 0.000007297590147734254
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "0",
+              "2",
+              "1"
+            ],
+            "probability": 0.000007263772047049654
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "2",
+              "1"
+            ],
+            "probability": 0.000007253169032189222
+          },
+          {
+            "outcomes": [
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "2",
+              "2",
+              "1"
+            ],
+            "probability": 0.000007150889103075227
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "2",
+              "2",
+              "1"
+            ],
+            "probability": 0.0000071099378296496635
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1"
+            ],
+            "probability": 0.000006986425611333607
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "0",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1"
+            ],
+            "probability": 0.000006931776438671196
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "0",
+              "1"
+            ],
+            "probability": 0.00000691268063580983
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1"
+            ],
+            "probability": 0.000006868776104266952
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            "probability": 0.000006829345311566655
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "0",
+              "1",
+              "2",
+              "1"
+            ],
+            "probability": 0.000006814846823928807
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "2",
+              "1",
+              "1"
+            ],
+            "probability": 0.000006806774667042175
+          },
+          {
+            "outcomes": [
+              "1",
+              "1",
+              "2",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1"
+            ],
+            "probability": 0.000006771916658426578
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "0",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "2",
+              "2",
+              "1"
+            ],
+            "probability": 0.000006753530758819642
+          },
+          {
+            "outcomes": [
+              "2",
+              "2",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1"
+            ],
+            "probability": 0.000006743837098508479
+          },
+          {
+            "outcomes": [
+              "0",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1"
+            ],
+            "probability": 0.000006737282426931795
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "2",
+              "0",
+              "1"
+            ],
+            "probability": 0.000006734925990889009
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "2",
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1"
+            ],
+            "probability": 0.000006733135661169174
+          },
+          {
+            "outcomes": [
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1"
+            ],
+            "probability": 0.000006733041895602931
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "0",
+              "2",
+              "1"
+            ],
+            "probability": 0.0000067019333251784095
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "0",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1"
+            ],
+            "probability": 0.000006696873885573215
+          },
+          {
+            "outcomes": [
+              "2",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1",
+              "2",
+              "1",
+              "1",
+              "2",
+              "1",
+              "1",
+              "1"
+            ],
+            "probability": 0.000006694483523954567
+          }
+        ],
+        "objective": "同じ13試合の個別買い目から、独立仮定の全13試合的中確率を最大化。1〜3等合計や期待収益の最適化ではありません。",
+        "assumption": "各試合が独立で、通常どおり13試合が成立する仮定。モデル確率に基づく計算で実証済み当選確率ではありません。賞金・期待収益は不明。",
+        "expected_return": null,
+        "payout_estimate": null
+      },
+      "rectangular": {
+        "budget_limit_yen": 3000,
+        "unit_price_yen": 100,
+        "combinations": 27,
+        "cost_yen": 2700,
+        "estimated_all_13_covered_probability": 0.00017929235957229116,
+        "assumption": "Product of modeled per-match coverage probabilities, assuming independent outcomes; not a validated actual winning probability.",
+        "expected_return": null,
+        "payout_estimate": null,
+        "selections": [
+          {
+            "number": 1,
+            "type": "single",
+            "outcomes": [
+              "2"
+            ],
+            "coverage": 0.36963036963036966
+          },
+          {
+            "number": 2,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.388
+          },
+          {
+            "number": 3,
+            "type": "single",
+            "outcomes": [
+              "2"
+            ],
+            "coverage": 0.4225774225774226
+          },
+          {
+            "number": 4,
+            "type": "triple",
+            "outcomes": [
+              "1",
+              "2",
+              "0"
+            ],
+            "coverage": 1
+          },
+          {
+            "number": 5,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.371
+          },
+          {
+            "number": 6,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.396
+          },
+          {
+            "number": 7,
+            "type": "single",
+            "outcomes": [
+              "2"
+            ],
+            "coverage": 0.437
+          },
+          {
+            "number": 8,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.627
+          },
+          {
+            "number": 9,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.475
+          },
+          {
+            "number": 10,
+            "type": "single",
+            "outcomes": [
+              "2"
+            ],
+            "coverage": 0.36663336663336665
+          },
+          {
+            "number": 11,
+            "type": "triple",
+            "outcomes": [
+              "1",
+              "2",
+              "0"
+            ],
+            "coverage": 1
+          },
+          {
+            "number": 12,
+            "type": "triple",
+            "outcomes": [
+              "2",
+              "1",
+              "0"
+            ],
+            "coverage": 1
+          },
+          {
+            "number": 13,
+            "type": "single",
+            "outcomes": [
+              "1"
+            ],
+            "coverage": 0.422
+          }
+        ]
+      }
+    }
+  ],
+  "round_id": "1676",
+  "product": "toto",
+  "product_id": "01",
+  "sales_open_at": "2026-11-28T08:00:00+09:00",
+  "sales_close_at": "2026-12-05T12:50:00+09:00",
+  "source_digest": "73e04693e8046fa95122053be06e6a63d049be1bed290a0a90f1393aa764d011",
+  "generated_at": "2026-12-03T02:29:52.803Z",
+  "engine": "JUDGE 90 Betting Strategy Engine",
+  "version": "2.0",
+  "budget": 1000,
+  "unit_price": 100,
+  "summary": {
+    "matches": 13,
+    "combinations": 9,
+    "price": 900,
+    "strategy": "波乱対応型",
+    "singles": 11,
+    "doubles": 0,
+    "triples": 2
+  },
+  "strategy": {
+    "description": "予測確率と不確実性をもとに、限られた購入金額を不確実な試合へ配分する",
+    "priority": "不確実性の高い試合を優先してダブル・トリプル化"
+  },
+  "matches": [
+    {
+      "number": 1,
+      "home": "千葉",
+      "away": "鹿島",
+      "league": "J1",
+      "recommendation": [
+        "2"
+      ],
+      "type": "single",
+      "probability_coverage": 0.37,
+      "confidence": 10,
+      "uncertainty": {
+        "level": "HIGH",
+        "reasons": [
+          "ホーム側の直近フォームが優位",
+          "H2H直近5戦はアウェイ側が優勢（1-0-4）"
+        ]
+      },
+      "uncertainty_score": 0.929
+    },
+    {
+      "number": 2,
+      "home": "浦和",
+      "away": "名古屋",
+      "league": "J1",
+      "recommendation": [
+        "1"
+      ],
+      "type": "single",
+      "probability_coverage": 0.388,
+      "confidence": 13,
+      "uncertainty": {
+        "level": "HIGH",
+        "reasons": [
+          "両チームの総合評価が近い",
+          "ホーム側の開催地成績が優位",
+          "アウェイ側の直近フォームが優位",
+          "H2H直近5戦はホーム側が優勢（4-0-1）"
+        ]
+      },
+      "uncertainty_score": 0.885
+    },
+    {
+      "number": 3,
+      "home": "東京Ｖ",
+      "away": "京都",
+      "league": "J1",
+      "recommendation": [
+        "2"
+      ],
+      "type": "single",
+      "probability_coverage": 0.423,
+      "confidence": 23,
+      "uncertainty": {
+        "level": "MEDIUM",
+        "reasons": [
+          "アウェイ側の直近フォームが優位",
+          "H2H直近5戦はアウェイ側が優勢（1-2-2）"
+        ]
+      },
+      "uncertainty_score": 0.799
+    },
+    {
+      "number": 4,
+      "home": "Ｃ大阪",
+      "away": "水戸",
+      "league": "J1",
+      "recommendation": [
+        "1",
+        "0",
+        "2"
+      ],
+      "type": "triple",
+      "probability_coverage": 1,
+      "confidence": 10,
+      "uncertainty": {
+        "level": "HIGH",
+        "reasons": [
+          "両チームの総合評価が近い",
+          "ホーム側の開催地成績が優位",
+          "アウェイ側の直近フォームが優位",
+          "H2H直近5戦は拮抗（1-3-1）"
+        ]
+      },
+      "uncertainty_score": 0.948
+    },
+    {
+      "number": 5,
+      "home": "長崎",
+      "away": "清水",
+      "league": "J1",
+      "recommendation": [
+        "1"
+      ],
+      "type": "single",
+      "probability_coverage": 0.371,
+      "confidence": 10,
+      "uncertainty": {
+        "level": "HIGH",
+        "reasons": [
+          "両チームの総合評価が近い",
+          "ホーム側の開催地成績が優位",
+          "H2H直近5戦は拮抗（1-3-1）"
+        ]
+      },
+      "uncertainty_score": 0.926
+    },
+    {
+      "number": 6,
+      "home": "広島",
+      "away": "神戸",
+      "league": "J1",
+      "recommendation": [
+        "1"
+      ],
+      "type": "single",
+      "probability_coverage": 0.396,
+      "confidence": 15,
+      "uncertainty": {
+        "level": "MEDIUM",
+        "reasons": [
+          "両チームの総合評価が近い",
+          "ホーム側の開催地成績が優位",
+          "H2H直近5戦はアウェイ側が優勢（1-1-3）"
+        ]
+      },
+      "uncertainty_score": 0.865
+    },
+    {
+      "number": 7,
+      "home": "Ｇ大阪",
+      "away": "横浜FM",
+      "league": "J1",
+      "recommendation": [
+        "2"
+      ],
+      "type": "single",
+      "probability_coverage": 0.437,
+      "confidence": 28,
+      "uncertainty": {
+        "level": "MEDIUM",
+        "reasons": [
+          "アウェイ側の直近フォームが優位",
+          "H2H直近5戦はアウェイ側が優勢（2-0-3）"
+        ]
+      },
+      "uncertainty_score": 0.763
+    },
+    {
+      "number": 8,
+      "home": "柏",
+      "away": "福岡",
+      "league": "J1",
+      "recommendation": [
+        "1"
+      ],
+      "type": "single",
+      "probability_coverage": 0.627,
+      "confidence": 71,
+      "uncertainty": {
+        "level": "LOW",
+        "reasons": [
+          "ホーム側の開催地成績が優位",
+          "ホーム側の直近フォームが優位",
+          "H2H直近5戦はアウェイ側が優勢（2-0-3）"
+        ]
+      },
+      "uncertainty_score": 0.372
+    },
+    {
+      "number": 9,
+      "home": "町田",
+      "away": "岡山",
+      "league": "J1",
+      "recommendation": [
+        "1"
+      ],
+      "type": "single",
+      "probability_coverage": 0.475,
+      "confidence": 38,
+      "uncertainty": {
+        "level": "LOW",
+        "reasons": [
+          "ホーム側の開催地成績が優位",
+          "H2H直近5戦はホーム側が優勢（2-2-1）"
+        ]
+      },
+      "uncertainty_score": 0.672
+    },
+    {
+      "number": 10,
+      "home": "札幌",
+      "away": "新潟",
+      "league": "J2",
+      "recommendation": [
+        "2"
+      ],
+      "type": "single",
+      "probability_coverage": 0.367,
+      "confidence": 10,
+      "uncertainty": {
+        "level": "HIGH",
+        "reasons": [
+          "アウェイ側の直近フォームが優位",
+          "H2H直近5戦はアウェイ側が優勢（0-2-3）"
+        ]
+      },
+      "uncertainty_score": 0.936
+    },
+    {
+      "number": 11,
+      "home": "藤枝",
+      "away": "秋田",
+      "league": "J2",
+      "recommendation": [
+        "1",
+        "0",
+        "2"
+      ],
+      "type": "triple",
+      "probability_coverage": 0.999,
+      "confidence": 10,
+      "uncertainty": {
+        "level": "HIGH",
+        "reasons": [
+          "両チームの総合評価が近い",
+          "ホーム側の開催地成績が優位",
+          "アウェイ側の直近フォームが優位",
+          "H2H直近5戦はホーム側が優勢（2-2-1）"
+        ]
+      },
+      "uncertainty_score": 0.975
+    },
+    {
+      "number": 12,
+      "home": "徳島",
+      "away": "磐田",
+      "league": "J2",
+      "recommendation": [
+        "2"
+      ],
+      "type": "single",
+      "probability_coverage": 0.363,
+      "confidence": 10,
+      "uncertainty": {
+        "level": "HIGH",
+        "reasons": [
+          "H2H直近5戦は拮抗（2-1-2）"
+        ]
+      },
+      "uncertainty_score": 0.945
+    },
+    {
+      "number": 13,
+      "home": "仙台",
+      "away": "湘南",
+      "league": "J2",
+      "recommendation": [
+        "1"
+      ],
+      "type": "single",
+      "probability_coverage": 0.422,
+      "confidence": 23,
+      "uncertainty": {
+        "level": "MEDIUM",
+        "reasons": [
+          "H2H直近5戦は拮抗（2-1-2）"
+        ]
+      },
+      "uncertainty_score": 0.801
+    }
+  ],
+  "dataset_id": "de1d59a0c36a4088754d92a5fb2ceacf360f98b366ad0270c5a228c5feb2e0c4"
+}
