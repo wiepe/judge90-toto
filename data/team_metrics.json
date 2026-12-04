@@ -1,7 +1,7 @@
 {
   "season": "2026/27",
   "source": "J.League Data Site",
-  "generated_at": "2026-12-04T10:00:14.750Z",
+  "generated_at": "2026-12-04T14:57:12.658Z",
   "teams": [
     {
       "team_id": "j90-b41dbc5583c2",
@@ -1017,23 +1017,15 @@
       "league": "J1",
       "season": 2026,
       "rank": 1,
-      "points": 38,
-      "played": 17,
-      "wins": 11,
+      "points": 41,
+      "played": 18,
+      "wins": 12,
       "draws": 5,
       "losses": 1,
-      "goals_for": 39,
+      "goals_for": 40,
       "goals_against": 11,
-      "goal_difference": 28,
+      "goal_difference": 29,
       "recent_form": [
-        {
-          "date": "2026-10-31",
-          "opponent": "岡山",
-          "venue": "away",
-          "result": "W",
-          "goals_for": 4,
-          "goals_against": 0
-        },
         {
           "date": "2026-11-07",
           "opponent": "鹿島",
@@ -1065,15 +1057,23 @@
           "result": "D",
           "goals_for": 1,
           "goals_against": 1
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "川崎Ｆ",
+          "venue": "home",
+          "result": "W",
+          "goals_for": 1,
+          "goals_against": 0
         }
       ],
       "home": {
-        "played": 9,
-        "wins": 6,
+        "played": 10,
+        "wins": 7,
         "draws": 2,
         "losses": 1,
-        "points": 20,
-        "goals_for": 19,
+        "points": 23,
+        "goals_for": 20,
         "goals_against": 7
       },
       "away": {
@@ -1438,22 +1438,14 @@
       "season": 2026,
       "rank": 6,
       "points": 28,
-      "played": 17,
+      "played": 18,
       "wins": 8,
       "draws": 4,
-      "losses": 5,
+      "losses": 6,
       "goals_for": 32,
-      "goals_against": 27,
-      "goal_difference": 5,
+      "goals_against": 28,
+      "goal_difference": 4,
       "recent_form": [
-        {
-          "date": "2026-11-01",
-          "opponent": "横浜FM",
-          "venue": "away",
-          "result": "L",
-          "goals_for": 2,
-          "goals_against": 4
-        },
         {
           "date": "2026-11-07",
           "opponent": "柏",
@@ -1485,6 +1477,14 @@
           "result": "L",
           "goals_for": 1,
           "goals_against": 2
+        },
+        {
+          "date": "2026-12-04",
+          "opponent": "FC東京",
+          "venue": "away",
+          "result": "L",
+          "goals_for": 0,
+          "goals_against": 1
         }
       ],
       "home": {
@@ -1497,13 +1497,13 @@
         "goals_against": 14
       },
       "away": {
-        "played": 8,
+        "played": 9,
         "wins": 3,
         "draws": 2,
-        "losses": 3,
+        "losses": 4,
         "points": 11,
         "goals_for": 13,
-        "goals_against": 13
+        "goals_against": 14
       },
       "performance": {
         "xg": null,
@@ -5044,5 +5044,5 @@
       }
     }
   ],
-  "dataset_id": "705baa20e8176c57c9b36a2fe28559699e7160c48b42766b25aa603e91ae9637"
+  "dataset_id": "d09dda380884a62c45cbfa3dfc341896ae8a5613bc19cee6b8beaa0070052a02"
 }
