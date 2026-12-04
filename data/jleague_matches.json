@@ -1,12 +1,12 @@
 {
   "season": "2026/27",
-  "fetched_at": "2026-12-04T04:26:30.521Z",
+  "fetched_at": "2026-12-04T10:00:14.710Z",
   "leagues": [
     {
       "league": "J1",
       "source": "J.League Data Site",
       "source_url": "https://data.j-league.or.jp/SFMS01/search?competition_frame_ids=1&competition_ids=725&competition_years=2026",
-      "fetched_at": "2026-12-04T04:26:28.578Z",
+      "fetched_at": "2026-12-04T10:00:13.281Z",
       "matches": [
         {
           "season": "2026/27",
@@ -4954,7 +4954,7 @@
       "league": "J2",
       "source": "J.League Data Site",
       "source_url": "https://data.j-league.or.jp/SFMS01/search?competition_frame_ids=2&competition_ids=727&competition_years=2026",
-      "fetched_at": "2026-12-04T04:26:30.030Z",
+      "fetched_at": "2026-12-04T10:00:14.328Z",
       "matches": [
         {
           "season": "2026/27",
@@ -9902,7 +9902,7 @@
       "league": "J3",
       "source": "J.League Data Site",
       "source_url": "https://data.j-league.or.jp/SFMS01/search?competition_frame_ids=3&competition_ids=730&competition_years=2026",
-      "fetched_at": "2026-12-04T04:26:30.521Z",
+      "fetched_at": "2026-12-04T10:00:14.710Z",
       "matches": [
         {
           "season": "2026/27",
@@ -14847,5 +14847,5 @@
       ]
     }
   ],
-  "dataset_id": "1e63ed88d60eb7a8362b186acea67556b1a2cecd3514a3209d1331b7b0a39364"
+  "dataset_id": "705baa20e8176c57c9b36a2fe28559699e7160c48b42766b25aa603e91ae9637"
 }
