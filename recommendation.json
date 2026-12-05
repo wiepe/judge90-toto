@@ -1442,8 +1442,8 @@
   "product_id": "01",
   "sales_open_at": "2026-11-28T08:00:00+09:00",
   "sales_close_at": "2026-12-05T12:50:00+09:00",
-  "source_digest": "70dbf9069b3df21d644ea5fdffb7701c6a41499261fbaedbc1236d3eebdd4999",
-  "generated_at": "2026-12-04T22:33:54.210Z",
+  "source_digest": "a28c39da5af3f3844de448d33b74646bf5c55d6e89ec99baaed92f76c0e006d0",
+  "generated_at": "2026-12-05T02:06:41.120Z",
   "engine": "JUDGE 90 Betting Strategy Engine",
   "version": "2.0",
   "budget": 1000,
@@ -1734,5 +1734,5 @@
       "uncertainty_score": 0.801
     }
   ],
-  "dataset_id": "d61308fb246227a0d830f364bdf07e9ed60ab0610e7ae38d1d94d6d4b3afc51d"
+  "dataset_id": "0ce47c96f7a9839a4bc629855bb337aa798ee5d57fca09646b0ff61adf473631"
 }
