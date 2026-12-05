@@ -1,6 +1,6 @@
 {
   "state": "error",
-  "checked_at": "2026-12-05T07:57:34.135Z",
+  "checked_at": "2026-12-05T13:51:41.043Z",
   "failed_step": "automatic_operation",
   "error": "Cannot verify advertised toto rounds: Official game ID missing",
   "previous_data_retained": true

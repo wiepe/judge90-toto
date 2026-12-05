@@ -1,0 +1,42 @@
+{
+  "run_id": "f9d20a15-7d36-456a-87cf-1f85a2cd6e1f",
+  "events": [
+    {
+      "state": "started",
+      "trigger": "schedule",
+      "at": "2026-12-05T13:49:56.696Z"
+    },
+    {
+      "state": "results_success",
+      "attempt": 1,
+      "completed": 91,
+      "at": "2026-12-05T13:50:01.726Z"
+    },
+    {
+      "state": "attempt_error",
+      "attempt": 1,
+      "error": "Cannot verify advertised toto rounds: Official game ID missing",
+      "at": "2026-12-05T13:50:05.514Z"
+    },
+    {
+      "state": "attempt_error",
+      "attempt": 2,
+      "error": "Cannot verify advertised toto rounds: Official game ID missing",
+      "at": "2026-12-05T13:50:38.484Z"
+    },
+    {
+      "state": "attempt_error",
+      "attempt": 3,
+      "error": "Cannot verify advertised toto rounds: Official game ID missing",
+      "at": "2026-12-05T13:51:41.042Z"
+    },
+    {
+      "state": "error",
+      "checked_at": "2026-12-05T13:51:41.043Z",
+      "failed_step": "automatic_operation",
+      "error": "Cannot verify advertised toto rounds: Official game ID missing",
+      "previous_data_retained": true,
+      "at": "2026-12-05T13:51:41.043Z"
+    }
+  ]
+}
