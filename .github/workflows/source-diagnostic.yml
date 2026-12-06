@@ -1,0 +1,32 @@
+name: Read-only official toto diagnosis
+on:
+  push:
+    branches: [diagnose/toto-1678]
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --ignore-scripts
+      - name: Inspect public source through existing robots-aware client
+        run: |
+          node --input-type=module <<'JS'
+          import {fetchText} from './scripts/lib/http.mjs';
+          import {load} from 'cheerio';
+          import {advertisedRounds} from './scripts/lib/toto.mjs';
+          const landing=await fetchText('https://store.toto-dream.com/dcs/subos/screen/ps01/spsl000/PGSPSL00001InitTotoSingle.form?commodityId=01');
+          const ids=advertisedRounds(landing);
+          console.log('ADVERTISED_ROUNDS',JSON.stringify(ids));
+          if(!ids.includes('1678'))throw new Error('1678 no longer advertised; stop probe');
+          const url='https://store.toto-dream.com/dcs/subos/screen/pi01/spin000/PGSPIN00001DisptotoLotInfo.form?holdCntId=1678';
+          const html=await fetchText(url),$=load(html);
+          const block=$('.kuji-set').filter((_,el)=>$(el).find('a#toto').length===1).first();
+          block.find('script,iframe').remove();
+          console.log('PUBLIC_TOTO_BLOCK',JSON.stringify({round:$('#holdCntId').val(),html:block.toString()}));
+          JS
