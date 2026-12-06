@@ -83,16 +83,27 @@ try{
  assert.equal(await cached.evaluate(()=>getComputedStyle(document.querySelector('.selection-grid')).gridTemplateColumns.split(' ').length),1);
  await cached.close();
  // Simulate acquisition failure, stale data, closed sales and generation races.
- for(const mode of['error','stale','closed','mixed','invalid','unsupported']){
+ for(const mode of['error','stale','closed','mixed','invalid','unsupported','unavailable']){
   const page=await pageFor(393);await page.route('**/*.json?*',async route=>{const path=new URL(route.request().url()).pathname.slice(1);const d=Object.hasOwn(fixtures,path)?structuredClone(fixtures[path]):JSON.parse(readFileSync(resolve(root,path)));
    if(mode==='error'&&path==='data/update_status.json'){d.state='error';d.error='simulated outage';}
    if(mode==='unsupported'&&path==='data/update_status.json'){d.state='idle';d.reason='unsupported_competition';d.target_round_id='1672';d.message='第1672回は未対応のリーグカップ戦を含むため予測の対応待ちです。';}
+   if(mode==='unavailable'&&path==='data/update_status.json'){d.state='idle';d.reason='official_game_data_unavailable';d.target_round_id='1678';d.message='第1678回は公式の対戦チームデータ・試合IDが提供されていないため予測できません。';}
    if(mode==='stale'&&path==='predictions.json')d.updated_at=new Date(Date.parse(prediction.updated_at)-7*3600000).toISOString();
    if(mode==='closed'&&path==='predictions.json')d.sales_close_at=prediction.updated_at;
    if(mode==='mixed'&&path==='recommendation.json')d.dataset_id='different';
    if(mode==='invalid'&&path==='predictions.json')d.matches[0].probabilities['1']=9;
    await route.fulfill({json:d});});await page.goto(base+'/#purchase');await page.waitForFunction(()=>document.getElementById('purchaseState').textContent!=='読込中 · 購入候補は停止中');assert.equal(await page.locator('.purchase-plan').count(),0,mode+' must stop buying');
    if(mode==='unsupported'){assert.match(await page.locator('#purchaseContent').textContent(),/1672.*リーグカップ戦/);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);await page.screenshot({path:resolve(out,'unsupported-purchase-393.png')});await page.locator('.bottom-nav a[href="#forecast"]').click();assert.match(await page.locator('#roundTitle').textContent(),/保存予測/);await page.screenshot({path:resolve(out,'unsupported-forecast-393.png')});}
+   if(mode==='unavailable'){
+    assert.match(await page.locator('#purchaseContent').textContent(),/1678.*提供されていない/);
+    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+    await page.screenshot({path:resolve(out,'unavailable-purchase-393.png')});
+    await page.locator('.bottom-nav a[href="#forecast"]').click();
+    assert.match(await page.locator('#purchaseState').textContent(),/1678.*データの提供なし/);
+    assert.match(await page.locator('#roundTitle').textContent(),/保存予測/);
+    assert.equal(await page.locator('.match-card').count(),13);
+    await page.screenshot({path:resolve(out,'unavailable-forecast-393.png')});
+   }
    await page.close();
  }
  const diagnostic=await pageFor(393);await diagnostic.goto(base+'/research/diagnostics.html');await diagnostic.locator('#diagnostics table').first().waitFor();assert.equal(await diagnostic.locator('#diagnostics>details').count(),8);assert.equal(await diagnostic.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);await diagnostic.close();
@@ -102,5 +113,5 @@ try{
  await page.locator('.bottom-nav a[href="#forecast"]').click();await page.locator('.bottom-nav a[href="#performance"]').click();await page.locator('#performance').waitFor({state:'visible'});await page.locator('input[name=passphrase]').waitFor();await page.locator('input[name=passphrase]').fill('synthetic-test-passphrase');await page.getByRole('button',{name:'開く / 初回作成'}).click();await page.getByText('購入総額 100円',{exact:false}).waitFor();await page.clock.fastForward(301000);await page.locator('input[name=passphrase]').waitFor();
  // Minute revalidation must remove purchase candidates when freshness expires.
  await page.locator('.bottom-nav a[href="#purchase"]').click();await page.clock.fastForward(7*3600000);assert.equal(await page.locator('.purchase-plan').count(),0);await page.close();
- assert.deepEqual(errors,[]);assert.deepEqual(writes,[]);console.log(JSON.stringify({widths:[360,393,412,768],screens:3,budgets:4,failure_states:6,private_encryption:true,auto_lock:true,old_cache_recovery:true,external_writes:writes.length,errors:errors.length}));
+ assert.deepEqual(errors,[]);assert.deepEqual(writes,[]);console.log(JSON.stringify({widths:[360,393,412,768],screens:3,budgets:4,failure_states:7,private_encryption:true,auto_lock:true,old_cache_recovery:true,external_writes:writes.length,errors:errors.length}));
 }finally{await browser.close();await new Promise(r=>server.close(r));}

@@ -66,7 +66,7 @@ export function advertisedRounds(html) {
 }
 
 // Public read-only lot-information page; unlike the purchase form, it honors holdCntId via GET.
-export function parseLotInfo(html,{expectedRound,now=new Date(),allowClosed=false}={}) {
+export function parseLotInfo(html,{expectedRound,now=new Date(),allowClosed=false,allowUnavailableGameData=false}={}) {
   const $=load(html), round=$('#holdCntId').val();
   if(!/^\d+$/.test(round||'')||(expectedRound&&String(expectedRound)!==round))throw new Error('Lot info round mismatch');
   const blocks=$('.kuji-set').filter((_,el)=>$(el).find('a#toto').length===1);
@@ -82,18 +82,33 @@ export function parseLotInfo(html,{expectedRound,now=new Date(),allowClosed=fals
   const sales_open_at=date(start)+`T${startTime[1]}:${startTime[2]}:00+09:00`,sales_close_at=date(end)+`T${endTime[1]}:${endTime[2]}:00+09:00`;
   if(!(Date.parse(sales_open_at)<Date.parse(sales_close_at)))throw new Error('Invalid sales interval');
   if(!allowClosed&&!(now>=new Date(sales_open_at)&&now<new Date(sales_close_at)))throw new Error('Lot info outside sales period');
+  const table=block.find('table.kobetsu-format3');
+  if(table.length!==1)throw new Error('Official fixture table missing/ambiguous');
+  // Overseas rounds may intentionally omit the entire team-data column.
+  // Discovery alone can describe that limitation; prediction parsing stays strict.
+  const columns=table.find('tr').first().children('th');
+  const withoutDataColumn=columns.length===5&&$(columns[4]).attr('colspan')==='3'
+    &&['開催日','試合開始予定時間','競技場','指定試合（ホームvsアウェイ）'].every((label,i)=>text($,columns[i+1]).replace(/\s/g,'')===label);
+  let unavailableRows=0;
   const matches=[];
-  block.find('table.kobetsu-format3 tr').each((_,tr)=>{
+  table.find('tr').each((_,tr)=>{
     const cells=$(tr).children('td');if(!cells.length)return;
     const number=Number(text($,cells[0]));if(!Number.isInteger(number)||number<1||number>13)throw new Error('Invalid official match number');
     const md=text($,cells[1]);if(!/^\d{2}\/\d{2}$/.test(md)||text($,cells[5]).toUpperCase()!=='VS')throw new Error('Invalid official fixture row');
-    const ids=new Set(cells.find('a[onclick]').map((_,el)=>/[?&]gameId=(\d+)/i.exec($(el).attr('onclick'))?.[1]).get().filter(Boolean));if(ids.size!==1)throw new Error('Official game ID missing');
+    const ids=new Set(cells.find('a[onclick]').map((_,el)=>/[?&]gameId=(\d+)/i.exec($(el).attr('onclick'))?.[1]).get().filter(Boolean));if(ids.size!==1){
+      if(!allowUnavailableGameData||ids.size!==0||!withoutDataColumn||cells.length!==7||cells.find('a').length)
+        throw new Error('Official game ID missing/ambiguous: '+number);
+      unavailableRows++;
+    }
     const [month,day]=md.split('/'),year=+sales_open_at.slice(0,4);
     const dates=[year-1,year,year+1].map(y=>`${y}-${month}-${day}`).filter(d=>{const t=Date.parse(d+'T00:00:00+09:00');return Number.isFinite(t)&&new Date(t+9*3600000).toISOString().slice(0,10)===d&&t>=Date.parse(sales_open_at)-86400000&&t<=Date.parse(sales_close_at)+14*86400000;});
     if(dates.length!==1)throw new Error('Invalid match date');
-    matches.push({number,date:md,match_date:dates[0],home:text($,cells[4]),away:text($,cells[6]),official_game_id:[...ids][0]});
+    matches.push({number,date:md,match_date:dates[0],home:text($,cells[4]),away:text($,cells[6]),official_game_id:[...ids][0]??null});
   });
   matches.sort((a,b)=>a.number-b.number);
-  if(matches.length!==13||matches.some((m,i)=>m.number!==i+1||!m.home||!m.away)||new Set(matches.map(m=>m.official_game_id)).size!==13||new Set(matches.flatMap(m=>[m.home,m.away])).size!==26)throw new Error('Expected unique official matches 1..13');
-  return {round_id:round,product:'toto',product_id:'01',sales_open_at,sales_close_at,matches};
+  if(matches.length!==13||matches.some((m,i)=>m.number!==i+1||!m.home||!m.away)||(unavailableRows===0&&new Set(matches.map(m=>m.official_game_id)).size!==13)||new Set(matches.flatMap(m=>[m.home,m.away])).size!==26)throw new Error('Expected unique official matches 1..13');
+  if(unavailableRows!==0&&unavailableRows!==13)throw new Error('Partial official game ID loss');
+  const result={round_id:round,product:'toto',product_id:'01',sales_open_at,sales_close_at,matches};
+  if(unavailableRows===13)result.data_availability={official_game_data:false,reason:'not_provided_by_source'};
+  return result;
 }

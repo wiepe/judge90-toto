@@ -11,7 +11,7 @@ export function purchaseState(data,now=new Date()){
  const checked=globalThis.Judge90DataStatus.assess(p,r,w,s,now);
  if(checked.current){try{optimizePortfolio(p.matches,100);}catch{return{current:false,code:'invalid',label:'確率データ不正 · 購入候補を停止',message:'13試合の番号・予測確率を検証できません。'};}}
  let code=checked.current?'ready':s?.state==='error'?'error':s?.state==='idle'?'idle':!p?'missing':now>=new Date(p.sales_close_at)?'closed':now<new Date(p.sales_open_at)?'not_open':'stale';
- return {...checked,code,label:code==='idle'&&s?.reason==='unsupported_competition'?'第'+s.target_round_id+'回は未対応大会を含む · 予測の対応待ち':({ready:'購入候補を確認できます',error:'取得失敗 · 購入候補を停止',idle:'販売対象なし · 過去予測',missing:'未更新 · データ未取得',closed:'販売終了 · 過去予測',not_open:'販売開始前',stale:'最新性未確認 · 購入候補を停止'})[code]};
+ return {...checked,code,label:code==='idle'&&s?.reason==='official_game_data_unavailable'?'第'+s.target_round_id+'回 · 予測用データの提供なし':code==='idle'&&s?.reason==='unsupported_competition'?'第'+s.target_round_id+'回は未対応大会を含む · 予測の対応待ち':({ready:'購入候補を確認できます',error:'取得失敗 · 購入候補を停止',idle:'販売対象なし · 過去予測',missing:'未更新 · データ未取得',closed:'販売終了 · 過去予測',not_open:'販売開始前',stale:'最新性未確認 · 購入候補を停止'})[code]};
 }
 export function navigate(doc,hash='#forecast'){
  const target=['forecast','purchase','performance'].includes(hash.slice(1))?hash.slice(1):'forecast';
@@ -21,7 +21,7 @@ export function navigate(doc,hash='#forecast'){
 export function renderDashboard(doc,data,now=new Date()){
  const openNumbers=new Set([...doc.querySelectorAll('.match-card')].filter(c=>c.querySelector('details')?.open).map(c=>c.dataset.number));
  const state=purchaseState(data,now),p=data.predictions,matches=[...(p?.matches||[])].sort((a,b)=>a.number-b.number);
- doc.getElementById('roundTitle').textContent=p?.round_id?'第'+p.round_id+'回 toto'+(data.status?.reason==='unsupported_competition'?'（保存予測）':''):'開催回未取得';
+ doc.getElementById('roundTitle').textContent=p?.round_id?'第'+p.round_id+'回 toto'+(['unsupported_competition','official_game_data_unavailable'].includes(data.status?.reason)?'（保存予測）':''):'開催回未取得';
  const banner=doc.getElementById('purchaseState');banner.textContent=state.label;banner.dataset.state=state.code;banner.title=state.message;
  const date=new Date(p?.updated_at);doc.getElementById('freshness').textContent=Number.isFinite(date.getTime())?'予測更新 '+date.toLocaleString('ja-JP',{timeZone:'Asia/Tokyo'})+' JST ／ 締切 '+new Date(p.sales_close_at).toLocaleString('ja-JP',{timeZone:'Asia/Tokyo'}):'予測更新日時：未取得';
  doc.getElementById('pickNotice').textContent=state.current?'本命13個は100円の1口。予算別のダブル・トリプルは「購入」へ。':'過去・未検証の予測です。最新の購入候補として使わないでください。';

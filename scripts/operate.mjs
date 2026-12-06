@@ -20,7 +20,7 @@ export async function discover({fetcher=fetchText,now=new Date()}={}) {
   const ids=new Set([...(initial?[initial.round_id]:[]),...advertisedRounds(html)]);
   const candidates=[];const errors=[];
   if(initial)candidates.push(initial);
-  for(const id of ids) {if(id===initial?.round_id)continue;try{candidates.push(parseLotInfo(await fetcher(lotEndpoint+'?holdCntId='+id),{expectedRound:id,allowClosed:true,now}));}catch(e){if(!e.message.includes('does not offer 13-match toto'))errors.push(e.message);}}
+  for(const id of ids) {if(id===initial?.round_id)continue;try{candidates.push(parseLotInfo(await fetcher(lotEndpoint+'?holdCntId='+id),{expectedRound:id,allowClosed:true,allowUnavailableGameData:true,now}));}catch(e){if(!e.message.includes('does not offer 13-match toto'))errors.push(`round ${id}: ${e.message}`);}}
   const open=candidates.filter(r=>now>=new Date(r.sales_open_at)&&now<new Date(r.sales_close_at)).sort((a,b)=>Date.parse(a.sales_close_at)-Date.parse(b.sales_close_at)||Number(a.round_id)-Number(b.round_id));
   if(open.length)return open[0];
   // Fail visibly if an advertised page cannot be verified, rather than report a healthy idle state.
@@ -53,6 +53,11 @@ export async function operate({root=process.cwd(),now=()=>new Date(),discoverRou
         saveJSON(join(root,'data/update_status.json'),status);record(status);return status;
       }
       if(performance.now()-executionStart>25*60000)throw new Error('Operation execution budget exhausted');
+      if(round.data_availability?.official_game_data===false){
+        if(resultError)throw new Error('Result reconciliation failed: '+resultError);
+        const status={state:'idle',reason:'official_game_data_unavailable',checked_at:now().toISOString(),target_round_id:round.round_id,target_sales_close_at:round.sales_close_at,previous_data_retained:true,result_error:null,unavailable_matches:round.matches.map(({number,home,away,match_date})=>({number,home,away,match_date})),message:`第${round.round_id}回の13試合は確認できましたが、公式ページに対戦チームデータ・試合IDが提供されていないため、現行モデルでは予測できません。表示中は前回の保存予測です。購入候補は停止し、結果照合と次回開催回の定期確認を継続します。`};
+        saveJSON(join(root,'data/update_status.json'),status);record(status);return status;
+      }
       const publication=publicationWindow(round,now());
       if(!publication.on_time)throw new Error('Sales close is less than 30 minutes away; retaining last forecast');
       // Real discovery always supplies 13 parsed games; minimal injected test
@@ -71,7 +76,7 @@ export async function operate({root=process.cwd(),now=()=>new Date(),discoverRou
       record({state:'success',attempt,round_id:round.round_id,dataset_id:status.dataset_id,publication:status.publication,result_error:resultError||null});return status;
     }catch(e){last=e;record({state:'attempt_error',attempt,error:e.message});
       // Access refusals must not be bypassed; deterministic registry errors need a code fix, not more requests.
-      if(/robots\.txt|HTTP (401|403|429)|Unknown team:|Ambiguous team alias:|Duplicate team ID:|Sales close|30 minutes|execution budget/.test(e.message)||attempt===attempts)break;
+      if(/robots\.txt|HTTP (401|403|429)|Unknown team:|Ambiguous team alias:|Duplicate team ID:|Sales close|30 minutes|execution budget|Result reconciliation failed:/.test(e.message)||attempt===attempts)break;
       await wait(attempt*30000);
     }
   }
