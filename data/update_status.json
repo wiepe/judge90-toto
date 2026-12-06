@@ -1,7 +1,7 @@
 {
   "state": "idle",
   "reason": "official_game_data_unavailable",
-  "checked_at": "2026-12-06T17:57:10.195Z",
+  "checked_at": "2026-12-06T18:53:35.512Z",
   "target_round_id": "1678",
   "target_sales_close_at": "2026-12-08T19:00:00+09:00",
   "previous_data_retained": true,
