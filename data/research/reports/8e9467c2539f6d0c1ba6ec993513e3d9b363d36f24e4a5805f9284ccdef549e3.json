@@ -1,0 +1,3417 @@
+{
+  "decision": "collect_new_prospective_data",
+  "proposal_eligible": false,
+  "selected": "poisson",
+  "experiment_id": "e1f51e121e71c6e344b5f966fe084e08953d3d81360b61596048905286ebad7c",
+  "production_model_changed": false,
+  "checks": {},
+  "metrics": {
+    "current": {
+      "overall": {
+        "n": 187,
+        "hits": 90,
+        "accuracy": 0.48128342245989303,
+        "logloss": 1.0493172068602994,
+        "brier": 0.6309965003450403,
+        "draw_actual": 42,
+        "draw_picks": 0,
+        "draw_hits": 0,
+        "draw_precision": null,
+        "draw_recall": 0.0,
+        "calibration_bins": [
+          {
+            "lower": 0,
+            "upper": 0.4,
+            "n": 75,
+            "mean_probability": 0.37196937107085043,
+            "observed_accuracy": 0.41333333333333333
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 81,
+            "mean_probability": 0.45258238747654284,
+            "observed_accuracy": 0.5185185185185185
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 28,
+            "mean_probability": 0.5399341468965814,
+            "observed_accuracy": 0.5357142857142857
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "n": 3,
+            "mean_probability": 0.6175179505493749,
+            "observed_accuracy": 0.6666666666666666
+          }
+        ],
+        "draw_brier": 0.17612480994321594,
+        "draw_calibration": [
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 146,
+            "mean_probability": 0.272729457385662,
+            "observed_draw_rate": 0.21232876712328766
+          },
+          {
+            "lower": 0.3,
+            "upper": 0.4,
+            "n": 41,
+            "mean_probability": 0.3053551580095339,
+            "observed_draw_rate": 0.2682926829268293
+          }
+        ]
+      },
+      "by_league": {
+        "J1": {
+          "n": 51,
+          "hits": 18,
+          "accuracy": 0.35294117647058826,
+          "logloss": 1.1055035617847213,
+          "brier": 0.6720101371855555,
+          "draw_actual": 18,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 17,
+              "mean_probability": 0.37110265368222745,
+              "observed_accuracy": 0.29411764705882354
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 25,
+              "mean_probability": 0.4502140380329789,
+              "observed_accuracy": 0.4
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 8,
+              "mean_probability": 0.5557986305167915,
+              "observed_accuracy": 0.25
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 1,
+              "mean_probability": 0.6270113377650361,
+              "observed_accuracy": 1.0
+            }
+          ],
+          "draw_brier": 0.23467201719390182,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 41,
+              "mean_probability": 0.27045166593330155,
+              "observed_draw_rate": 0.34146341463414637
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 10,
+              "mean_probability": 0.30557349970291153,
+              "observed_draw_rate": 0.4
+            }
+          ]
+        },
+        "J2": {
+          "n": 69,
+          "hits": 41,
+          "accuracy": 0.5942028985507246,
+          "logloss": 0.9884451825005122,
+          "brier": 0.5876773159461286,
+          "draw_actual": 10,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 26,
+              "mean_probability": 0.37154203454292334,
+              "observed_accuracy": 0.46153846153846156
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 32,
+              "mean_probability": 0.45455426404891375,
+              "observed_accuracy": 0.625
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 11,
+              "mean_probability": 0.5296165507401664,
+              "observed_accuracy": 0.8181818181818182
+            }
+          ],
+          "draw_brier": 0.1388823297906418,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 54,
+              "mean_probability": 0.27318048091664654,
+              "observed_draw_rate": 0.09259259259259259
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 15,
+              "mean_probability": 0.3046834730701398,
+              "observed_draw_rate": 0.3333333333333333
+            }
+          ]
+        },
+        "J3": {
+          "n": 67,
+          "hits": 31,
+          "accuracy": 0.4626865671641791,
+          "logloss": 1.0692375886465653,
+          "brier": 0.6443894592205426,
+          "draw_actual": 14,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 32,
+              "mean_probability": 0.3727770256124972,
+              "observed_accuracy": 0.4375
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 24,
+              "mean_probability": 0.4524202493837608,
+              "observed_accuracy": 0.5
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 9,
+              "mean_probability": 0.5384427789809014,
+              "observed_accuracy": 0.4444444444444444
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 2,
+              "mean_probability": 0.6127712569415442,
+              "observed_accuracy": 0.5
+            }
+          ],
+          "draw_brier": 0.16991322129758377,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 51,
+              "mean_probability": 0.27408306873612526,
+              "observed_draw_rate": 0.23529411764705882
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 16,
+              "mean_probability": 0.305848399081855,
+              "observed_draw_rate": 0.125
+            }
+          ]
+        }
+      }
+    },
+    "league_mean": {
+      "overall": {
+        "n": 187,
+        "hits": 81,
+        "accuracy": 0.43315508021390375,
+        "logloss": 1.068066504302048,
+        "brier": 0.6468584787000987,
+        "draw_actual": 42,
+        "draw_picks": 0,
+        "draw_hits": 0,
+        "draw_precision": null,
+        "draw_recall": 0.0,
+        "calibration_bins": [
+          {
+            "lower": 0,
+            "upper": 0.4,
+            "n": 69,
+            "mean_probability": 0.3894267500575843,
+            "observed_accuracy": 0.463768115942029
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 118,
+            "mean_probability": 0.42219006506336615,
+            "observed_accuracy": 0.4152542372881356
+          }
+        ],
+        "draw_brier": 0.17544632328478127,
+        "draw_calibration": [
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 187,
+            "mean_probability": 0.2607307074491777,
+            "observed_draw_rate": 0.22459893048128343
+          }
+        ]
+      },
+      "by_league": {
+        "J1": {
+          "n": 51,
+          "hits": 20,
+          "accuracy": 0.39215686274509803,
+          "logloss": 1.1011160283464978,
+          "brier": 0.667526630861135,
+          "draw_actual": 18,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 51,
+              "mean_probability": 0.4141575556940658,
+              "observed_accuracy": 0.39215686274509803
+            }
+          ],
+          "draw_brier": 0.23505431379082162,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 51,
+              "mean_probability": 0.2715404846493284,
+              "observed_draw_rate": 0.35294117647058826
+            }
+          ]
+        },
+        "J2": {
+          "n": 69,
+          "hits": 32,
+          "accuracy": 0.463768115942029,
+          "logloss": 1.0500560408892734,
+          "brier": 0.6354166923457534,
+          "draw_actual": 10,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 69,
+              "mean_probability": 0.3894267500575843,
+              "observed_accuracy": 0.463768115942029
+            }
+          ],
+          "draw_brier": 0.14007618294167698,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 69,
+              "mean_probability": 0.27083751738565465,
+              "observed_draw_rate": 0.14492753623188406
+            }
+          ]
+        },
+        "J3": {
+          "n": 67,
+          "hits": 29,
+          "accuracy": 0.43283582089552236,
+          "logloss": 1.061457493096295,
+          "brier": 0.6429093368827401,
+          "draw_actual": 14,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 67,
+              "mean_probability": 0.42830436323999754,
+              "observed_accuracy": 0.43283582089552236
+            }
+          ],
+          "draw_brier": 0.16649904220815637,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 67,
+              "mean_probability": 0.2420938638249302,
+              "observed_draw_rate": 0.208955223880597
+            }
+          ]
+        }
+      }
+    },
+    "elo": {
+      "overall": {
+        "n": 187,
+        "hits": 86,
+        "accuracy": 0.45989304812834225,
+        "logloss": 1.0623089988228478,
+        "brier": 0.6383650158813706,
+        "draw_actual": 42,
+        "draw_picks": 0,
+        "draw_hits": 0,
+        "draw_precision": null,
+        "draw_recall": 0.0,
+        "calibration_bins": [
+          {
+            "lower": 0,
+            "upper": 0.4,
+            "n": 49,
+            "mean_probability": 0.37276151569508,
+            "observed_accuracy": 0.40816326530612246
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 93,
+            "mean_probability": 0.4493321358110872,
+            "observed_accuracy": 0.43010752688172044
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 32,
+            "mean_probability": 0.5505471255185207,
+            "observed_accuracy": 0.53125
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "n": 13,
+            "mean_probability": 0.6390423541704815,
+            "observed_accuracy": 0.6923076923076923
+          }
+        ],
+        "draw_brier": 0.17694212088300185,
+        "draw_calibration": [
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 187,
+            "mean_probability": 0.2861120176143938,
+            "observed_draw_rate": 0.22459893048128343
+          }
+        ]
+      },
+      "by_league": {
+        "J1": {
+          "n": 51,
+          "hits": 20,
+          "accuracy": 0.39215686274509803,
+          "logloss": 1.1234702816130206,
+          "brier": 0.6871550633889404,
+          "draw_actual": 18,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 13,
+              "mean_probability": 0.37341008146190774,
+              "observed_accuracy": 0.46153846153846156
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 24,
+              "mean_probability": 0.4511619219396019,
+              "observed_accuracy": 0.4166666666666667
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 10,
+              "mean_probability": 0.5570816470009119,
+              "observed_accuracy": 0.3
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 4,
+              "mean_probability": 0.6450369123155325,
+              "observed_accuracy": 0.25
+            }
+          ],
+          "draw_brier": 0.23506232916251768,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 51,
+              "mean_probability": 0.284357397423567,
+              "observed_draw_rate": 0.35294117647058826
+            }
+          ]
+        },
+        "J2": {
+          "n": 69,
+          "hits": 38,
+          "accuracy": 0.5507246376811594,
+          "logloss": 0.9812107614687212,
+          "brier": 0.5808332347532337,
+          "draw_actual": 10,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 16,
+              "mean_probability": 0.37368264683307884,
+              "observed_accuracy": 0.375
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 38,
+              "mean_probability": 0.4462552669364772,
+              "observed_accuracy": 0.5
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 10,
+              "mean_probability": 0.5561924068605275,
+              "observed_accuracy": 0.8
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 5,
+              "mean_probability": 0.6370283151632009,
+              "observed_accuracy": 1.0
+            }
+          ],
+          "draw_brier": 0.14171221571764095,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 69,
+              "mean_probability": 0.2864125596515935,
+              "observed_draw_rate": 0.14492753623188406
+            }
+          ]
+        },
+        "J3": {
+          "n": 67,
+          "hits": 28,
+          "accuracy": 0.417910447761194,
+          "logloss": 1.0992724757651742,
+          "brier": 0.660475470731451,
+          "draw_actual": 14,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 20,
+              "mean_probability": 0.37160304303624303,
+              "observed_accuracy": 0.4
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 31,
+              "mean_probability": 0.4516871729127268,
+              "observed_accuracy": 0.3548387096774194
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 12,
+              "mean_probability": 0.5403972898315225,
+              "observed_accuracy": 0.5
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 4,
+              "mean_probability": 0.6355653447845315,
+              "observed_accuracy": 0.75
+            }
+          ],
+          "draw_brier": 0.16898290945247338,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 67,
+              "mean_probability": 0.2871381105870116,
+              "observed_draw_rate": 0.208955223880597
+            }
+          ]
+        }
+      }
+    },
+    "poisson": {
+      "overall": {
+        "n": 187,
+        "hits": 85,
+        "accuracy": 0.45454545454545453,
+        "logloss": 1.0651647263089474,
+        "brier": 0.6433341661700528,
+        "draw_actual": 42,
+        "draw_picks": 2,
+        "draw_hits": 0,
+        "draw_precision": 0.0,
+        "draw_recall": 0.0,
+        "calibration_bins": [
+          {
+            "lower": 0,
+            "upper": 0.4,
+            "n": 39,
+            "mean_probability": 0.37421051922842746,
+            "observed_accuracy": 0.38461538461538464
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 84,
+            "mean_probability": 0.4440195048164699,
+            "observed_accuracy": 0.4523809523809524
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 45,
+            "mean_probability": 0.5471508930816587,
+            "observed_accuracy": 0.4888888888888889
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "n": 18,
+            "mean_probability": 0.6410398899462902,
+            "observed_accuracy": 0.5555555555555556
+          },
+          {
+            "lower": 0.7,
+            "upper": 1,
+            "n": 1,
+            "mean_probability": 0.7038221417744199,
+            "observed_accuracy": 0.0
+          }
+        ],
+        "draw_brier": 0.1769177289931282,
+        "draw_calibration": [
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 7,
+            "mean_probability": 0.1859128845536385,
+            "observed_draw_rate": 0.0
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 162,
+            "mean_probability": 0.2509576104646967,
+            "observed_draw_rate": 0.24691358024691357
+          },
+          {
+            "lower": 0.3,
+            "upper": 0.4,
+            "n": 18,
+            "mean_probability": 0.3182710553108391,
+            "observed_draw_rate": 0.1111111111111111
+          }
+        ]
+      },
+      "by_league": {
+        "J1": {
+          "n": 51,
+          "hits": 17,
+          "accuracy": 0.3333333333333333,
+          "logloss": 1.152480027921415,
+          "brier": 0.7088322138878439,
+          "draw_actual": 18,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 8,
+              "mean_probability": 0.3769179049720899,
+              "observed_accuracy": 0.125
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 22,
+              "mean_probability": 0.44389352655309705,
+              "observed_accuracy": 0.36363636363636365
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 14,
+              "mean_probability": 0.5483842099117372,
+              "observed_accuracy": 0.5
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 6,
+              "mean_probability": 0.6429930236016578,
+              "observed_accuracy": 0.16666666666666666
+            },
+            {
+              "lower": 0.7,
+              "upper": 1,
+              "n": 1,
+              "mean_probability": 0.7038221417744199,
+              "observed_accuracy": 0.0
+            }
+          ],
+          "draw_brier": 0.24021166570355487,
+          "draw_calibration": [
+            {
+              "lower": 0.1,
+              "upper": 0.2,
+              "n": 2,
+              "mean_probability": 0.19363814095417542,
+              "observed_draw_rate": 0.0
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 47,
+              "mean_probability": 0.24992140530833226,
+              "observed_draw_rate": 0.3617021276595745
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 2,
+              "mean_probability": 0.30322992952282035,
+              "observed_draw_rate": 0.5
+            }
+          ]
+        },
+        "J2": {
+          "n": 69,
+          "hits": 37,
+          "accuracy": 0.5362318840579711,
+          "logloss": 0.9825185296470026,
+          "brier": 0.5838177551519937,
+          "draw_actual": 10,
+          "draw_picks": 1,
+          "draw_hits": 0,
+          "draw_precision": 0.0,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 16,
+              "mean_probability": 0.37378000078395573,
+              "observed_accuracy": 0.375
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 35,
+              "mean_probability": 0.4451789015412473,
+              "observed_accuracy": 0.5142857142857142
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 15,
+              "mean_probability": 0.5504023673079362,
+              "observed_accuracy": 0.6666666666666666
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 3,
+              "mean_probability": 0.6236690987870271,
+              "observed_accuracy": 1.0
+            }
+          ],
+          "draw_brier": 0.13713545543307723,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 59,
+              "mean_probability": 0.25165503196221917,
+              "observed_draw_rate": 0.15254237288135594
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 10,
+              "mean_probability": 0.31320593502718197,
+              "observed_draw_rate": 0.1
+            }
+          ]
+        },
+        "J3": {
+          "n": 67,
+          "hits": 31,
+          "accuracy": 0.4626865671641791,
+          "logloss": 1.0838140873154898,
+          "brier": 0.6547704635825715,
+          "draw_actual": 14,
+          "draw_picks": 1,
+          "draw_hits": 0,
+          "draw_precision": 0.0,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 15,
+              "mean_probability": 0.3732257998392439,
+              "observed_accuracy": 0.5333333333333333
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 27,
+              "mean_probability": 0.4426192320915439,
+              "observed_accuracy": 0.4444444444444444
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 16,
+              "mean_probability": 0.5430234837682042,
+              "observed_accuracy": 0.3125
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 9,
+              "mean_probability": 0.6455280645624665,
+              "observed_accuracy": 0.6666666666666666
+            }
+          ],
+          "draw_brier": 0.1697085663574828,
+          "draw_calibration": [
+            {
+              "lower": 0.1,
+              "upper": 0.2,
+              "n": 5,
+              "mean_probability": 0.18282278199342375,
+              "observed_draw_rate": 0.0
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 56,
+              "mean_probability": 0.25109249928604155,
+              "observed_draw_rate": 0.25
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 6,
+              "mean_probability": 0.33172663104627403,
+              "observed_draw_rate": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "dixon_coles": {
+      "overall": {
+        "n": 187,
+        "hits": 85,
+        "accuracy": 0.45454545454545453,
+        "logloss": 1.0633565954484527,
+        "brier": 0.6424939001238744,
+        "draw_actual": 42,
+        "draw_picks": 0,
+        "draw_hits": 0,
+        "draw_precision": null,
+        "draw_recall": 0.0,
+        "calibration_bins": [
+          {
+            "lower": 0,
+            "upper": 0.4,
+            "n": 37,
+            "mean_probability": 0.3773846292377333,
+            "observed_accuracy": 0.3783783783783784
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 85,
+            "mean_probability": 0.4464811607776475,
+            "observed_accuracy": 0.4588235294117647
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 44,
+            "mean_probability": 0.54736542861089,
+            "observed_accuracy": 0.4772727272727273
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "n": 19,
+            "mean_probability": 0.6368209375406894,
+            "observed_accuracy": 0.5789473684210527
+          },
+          {
+            "lower": 0.7,
+            "upper": 1,
+            "n": 2,
+            "mean_probability": 0.702965762843847,
+            "observed_accuracy": 0.0
+          }
+        ],
+        "draw_brier": 0.17639623079963238,
+        "draw_calibration": [
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 12,
+            "mean_probability": 0.18438139835476153,
+            "observed_draw_rate": 0.16666666666666666
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 162,
+            "mean_probability": 0.2458808723675692,
+            "observed_draw_rate": 0.24074074074074073
+          },
+          {
+            "lower": 0.3,
+            "upper": 0.4,
+            "n": 13,
+            "mean_probability": 0.3154076081448606,
+            "observed_draw_rate": 0.07692307692307693
+          }
+        ]
+      },
+      "by_league": {
+        "J1": {
+          "n": 51,
+          "hits": 17,
+          "accuracy": 0.3333333333333333,
+          "logloss": 1.1521367559155025,
+          "brier": 0.7085413256279338,
+          "draw_actual": 18,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 8,
+              "mean_probability": 0.3760062890690871,
+              "observed_accuracy": 0.125
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 22,
+              "mean_probability": 0.44326219946076056,
+              "observed_accuracy": 0.36363636363636365
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 14,
+              "mean_probability": 0.5477655738906456,
+              "observed_accuracy": 0.5
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 6,
+              "mean_probability": 0.6423792714638743,
+              "observed_accuracy": 0.16666666666666666
+            },
+            {
+              "lower": 0.7,
+              "upper": 1,
+              "n": 1,
+              "mean_probability": 0.7030001833824265,
+              "observed_accuracy": 0.0
+            }
+          ],
+          "draw_brier": 0.23997449096992426,
+          "draw_calibration": [
+            {
+              "lower": 0.1,
+              "upper": 0.2,
+              "n": 2,
+              "mean_probability": 0.19582276768557863,
+              "observed_draw_rate": 0.0
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 45,
+              "mean_probability": 0.24901730906671932,
+              "observed_draw_rate": 0.37777777777777777
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 4,
+              "mean_probability": 0.30306889879977333,
+              "observed_draw_rate": 0.25
+            }
+          ]
+        },
+        "J2": {
+          "n": 69,
+          "hits": 37,
+          "accuracy": 0.5362318840579711,
+          "logloss": 0.9822029384526363,
+          "brier": 0.5836917777840149,
+          "draw_actual": 10,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 18,
+              "mean_probability": 0.37790222125281386,
+              "observed_accuracy": 0.3888888888888889
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 33,
+              "mean_probability": 0.4494838173291816,
+              "observed_accuracy": 0.5151515151515151
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 14,
+              "mean_probability": 0.5479751468641725,
+              "observed_accuracy": 0.7142857142857143
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 4,
+              "mean_probability": 0.6188034760395824,
+              "observed_accuracy": 0.75
+            }
+          ],
+          "draw_brier": 0.13700301255551872,
+          "draw_calibration": [
+            {
+              "lower": 0.1,
+              "upper": 0.2,
+              "n": 1,
+              "mean_probability": 0.1981820104185848,
+              "observed_draw_rate": 0.0
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 61,
+              "mean_probability": 0.25199425614897203,
+              "observed_draw_rate": 0.16393442622950818
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 7,
+              "mean_probability": 0.31616620211682883,
+              "observed_draw_rate": 0.0
+            }
+          ]
+        },
+        "J3": {
+          "n": 67,
+          "hits": 31,
+          "accuracy": 0.4626865671641791,
+          "logloss": 1.0793538215513152,
+          "brier": 0.6527764037170577,
+          "draw_actual": 14,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 11,
+              "mean_probability": 0.3775400896993439,
+              "observed_accuracy": 0.5454545454545454
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 30,
+              "mean_probability": 0.44553881020334357,
+              "observed_accuracy": 0.4666666666666667
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 16,
+              "mean_probability": 0.5464817980194816,
+              "observed_accuracy": 0.25
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 9,
+              "mean_probability": 0.6411231422590584,
+              "observed_accuracy": 0.7777777777777778
+            },
+            {
+              "lower": 0.7,
+              "upper": 1,
+              "n": 1,
+              "mean_probability": 0.7029313423052674,
+              "observed_accuracy": 0.0
+            }
+          ],
+          "draw_brier": 0.16856997393633325,
+          "draw_calibration": [
+            {
+              "lower": 0.1,
+              "upper": 0.2,
+              "n": 9,
+              "mean_probability": 0.18030547049637732,
+              "observed_draw_rate": 0.2222222222222222
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 56,
+              "mean_probability": 0.23670129982958127,
+              "observed_draw_rate": 0.21428571428571427
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 2,
+              "mean_probability": 0.3374299479331462,
+              "observed_draw_rate": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "ensemble": {
+      "overall": {
+        "n": 187,
+        "hits": 86,
+        "accuracy": 0.45989304812834225,
+        "logloss": 1.0607072428373001,
+        "brier": 0.6395787287228749,
+        "draw_actual": 42,
+        "draw_picks": 0,
+        "draw_hits": 0,
+        "draw_precision": null,
+        "draw_recall": 0.0,
+        "calibration_bins": [
+          {
+            "lower": 0,
+            "upper": 0.4,
+            "n": 49,
+            "mean_probability": 0.3790912153446715,
+            "observed_accuracy": 0.3469387755102041
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 79,
+            "mean_probability": 0.44919124950722644,
+            "observed_accuracy": 0.4936708860759494
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 41,
+            "mean_probability": 0.5417471974092208,
+            "observed_accuracy": 0.5121951219512195
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "n": 18,
+            "mean_probability": 0.6356156096446449,
+            "observed_accuracy": 0.5
+          }
+        ],
+        "draw_brier": 0.17627003987239728,
+        "draw_calibration": [
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 2,
+            "mean_probability": 0.1925213214415205,
+            "observed_draw_rate": 0.0
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 171,
+            "mean_probability": 0.25952380411527404,
+            "observed_draw_rate": 0.23391812865497075
+          },
+          {
+            "lower": 0.3,
+            "upper": 0.4,
+            "n": 14,
+            "mean_probability": 0.3105496892034509,
+            "observed_draw_rate": 0.14285714285714285
+          }
+        ]
+      },
+      "by_league": {
+        "J1": {
+          "n": 51,
+          "hits": 19,
+          "accuracy": 0.37254901960784315,
+          "logloss": 1.140675678155001,
+          "brier": 0.7002271444324812,
+          "draw_actual": 18,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 13,
+              "mean_probability": 0.37886330917739497,
+              "observed_accuracy": 0.3076923076923077
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 19,
+              "mean_probability": 0.4512754655261498,
+              "observed_accuracy": 0.42105263157894735
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 11,
+              "mean_probability": 0.5410957533152518,
+              "observed_accuracy": 0.45454545454545453
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 8,
+              "mean_probability": 0.6309704044146813,
+              "observed_accuracy": 0.25
+            }
+          ],
+          "draw_brier": 0.23804589392441225,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 49,
+              "mean_probability": 0.26013349709461747,
+              "observed_draw_rate": 0.3469387755102041
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 2,
+              "mean_probability": 0.3020575707852291,
+              "observed_draw_rate": 0.5
+            }
+          ]
+        },
+        "J2": {
+          "n": 69,
+          "hits": 37,
+          "accuracy": 0.5362318840579711,
+          "logloss": 0.9787826194271538,
+          "brier": 0.5805731769467313,
+          "draw_actual": 10,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 18,
+              "mean_probability": 0.37965139013189636,
+              "observed_accuracy": 0.2777777777777778
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 36,
+              "mean_probability": 0.4502978557917272,
+              "observed_accuracy": 0.5555555555555556
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 12,
+              "mean_probability": 0.5526041467604416,
+              "observed_accuracy": 0.75
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 3,
+              "mean_probability": 0.6291271315359199,
+              "observed_accuracy": 1.0
+            }
+          ],
+          "draw_brier": 0.13827269956044283,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 62,
+              "mean_probability": 0.26349546264678037,
+              "observed_draw_rate": 0.14516129032258066
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 7,
+              "mean_probability": 0.3102386595250109,
+              "observed_draw_rate": 0.14285714285714285
+            }
+          ]
+        },
+        "J3": {
+          "n": 67,
+          "hits": 30,
+          "accuracy": 0.44776119402985076,
+          "logloss": 1.0842058818536784,
+          "brier": 0.6541804282954716,
+          "draw_actual": 14,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 18,
+              "mean_probability": 0.3786956394560353,
+              "observed_accuracy": 0.4444444444444444
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 24,
+              "mean_probability": 0.4458813357321619,
+              "observed_accuracy": 0.4583333333333333
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 18,
+              "mean_probability": 0.5349073358991655,
+              "observed_accuracy": 0.3888888888888889
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 7,
+              "mean_probability": 0.6437051919540567,
+              "observed_accuracy": 0.5714285714285714
+            }
+          ],
+          "draw_brier": 0.1683782178555629,
+          "draw_calibration": [
+            {
+              "lower": 0.1,
+              "upper": 0.2,
+              "n": 2,
+              "mean_probability": 0.1925213214415205,
+              "observed_draw_rate": 0.0
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 60,
+              "mean_probability": 0.2549218410329203,
+              "observed_draw_rate": 0.23333333333333334
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 5,
+              "mean_probability": 0.3143819781205558,
+              "observed_draw_rate": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "calibrated_ensemble": {
+      "overall": {
+        "n": 187,
+        "hits": 86,
+        "accuracy": 0.45989304812834225,
+        "logloss": 1.0553213230207168,
+        "brier": 0.6366537780598756,
+        "draw_actual": 42,
+        "draw_picks": 0,
+        "draw_hits": 0,
+        "draw_precision": null,
+        "draw_recall": 0.0,
+        "calibration_bins": [
+          {
+            "lower": 0,
+            "upper": 0.4,
+            "n": 54,
+            "mean_probability": 0.3779273255588527,
+            "observed_accuracy": 0.35185185185185186
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 101,
+            "mean_probability": 0.44059472616117057,
+            "observed_accuracy": 0.4752475247524752
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 32,
+            "mean_probability": 0.543516484014661,
+            "observed_accuracy": 0.59375
+          }
+        ],
+        "draw_brier": 0.17605168606276964,
+        "draw_calibration": [
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 183,
+            "mean_probability": 0.26397967445087883,
+            "observed_draw_rate": 0.22950819672131148
+          },
+          {
+            "lower": 0.3,
+            "upper": 0.4,
+            "n": 4,
+            "mean_probability": 0.3069691246827636,
+            "observed_draw_rate": 0.0
+          }
+        ]
+      },
+      "by_league": {
+        "J1": {
+          "n": 51,
+          "hits": 19,
+          "accuracy": 0.37254901960784315,
+          "logloss": 1.122349805713664,
+          "brier": 0.6856608350124352,
+          "draw_actual": 18,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 13,
+              "mean_probability": 0.37592683245664177,
+              "observed_accuracy": 0.3076923076923077
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 26,
+              "mean_probability": 0.44022206736446257,
+              "observed_accuracy": 0.4230769230769231
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 12,
+              "mean_probability": 0.5449350713415141,
+              "observed_accuracy": 0.3333333333333333
+            }
+          ],
+          "draw_brier": 0.23648736457954528,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 51,
+              "mean_probability": 0.2648561864442981,
+              "observed_draw_rate": 0.35294117647058826
+            }
+          ]
+        },
+        "J2": {
+          "n": 69,
+          "hits": 37,
+          "accuracy": 0.5362318840579711,
+          "logloss": 0.9914170923242009,
+          "brier": 0.5910558359938214,
+          "draw_actual": 10,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 22,
+              "mean_probability": 0.38005088484353905,
+              "observed_accuracy": 0.2727272727272727
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 38,
+              "mean_probability": 0.4371963416891585,
+              "observed_accuracy": 0.6052631578947368
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 9,
+              "mean_probability": 0.5350202956240212,
+              "observed_accuracy": 0.8888888888888888
+            }
+          ],
+          "draw_brier": 0.13861539770643586,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 67,
+              "mean_probability": 0.26740262713854007,
+              "observed_draw_rate": 0.14925373134328357
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 2,
+              "mean_probability": 0.30508765559446555,
+              "observed_draw_rate": 0.0
+            }
+          ]
+        },
+        "J3": {
+          "n": 67,
+          "hits": 30,
+          "accuracy": 0.44776119402985076,
+          "logloss": 1.0701114618374228,
+          "brier": 0.6463089735520726,
+          "draw_actual": 14,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 19,
+              "mean_probability": 0.376837225878097,
+              "observed_accuracy": 0.47368421052631576
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 37,
+              "mean_probability": 0.44434682720578866,
+              "observed_accuracy": 0.3783783783783784
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 11,
+              "mean_probability": 0.5489203610686176,
+              "observed_accuracy": 0.6363636363636364
+            }
+          ],
+          "draw_brier": 0.16860219788712,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 65,
+              "mean_probability": 0.2597636753472221,
+              "observed_draw_rate": 0.2153846153846154
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 2,
+              "mean_probability": 0.3088505937710616,
+              "observed_draw_rate": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "calibrated_dc": {
+      "overall": {
+        "n": 187,
+        "hits": 85,
+        "accuracy": 0.45454545454545453,
+        "logloss": 1.057784561097284,
+        "brier": 0.6388394166056608,
+        "draw_actual": 42,
+        "draw_picks": 0,
+        "draw_hits": 0,
+        "draw_precision": null,
+        "draw_recall": 0.0,
+        "calibration_bins": [
+          {
+            "lower": 0,
+            "upper": 0.4,
+            "n": 60,
+            "mean_probability": 0.3781750442922228,
+            "observed_accuracy": 0.31666666666666665
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 99,
+            "mean_probability": 0.44023986239224094,
+            "observed_accuracy": 0.494949494949495
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 28,
+            "mean_probability": 0.5328958879911225,
+            "observed_accuracy": 0.6071428571428571
+          }
+        ],
+        "draw_brier": 0.17636312674215276,
+        "draw_calibration": [
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 178,
+            "mean_probability": 0.2609536198961296,
+            "observed_draw_rate": 0.23595505617977527
+          },
+          {
+            "lower": 0.3,
+            "upper": 0.4,
+            "n": 9,
+            "mean_probability": 0.30940535584701123,
+            "observed_draw_rate": 0.0
+          }
+        ]
+      },
+      "by_league": {
+        "J1": {
+          "n": 51,
+          "hits": 17,
+          "accuracy": 0.3333333333333333,
+          "logloss": 1.121971923772257,
+          "brier": 0.6852577717737356,
+          "draw_actual": 18,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 15,
+              "mean_probability": 0.37957116315179,
+              "observed_accuracy": 0.2
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 25,
+              "mean_probability": 0.43894382746884975,
+              "observed_accuracy": 0.4
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 11,
+              "mean_probability": 0.5329796841161796,
+              "observed_accuracy": 0.36363636363636365
+            }
+          ],
+          "draw_brier": 0.23576161089396688,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 50,
+              "mean_probability": 0.26640058001846745,
+              "observed_draw_rate": 0.36
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 1,
+              "mean_probability": 0.3000703610537151,
+              "observed_draw_rate": 0.0
+            }
+          ]
+        },
+        "J2": {
+          "n": 69,
+          "hits": 37,
+          "accuracy": 0.5362318840579711,
+          "logloss": 1.0027929778227571,
+          "brier": 0.5996186944669565,
+          "draw_actual": 10,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 28,
+              "mean_probability": 0.3782533095710524,
+              "observed_accuracy": 0.2857142857142857
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 34,
+              "mean_probability": 0.43964115065588527,
+              "observed_accuracy": 0.6764705882352942
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 7,
+              "mean_probability": 0.5163753101766424,
+              "observed_accuracy": 0.8571428571428571
+            }
+          ],
+          "draw_brier": 0.13966752817725578,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 63,
+              "mean_probability": 0.2665370677927937,
+              "observed_draw_rate": 0.15873015873015872
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 6,
+              "mean_probability": 0.30765320322371104,
+              "observed_draw_rate": 0.0
+            }
+          ]
+        },
+        "J3": {
+          "n": 67,
+          "hits": 31,
+          "accuracy": 0.4626865671641791,
+          "logloss": 1.0655586469109972,
+          "brier": 0.6438975317399711,
+          "draw_actual": 14,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 17,
+              "mean_probability": 0.37681426719217914,
+              "observed_accuracy": 0.47058823529411764
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 40,
+              "mean_probability": 0.4415587891952626,
+              "observed_accuracy": 0.4
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 10,
+              "mean_probability": 0.5443681167236959,
+              "observed_accuracy": 0.7
+            }
+          ],
+          "draw_brier": 0.16894034479044195,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 65,
+              "mean_probability": 0.25135200107141065,
+              "observed_draw_rate": 0.2153846153846154
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 2,
+              "mean_probability": 0.3193293111135598,
+              "observed_draw_rate": 0.0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "limitations": [
+    "2025 remains an exposed historical audit, never a new candidate selection or confirmation set. Research current uses league-only H2H from 2022, unlike production's longer cup-inclusive H2H. No production promotion is automatic."
+  ],
+  "checked_at": "2026-12-07T08:59:59.877617+00:00",
+  "shadow_only": true,
+  "pending_forecasts": 248,
+  "source_id": "2b31399bf54646edfe99a4cc6ecfa939877013ca753b331ce6704f465ae9b7e0",
+  "training_cutoff": "2026-12-07",
+  "upcoming": [
+    {
+      "id": "J1|2026-12-12|j90-c8ae978f0f5a|j90-42c6e6a171ae",
+      "date": "2026-12-12",
+      "league": "J1",
+      "home": "清水",
+      "away": "神戸",
+      "home_team_id": "j90-c8ae978f0f5a",
+      "away_team_id": "j90-42c6e6a171ae",
+      "models": {
+        "current": {
+          "1": 0.26822335059349206,
+          "0": 0.2716806100217865,
+          "2": 0.4600960393847214
+        },
+        "league_mean": {
+          "1": 0.4143681847338037,
+          "0": 0.27325208466966006,
+          "2": 0.31237973059653623
+        },
+        "elo": {
+          "1": 0.19032195638719837,
+          "0": 0.27374837858224066,
+          "2": 0.535929665030561
+        },
+        "poisson": {
+          "1": 0.20554782271312397,
+          "0": 0.26601177835404255,
+          "2": 0.5284403989328335
+        },
+        "dixon_coles": {
+          "1": 0.20538365855462506,
+          "0": 0.26632198643748883,
+          "2": 0.5282943550078861
+        },
+        "ensemble": {
+          "1": 0.20041781255164914,
+          "0": 0.26869404779125733,
+          "2": 0.5308881396570936
+        },
+        "calibrated_ensemble": {
+          "1": 0.24387282537721586,
+          "0": 0.27157075569931804,
+          "2": 0.4845564189234662
+        },
+        "calibrated_dc": {
+          "1": 0.25508452203342485,
+          "0": 0.27885080666018464,
+          "2": 0.46606467130639045
+        }
+      }
+    },
+    {
+      "id": "J1|2026-12-12|j90-30bb774d0ae0|j90-4529f8c8c42d",
+      "date": "2026-12-12",
+      "league": "J1",
+      "home": "Ｃ大阪",
+      "away": "町田",
+      "home_team_id": "j90-30bb774d0ae0",
+      "away_team_id": "j90-4529f8c8c42d",
+      "models": {
+        "current": {
+          "1": 0.24598782617243817,
+          "0": 0.26143635231870527,
+          "2": 0.49257582150885654
+        },
+        "league_mean": {
+          "1": 0.4143681847338037,
+          "0": 0.27325208466966006,
+          "2": 0.31237973059653623
+        },
+        "elo": {
+          "1": 0.2698421349119522,
+          "0": 0.29404183154402985,
+          "2": 0.4361160335440179
+        },
+        "poisson": {
+          "1": 0.21231267414520405,
+          "0": 0.23522089696005166,
+          "2": 0.5524664288947444
+        },
+        "dixon_coles": {
+          "1": 0.21219866760370748,
+          "0": 0.23547194301802205,
+          "2": 0.5523293893782706
+        },
+        "ensemble": {
+          "1": 0.23145115888695456,
+          "0": 0.2549115571740345,
+          "2": 0.513637283939011
+        },
+        "calibrated_ensemble": {
+          "1": 0.2685744454906985,
+          "0": 0.2603751864751562,
+          "2": 0.4710503680341453
+        },
+        "calibrated_dc": {
+          "1": 0.2610469429177459,
+          "0": 0.2583757433395986,
+          "2": 0.48057731374265544
+        }
+      }
+    },
+    {
+      "id": "J1|2026-12-12|j90-90d45e374e9d|j90-8090a2dd36c6",
+      "date": "2026-12-12",
+      "league": "J1",
+      "home": "Ｇ大阪",
+      "away": "東京Ｖ",
+      "home_team_id": "j90-90d45e374e9d",
+      "away_team_id": "j90-8090a2dd36c6",
+      "models": {
+        "current": {
+          "1": 0.3570201373702422,
+          "0": 0.3058352941176471,
+          "2": 0.3371445685121107
+        },
+        "league_mean": {
+          "1": 0.4143681847338037,
+          "0": 0.27325208466966006,
+          "2": 0.31237973059653623
+        },
+        "elo": {
+          "1": 0.4676544837347963,
+          "0": 0.28909586287620664,
+          "2": 0.24324965338899715
+        },
+        "poisson": {
+          "1": 0.48612344729894325,
+          "0": 0.27963224312229645,
+          "2": 0.2342443095787602
+        },
+        "dixon_coles": {
+          "1": 0.4859428267309085,
+          "0": 0.27992879051012604,
+          "2": 0.2341283827589655
+        },
+        "ensemble": {
+          "1": 0.47990691925488266,
+          "0": 0.28288563216954304,
+          "2": 0.23720744857557427
+        },
+        "calibrated_ensemble": {
+          "1": 0.44791154677487355,
+          "0": 0.27950424842824717,
+          "2": 0.2725842047968794
+        },
+        "calibrated_dc": {
+          "1": 0.4387786765272929,
+          "0": 0.2858440824557904,
+          "2": 0.27537724101691674
+        }
+      }
+    },
+    {
+      "id": "J1|2026-12-13|j90-b41dbc5583c2|j90-2c90fecc4a9d",
+      "date": "2026-12-13",
+      "league": "J1",
+      "home": "横浜FM",
+      "away": "長崎",
+      "home_team_id": "j90-b41dbc5583c2",
+      "away_team_id": "j90-2c90fecc4a9d",
+      "models": {
+        "current": {
+          "1": 0.5031541495198901,
+          "0": 0.2581481481481482,
+          "2": 0.23869770233196155
+        },
+        "league_mean": {
+          "1": 0.4143681847338037,
+          "0": 0.27325208466966006,
+          "2": 0.31237973059653623
+        },
+        "elo": {
+          "1": 0.5243559833161712,
+          "0": 0.2767836538191113,
+          "2": 0.19886036286471748
+        },
+        "poisson": {
+          "1": 0.5626455322026508,
+          "0": 0.23315809215965783,
+          "2": 0.2041963756376912
+        },
+        "dixon_coles": {
+          "1": 0.5625473176533391,
+          "0": 0.23340559987296858,
+          "2": 0.20404708247369238
+        },
+        "ensemble": {
+          "1": 0.549849611057387,
+          "0": 0.24778244861724588,
+          "2": 0.202367940325367
+        },
+        "calibrated_ensemble": {
+          "1": 0.4973220513514446,
+          "0": 0.25682305400847877,
+          "2": 0.24585489464007662
+        },
+        "calibrated_dc": {
+          "1": 0.48732121935918754,
+          "0": 0.257503415035718,
+          "2": 0.25517536560509435
+        }
+      }
+    },
+    {
+      "id": "J1|2026-12-13|j90-58d07b8a6951|j90-40ab7fc1a5a5",
+      "date": "2026-12-13",
+      "league": "J1",
+      "home": "京都",
+      "away": "千葉",
+      "home_team_id": "j90-58d07b8a6951",
+      "away_team_id": "j90-40ab7fc1a5a5",
+      "models": {
+        "current": {
+          "1": 0.44538932021777,
+          "0": 0.27639564270152506,
+          "2": 0.27821503708070494
+        },
+        "league_mean": {
+          "1": 0.4143681847338037,
+          "0": 0.27325208466966006,
+          "2": 0.31237973059653623
+        },
+        "elo": {
+          "1": 0.50307417000583,
+          "0": 0.28190763020064663,
+          "2": 0.21501819979352338
+        },
+        "poisson": {
+          "1": 0.5558098843918434,
+          "0": 0.22064824522072482,
+          "2": 0.22354187038743184
+        },
+        "dixon_coles": {
+          "1": 0.5556030373217176,
+          "0": 0.22091885939518702,
+          "2": 0.2234781032830953
+        },
+        "ensemble": {
+          "1": 0.5381623639064637,
+          "0": 0.24115824493885282,
+          "2": 0.22067939115468352
+        },
+        "calibrated_ensemble": {
+          "1": 0.48831215563861763,
+          "0": 0.25117454547782175,
+          "2": 0.26051329888356056
+        },
+        "calibrated_dc": {
+          "1": 0.48225763746329114,
+          "0": 0.24800171404978047,
+          "2": 0.2697406484869284
+        }
+      }
+    },
+    {
+      "id": "J1|2026-12-13|j90-2695cb203ac6|j90-b5e1e720fe06",
+      "date": "2026-12-13",
+      "league": "J1",
+      "home": "岡山",
+      "away": "柏",
+      "home_team_id": "j90-2695cb203ac6",
+      "away_team_id": "j90-b5e1e720fe06",
+      "models": {
+        "current": {
+          "1": 0.2881586540284281,
+          "0": 0.2811612822906941,
+          "2": 0.43068006368087774
+        },
+        "league_mean": {
+          "1": 0.4143681847338037,
+          "0": 0.27325208466966006,
+          "2": 0.31237973059653623
+        },
+        "elo": {
+          "1": 0.24056227668455318,
+          "0": 0.28850147244588953,
+          "2": 0.4709362508695573
+        },
+        "poisson": {
+          "1": 0.29216136624960126,
+          "0": 0.26942599345534557,
+          "2": 0.43841264029505317
+        },
+        "dixon_coles": {
+          "1": 0.2919920783156121,
+          "0": 0.2697411969304764,
+          "2": 0.43826672475391165
+        },
+        "ensemble": {
+          "1": 0.27490524041658887,
+          "0": 0.27588955427723716,
+          "2": 0.4492052053061741
+        },
+        "calibrated_ensemble": {
+          "1": 0.3010668291327408,
+          "0": 0.2733626115894502,
+          "2": 0.425570559277809
+        },
+        "calibrated_dc": {
+          "1": 0.3148365030586325,
+          "0": 0.27721933113019764,
+          "2": 0.40794416581116993
+        }
+      }
+    },
+    {
+      "id": "J1|2026-12-13|j90-c735c704d4d5|j90-9f1667f3fd94",
+      "date": "2026-12-13",
+      "league": "J1",
+      "home": "広島",
+      "away": "鹿島",
+      "home_team_id": "j90-c735c704d4d5",
+      "away_team_id": "j90-9f1667f3fd94",
+      "models": {
+        "current": {
+          "1": 0.440053603840878,
+          "0": 0.27811851851851854,
+          "2": 0.2818278776406035
+        },
+        "league_mean": {
+          "1": 0.4143681847338037,
+          "0": 0.27325208466966006,
+          "2": 0.31237973059653623
+        },
+        "elo": {
+          "1": 0.4377172113508817,
+          "0": 0.2938246858871766,
+          "2": 0.2684581027619417
+        },
+        "poisson": {
+          "1": 0.5089617053935548,
+          "0": 0.241856601358865,
+          "2": 0.2491816932475802
+        },
+        "dixon_coles": {
+          "1": 0.5088006292688959,
+          "0": 0.24213295741973442,
+          "2": 0.24906641331136972
+        },
+        "ensemble": {
+          "1": 0.4851598486711108,
+          "0": 0.259271414888592,
+          "2": 0.2555687364402972
+        },
+        "calibrated_ensemble": {
+          "1": 0.45068461061133036,
+          "0": 0.26245524735336057,
+          "2": 0.286860142035309
+        },
+        "calibrated_dc": {
+          "1": 0.45234413539140483,
+          "0": 0.2608734213686962,
+          "2": 0.2867824432398989
+        }
+      }
+    },
+    {
+      "id": "J1|2026-12-13|j90-b1da38d84f72|j90-2a7000ee7b92",
+      "date": "2026-12-13",
+      "league": "J1",
+      "home": "浦和",
+      "away": "川崎Ｆ",
+      "home_team_id": "j90-b1da38d84f72",
+      "away_team_id": "j90-2a7000ee7b92",
+      "models": {
+        "current": {
+          "1": 0.3510567869684499,
+          "0": 0.30789629629629633,
+          "2": 0.3410469167352538
+        },
+        "league_mean": {
+          "1": 0.4143681847338037,
+          "0": 0.27325208466966006,
+          "2": 0.31237973059653623
+        },
+        "elo": {
+          "1": 0.3834451965028453,
+          "0": 0.2990669485350118,
+          "2": 0.31748785496214293
+        },
+        "poisson": {
+          "1": 0.39060537506476556,
+          "0": 0.23017140396160052,
+          "2": 0.37922322097363387
+        },
+        "dixon_coles": {
+          "1": 0.39050499950184914,
+          "0": 0.23041238912559847,
+          "2": 0.3790826113725524
+        },
+        "ensemble": {
+          "1": 0.38818519035648663,
+          "0": 0.25321691387407025,
+          "2": 0.35859789576944306
+        },
+        "calibrated_ensemble": {
+          "1": 0.38228350692356106,
+          "0": 0.2562082983509497,
+          "2": 0.3615081947254891
+        },
+        "calibrated_dc": {
+          "1": 0.3783953859465139,
+          "0": 0.2503081934940793,
+          "2": 0.37129642055940687
+        }
+      }
+    },
+    {
+      "id": "J1|2026-12-13|j90-7bb283a4ef4d|j90-2b14bdc566b9",
+      "date": "2026-12-13",
+      "league": "J1",
+      "home": "名古屋",
+      "away": "水戸",
+      "home_team_id": "j90-7bb283a4ef4d",
+      "away_team_id": "j90-2b14bdc566b9",
+      "models": {
+        "current": {
+          "1": 0.39767436790123456,
+          "0": 0.29204444444444444,
+          "2": 0.310281187654321
+        },
+        "league_mean": {
+          "1": 0.4143681847338037,
+          "0": 0.27325208466966006,
+          "2": 0.31237973059653623
+        },
+        "elo": {
+          "1": 0.4078664179157725,
+          "0": 0.2972571075224298,
+          "2": 0.2948764745617978
+        },
+        "poisson": {
+          "1": 0.47622509724965945,
+          "0": 0.27512477599654134,
+          "2": 0.24865012675379958
+        },
+        "dixon_coles": {
+          "1": 0.4760786073970498,
+          "0": 0.27544930173903587,
+          "2": 0.24847209086391447
+        },
+        "ensemble": {
+          "1": 0.4533900408541606,
+          "0": 0.28261039508600233,
+          "2": 0.26399956405983727
+        },
+        "calibrated_ensemble": {
+          "1": 0.4287901590820089,
+          "0": 0.2783179521196833,
+          "2": 0.2928918887983078
+        },
+        "calibrated_dc": {
+          "1": 0.4322037082515656,
+          "0": 0.2823479906085576,
+          "2": 0.28544830113987685
+        }
+      }
+    },
+    {
+      "id": "J1|2026-12-13|j90-3cbf98a10e3e|j90-3700e53a6baa",
+      "date": "2026-12-13",
+      "league": "J1",
+      "home": "福岡",
+      "away": "FC東京",
+      "home_team_id": "j90-3cbf98a10e3e",
+      "away_team_id": "j90-3700e53a6baa",
+      "models": {
+        "current": {
+          "1": 0.177809805746723,
+          "0": 0.23,
+          "2": 0.5921901942532769
+        },
+        "league_mean": {
+          "1": 0.4143681847338037,
+          "0": 0.27325208466966006,
+          "2": 0.31237973059653623
+        },
+        "elo": {
+          "1": 0.1837187857361056,
+          "0": 0.2712354637919682,
+          "2": 0.5450457504719262
+        },
+        "poisson": {
+          "1": 0.21537236247441985,
+          "0": 0.2784656774419548,
+          "2": 0.5061619600836255
+        },
+        "dixon_coles": {
+          "1": 0.2152006050407964,
+          "0": 0.27876967083223897,
+          "2": 0.5060297241269642
+        },
+        "ensemble": {
+          "1": 0.20476391775044064,
+          "0": 0.2761569373553873,
+          "2": 0.519079144894172
+        },
+        "calibrated_ensemble": {
+          "1": 0.24724508727886133,
+          "0": 0.27648159789302057,
+          "2": 0.4762733148281181
+        },
+        "calibrated_dc": {
+          "1": 0.2619248078010074,
+          "0": 0.2861437746544331,
+          "2": 0.4519314175445595
+        }
+      }
+    },
+    {
+      "id": "J2|2026-12-12|j90-a9b9e23c515e|j90-0f8729f23062",
+      "date": "2026-12-12",
+      "league": "J2",
+      "home": "甲府",
+      "away": "秋田",
+      "home_team_id": "j90-a9b9e23c515e",
+      "away_team_id": "j90-0f8729f23062",
+      "models": {
+        "current": {
+          "1": 0.30475687283950614,
+          "0": 0.28928888888888893,
+          "2": 0.40595423827160493
+        },
+        "league_mean": {
+          "1": 0.39096163951655283,
+          "0": 0.26852338413032056,
+          "2": 0.34051497635312666
+        },
+        "elo": {
+          "1": 0.2994548829813135,
+          "0": 0.2977045685055487,
+          "2": 0.4028405485131377
+        },
+        "poisson": {
+          "1": 0.31419136888907623,
+          "0": 0.2812996259637725,
+          "2": 0.4045090051471513
+        },
+        "dixon_coles": {
+          "1": 0.3193472852755146,
+          "0": 0.2708787411136422,
+          "2": 0.40977397361084333
+        },
+        "ensemble": {
+          "1": 0.3109978457153015,
+          "0": 0.2832943118609878,
+          "2": 0.40570784242371083
+        },
+        "calibrated_ensemble": {
+          "1": 0.3274255426448844,
+          "0": 0.2776746490164504,
+          "2": 0.39489980833866517
+        },
+        "calibrated_dc": {
+          "1": 0.33263830563051233,
+          "0": 0.27737349104444303,
+          "2": 0.38998820332504464
+        }
+      }
+    },
+    {
+      "id": "J2|2026-12-12|j90-3bf2c28a7895|j90-eead0dafb362",
+      "date": "2026-12-12",
+      "league": "J2",
+      "home": "札幌",
+      "away": "富山",
+      "home_team_id": "j90-3bf2c28a7895",
+      "away_team_id": "j90-eead0dafb362",
+      "models": {
+        "current": {
+          "1": 0.3178825253716301,
+          "0": 0.2958793650793651,
+          "2": 0.3862381095490048
+        },
+        "league_mean": {
+          "1": 0.39096163951655283,
+          "0": 0.26852338413032056,
+          "2": 0.34051497635312666
+        },
+        "elo": {
+          "1": 0.4040885201067047,
+          "0": 0.297597038785785,
+          "2": 0.2983144411075103
+        },
+        "poisson": {
+          "1": 0.35693714597886866,
+          "0": 0.25868810401607767,
+          "2": 0.3843747500050538
+        },
+        "dixon_coles": {
+          "1": 0.36224501294764166,
+          "0": 0.24793239290480792,
+          "2": 0.38982259414755055
+        },
+        "ensemble": {
+          "1": 0.3744235596777383,
+          "0": 0.26807251190222353,
+          "2": 0.35750392842003825
+        },
+        "calibrated_ensemble": {
+          "1": 0.37263457789252474,
+          "0": 0.2666797052516764,
+          "2": 0.36068571685579903
+        },
+        "calibrated_dc": {
+          "1": 0.3603462134761804,
+          "0": 0.26203955915800425,
+          "2": 0.37761422736581535
+        }
+      }
+    },
+    {
+      "id": "J2|2026-12-12|j90-4c5f3901d634|j90-984ca7cc85ad",
+      "date": "2026-12-12",
+      "league": "J2",
+      "home": "大宮",
+      "away": "仙台",
+      "home_team_id": "j90-4c5f3901d634",
+      "away_team_id": "j90-984ca7cc85ad",
+      "models": {
+        "current": {
+          "1": 0.34803733096268813,
+          "0": 0.30894372294372296,
+          "2": 0.3430189460935889
+        },
+        "league_mean": {
+          "1": 0.39096163951655283,
+          "0": 0.26852338413032056,
+          "2": 0.34051497635312666
+        },
+        "elo": {
+          "1": 0.3555913596815975,
+          "0": 0.2999733298723159,
+          "2": 0.3444353104460866
+        },
+        "poisson": {
+          "1": 0.3739224912543014,
+          "0": 0.2487987569600014,
+          "2": 0.377278751785697
+        },
+        "dixon_coles": {
+          "1": 0.37832514934928513,
+          "0": 0.23989909460270709,
+          "2": 0.3817757560480077
+        },
+        "ensemble": {
+          "1": 0.369279666761728,
+          "0": 0.2628903938116748,
+          "2": 0.3678299394265971
+        },
+        "calibrated_ensemble": {
+          "1": 0.36899976848793214,
+          "0": 0.2630220610830743,
+          "2": 0.36797817042899356
+        },
+        "calibrated_dc": {
+          "1": 0.370587666160829,
+          "0": 0.25667188059750373,
+          "2": 0.3727404532416672
+        }
+      }
+    },
+    {
+      "id": "J2|2026-12-12|j90-efe4e4220444|j90-fa3fa5c01cc5",
+      "date": "2026-12-12",
+      "league": "J2",
+      "home": "藤枝",
+      "away": "栃木Ｃ",
+      "home_team_id": "j90-efe4e4220444",
+      "away_team_id": "j90-fa3fa5c01cc5",
+      "models": {
+        "current": {
+          "1": 0.4180101123479694,
+          "0": 0.28530735930735934,
+          "2": 0.2966825283446712
+        },
+        "league_mean": {
+          "1": 0.39096163951655283,
+          "0": 0.26852338413032056,
+          "2": 0.34051497635312666
+        },
+        "elo": {
+          "1": 0.3908001643421224,
+          "0": 0.2986192180140932,
+          "2": 0.3105806176437844
+        },
+        "poisson": {
+          "1": 0.4247117031008095,
+          "0": 0.25588226826367466,
+          "2": 0.3194060286355156
+        },
+        "dixon_coles": {
+          "1": 0.429828581058394,
+          "0": 0.24651769195634823,
+          "2": 0.3236537269852577
+        },
+        "ensemble": {
+          "1": 0.4151134828337753,
+          "0": 0.26700639274470533,
+          "2": 0.31788012442151925
+        },
+        "calibrated_ensemble": {
+          "1": 0.40126189323311273,
+          "0": 0.26627903395324265,
+          "2": 0.33245907281364456
+        },
+        "calibrated_dc": {
+          "1": 0.40256571600250984,
+          "0": 0.26151838970605135,
+          "2": 0.3359158942914388
+        }
+      }
+    },
+    {
+      "id": "J2|2026-12-12|j90-5ace5535c774|j90-e6afea9e4f73",
+      "date": "2026-12-12",
+      "league": "J2",
+      "home": "鳥栖",
+      "away": "横浜FC",
+      "home_team_id": "j90-5ace5535c774",
+      "away_team_id": "j90-e6afea9e4f73",
+      "models": {
+        "current": {
+          "1": 0.3847480728898968,
+          "0": 0.2963815295815296,
+          "2": 0.3188703975285737
+        },
+        "league_mean": {
+          "1": 0.39096163951655283,
+          "0": 0.26852338413032056,
+          "2": 0.34051497635312666
+        },
+        "elo": {
+          "1": 0.3011219112235969,
+          "0": 0.2978570922039341,
+          "2": 0.4010209965724691
+        },
+        "poisson": {
+          "1": 0.3255460273111749,
+          "0": 0.2643684759038379,
+          "2": 0.41008549678498735
+        },
+        "dixon_coles": {
+          "1": 0.3311916074967628,
+          "0": 0.2541193554547676,
+          "2": 0.4146890370484698
+        },
+        "ensemble": {
+          "1": 0.31928651534384483,
+          "0": 0.2721149745208465,
+          "2": 0.40859851013530873
+        },
+        "calibrated_ensemble": {
+          "1": 0.3334391471347118,
+          "0": 0.26981446771552026,
+          "2": 0.3967463851497679
+        },
+        "calibrated_dc": {
+          "1": 0.34055167391933827,
+          "0": 0.26637311985955925,
+          "2": 0.39307520622110237
+        }
+      }
+    },
+    {
+      "id": "J2|2026-12-12|j90-0096a9a6fd55|j90-df37fe02bc9e",
+      "date": "2026-12-12",
+      "league": "J2",
+      "home": "大分",
+      "away": "宮崎",
+      "home_team_id": "j90-0096a9a6fd55",
+      "away_team_id": "j90-df37fe02bc9e",
+      "models": {
+        "current": {
+          "1": 0.29201222040816327,
+          "0": 0.28302857142857146,
+          "2": 0.4249592081632653
+        },
+        "league_mean": {
+          "1": 0.39096163951655283,
+          "0": 0.26852338413032056,
+          "2": 0.34051497635312666
+        },
+        "elo": {
+          "1": 0.27892946264293,
+          "0": 0.2953629923125441,
+          "2": 0.4257075450445259
+        },
+        "poisson": {
+          "1": 0.24742439108124725,
+          "0": 0.26934319098098364,
+          "2": 0.48323241793776917
+        },
+        "dixon_coles": {
+          "1": 0.2520949494445512,
+          "0": 0.2597213958841939,
+          "2": 0.48818365467125496
+        },
+        "ensemble": {
+          "1": 0.25948293438957615,
+          "0": 0.2748091930592405,
+          "2": 0.46570787255118334
+        },
+        "calibrated_ensemble": {
+          "1": 0.28958276014407347,
+          "0": 0.27309920362536605,
+          "2": 0.4373180362305605
+        },
+        "calibrated_dc": {
+          "1": 0.2883176923872919,
+          "0": 0.27216250227043,
+          "2": 0.43951980534227814
+        }
+      }
+    },
+    {
+      "id": "J2|2026-12-12|j90-9b1ebad8c178|j90-4a3dc75d3442",
+      "date": "2026-12-12",
+      "league": "J2",
+      "home": "いわき",
+      "away": "徳島",
+      "home_team_id": "j90-9b1ebad8c178",
+      "away_team_id": "j90-4a3dc75d3442",
+      "models": {
+        "current": {
+          "1": 0.3856350353237591,
+          "0": 0.2960825396825397,
+          "2": 0.3182824249937012
+        },
+        "league_mean": {
+          "1": 0.39096163951655283,
+          "0": 0.26852338413032056,
+          "2": 0.34051497635312666
+        },
+        "elo": {
+          "1": 0.40046867853875917,
+          "0": 0.2979023891027645,
+          "2": 0.3016289323584764
+        },
+        "poisson": {
+          "1": 0.4127553979677896,
+          "0": 0.27985247711499595,
+          "2": 0.30739212491721457
+        },
+        "dixon_coles": {
+          "1": 0.41875167360010873,
+          "0": 0.2689224536339468,
+          "2": 0.3123258727659446
+        },
+        "ensemble": {
+          "1": 0.41065858336888583,
+          "0": 0.2822257732839024,
+          "2": 0.3071156433472118
+        },
+        "calibrated_ensemble": {
+          "1": 0.3983834655065421,
+          "0": 0.27700098612855006,
+          "2": 0.32461554836490797
+        },
+        "calibrated_dc": {
+          "1": 0.3956292374992314,
+          "0": 0.2762415720694633,
+          "2": 0.32812919043130534
+        }
+      }
+    },
+    {
+      "id": "J2|2026-12-13|j90-9c204ad92d5d|j90-ba6d5fee6d06",
+      "date": "2026-12-13",
+      "league": "J2",
+      "home": "山形",
+      "away": "八戸",
+      "home_team_id": "j90-9c204ad92d5d",
+      "away_team_id": "j90-ba6d5fee6d06",
+      "models": {
+        "current": {
+          "1": 0.3949386635928446,
+          "0": 0.2929587301587302,
+          "2": 0.31210260624842523
+        },
+        "league_mean": {
+          "1": 0.39096163951655283,
+          "0": 0.26852338413032056,
+          "2": 0.34051497635312666
+        },
+        "elo": {
+          "1": 0.4660974529541173,
+          "0": 0.2893726819198418,
+          "2": 0.24452986512604086
+        },
+        "poisson": {
+          "1": 0.5477333056823257,
+          "0": 0.25251532108485647,
+          "2": 0.19975137323281766
+        },
+        "dixon_coles": {
+          "1": 0.5531134617390894,
+          "0": 0.24223896912700155,
+          "2": 0.20464756913390908
+        },
+        "ensemble": {
+          "1": 0.5223147401251774,
+          "0": 0.2613756573772333,
+          "2": 0.2163096024975892
+        },
+        "calibrated_ensemble": {
+          "1": 0.4777323417982806,
+          "0": 0.26561592457908345,
+          "2": 0.25665173362263605
+        },
+        "calibrated_dc": {
+          "1": 0.48140586155571424,
+          "0": 0.26330362088665743,
+          "2": 0.2552905175576284
+        }
+      }
+    },
+    {
+      "id": "J2|2026-12-13|j90-aad1b197486c|j90-0a86729d816d",
+      "date": "2026-12-13",
+      "league": "J2",
+      "home": "湘南",
+      "away": "今治",
+      "home_team_id": "j90-aad1b197486c",
+      "away_team_id": "j90-0a86729d816d",
+      "models": {
+        "current": {
+          "1": 0.4814753625827435,
+          "0": 0.26491197691197693,
+          "2": 0.25361266050527953
+        },
+        "league_mean": {
+          "1": 0.39096163951655283,
+          "0": 0.26852338413032056,
+          "2": 0.34051497635312666
+        },
+        "elo": {
+          "1": 0.49357329237162395,
+          "0": 0.2840016615140891,
+          "2": 0.22242504611428685
+        },
+        "poisson": {
+          "1": 0.5071758116493292,
+          "0": 0.27176619951066544,
+          "2": 0.22105798884000522
+        },
+        "dixon_coles": {
+          "1": 0.5127384660227765,
+          "0": 0.2611154590859972,
+          "2": 0.22614607489122612
+        },
+        "ensemble": {
+          "1": 0.5044958566812432,
+          "0": 0.2722944400369172,
+          "2": 0.2232097032818394
+        },
+        "calibrated_ensemble": {
+          "1": 0.4652696859706384,
+          "0": 0.2728512756325613,
+          "2": 0.2618790383968002
+        },
+        "calibrated_dc": {
+          "1": 0.45549936923953493,
+          "0": 0.2742989380917628,
+          "2": 0.27020169266870225
+        }
+      }
+    },
+    {
+      "id": "J2|2026-12-13|j90-11c847315297|j90-868735a6181c",
+      "date": "2026-12-13",
+      "league": "J2",
+      "home": "磐田",
+      "away": "新潟",
+      "home_team_id": "j90-11c847315297",
+      "away_team_id": "j90-868735a6181c",
+      "models": {
+        "current": {
+          "1": 0.3339485840262031,
+          "0": 0.3041587301587302,
+          "2": 0.36189268581506673
+        },
+        "league_mean": {
+          "1": 0.39096163951655283,
+          "0": 0.26852338413032056,
+          "2": 0.34051497635312666
+        },
+        "elo": {
+          "1": 0.33780380292170104,
+          "0": 0.2998711358760127,
+          "2": 0.36232506120228625
+        },
+        "poisson": {
+          "1": 0.4481736296142018,
+          "0": 0.24718406058186118,
+          "2": 0.30464230980393686
+        },
+        "dixon_coles": {
+          "1": 0.4550660553414018,
+          "0": 0.2366950251049064,
+          "2": 0.3082389195536919
+        },
+        "ensemble": {
+          "1": 0.4136811626257682,
+          "0": 0.2612500738542601,
+          "2": 0.32506876351997166
+        },
+        "calibrated_ensemble": {
+          "1": 0.40018708461948654,
+          "0": 0.26215547272966794,
+          "2": 0.3376574426508455
+        },
+        "calibrated_dc": {
+          "1": 0.4183549135785965,
+          "0": 0.2553503364421314,
+          "2": 0.3262947499792721
+        }
+      }
+    },
+    {
+      "id": "J3|2026-12-09|j90-31e9bf970d19|j90-a175f82fb520",
+      "date": "2026-12-09",
+      "league": "J3",
+      "home": "山口",
+      "away": "熊本",
+      "home_team_id": "j90-31e9bf970d19",
+      "away_team_id": "j90-a175f82fb520",
+      "models": {
+        "current": {
+          "1": 0.4452379012345679,
+          "0": 0.27644444444444444,
+          "2": 0.2783176543209876
+        },
+        "league_mean": {
+          "1": 0.4281419122068551,
+          "0": 0.2417318099819603,
+          "2": 0.3301262778111846
+        },
+        "elo": {
+          "1": 0.4627245147094784,
+          "0": 0.289960853845422,
+          "2": 0.24731463144509963
+        },
+        "poisson": {
+          "1": 0.4322135857461692,
+          "0": 0.3105998542857468,
+          "2": 0.25718655996808404
+        },
+        "dixon_coles": {
+          "1": 0.4420152690466364,
+          "0": 0.2878136222565004,
+          "2": 0.27017110869686317
+        },
+        "ensemble": {
+          "1": 0.445651123167428,
+          "0": 0.2961247767958897,
+          "2": 0.2582241000366823
+        },
+        "calibrated_ensemble": {
+          "1": 0.42378252243070647,
+          "0": 0.2877447830773783,
+          "2": 0.28847269449191526
+        },
+        "calibrated_dc": {
+          "1": 0.41069573811708676,
+          "0": 0.28930164111547607,
+          "2": 0.3000026207674371
+        }
+      }
+    },
+    {
+      "id": "J3|2026-12-12|j90-5ce53ddb31fc|j90-bfc24e2e1f4e",
+      "date": "2026-12-12",
+      "league": "J3",
+      "home": "群馬",
+      "away": "鳥取",
+      "home_team_id": "j90-5ce53ddb31fc",
+      "away_team_id": "j90-bfc24e2e1f4e",
+      "models": {
+        "current": {
+          "1": 0.3311002604434366,
+          "0": 0.30267301587301587,
+          "2": 0.36622672368354753
+        },
+        "league_mean": {
+          "1": 0.4281419122068551,
+          "0": 0.2417318099819603,
+          "2": 0.3301262778111846
+        },
+        "elo": {
+          "1": 0.36999125278145256,
+          "0": 0.2996630834508413,
+          "2": 0.3303456637677062
+        },
+        "poisson": {
+          "1": 0.37502558210112136,
+          "0": 0.24930652680321852,
+          "2": 0.37566789109565984
+        },
+        "dixon_coles": {
+          "1": 0.3842756223015978,
+          "0": 0.2278886514211095,
+          "2": 0.3878357262772929
+        },
+        "ensemble": {
+          "1": 0.3764308190613906,
+          "0": 0.2589527538917231,
+          "2": 0.3646164270468863
+        },
+        "calibrated_ensemble": {
+          "1": 0.37403290179965387,
+          "0": 0.2602468910917349,
+          "2": 0.36572020710861114
+        },
+        "calibrated_dc": {
+          "1": 0.3745961742461144,
+          "0": 0.24859734841851713,
+          "2": 0.37680647733536854
+        }
+      }
+    },
+    {
+      "id": "J3|2026-12-12|j90-d3658c904709|j90-596b06d05ef1",
+      "date": "2026-12-12",
+      "league": "J3",
+      "home": "滋賀",
+      "away": "長野",
+      "home_team_id": "j90-d3658c904709",
+      "away_team_id": "j90-596b06d05ef1",
+      "models": {
+        "current": {
+          "1": 0.29598331426051905,
+          "0": 0.28496507936507937,
+          "2": 0.41905160637440164
+        },
+        "league_mean": {
+          "1": 0.4281419122068551,
+          "0": 0.2417318099819603,
+          "2": 0.3301262778111846
+        },
+        "elo": {
+          "1": 0.4616677206686582,
+          "0": 0.29014189416689373,
+          "2": 0.24819038516444802
+        },
+        "poisson": {
+          "1": 0.39268893539281635,
+          "0": 0.27561503319146297,
+          "2": 0.3316960314157207
+        },
+        "dixon_coles": {
+          "1": 0.4080181417037714,
+          "0": 0.2505705374918233,
+          "2": 0.34141132080440567
+        },
+        "ensemble": {
+          "1": 0.42079159925508197,
+          "0": 0.27210915495006,
+          "2": 0.3070992457948581
+        },
+        "calibrated_ensemble": {
+          "1": 0.405345512668266,
+          "0": 0.27000417317661995,
+          "2": 0.324650314155114
+        },
+        "calibrated_dc": {
+          "1": 0.38893525026071896,
+          "0": 0.2639300036362457,
+          "2": 0.34713474610303535
+        }
+      }
+    },
+    {
+      "id": "J3|2026-12-12|j90-c37318b2e460|j90-3efbac1064ae",
+      "date": "2026-12-12",
+      "league": "J3",
+      "home": "北九州",
+      "away": "福島",
+      "home_team_id": "j90-c37318b2e460",
+      "away_team_id": "j90-3efbac1064ae",
+      "models": {
+        "current": {
+          "1": 0.32903481377951854,
+          "0": 0.3016005772005772,
+          "2": 0.3693646090199043
+        },
+        "league_mean": {
+          "1": 0.4281419122068551,
+          "0": 0.2417318099819603,
+          "2": 0.3301262778111846
+        },
+        "elo": {
+          "1": 0.3426753639120714,
+          "0": 0.29995372098348755,
+          "2": 0.3573709151044411
+        },
+        "poisson": {
+          "1": 0.4022722277730469,
+          "0": 0.23805602406837753,
+          "2": 0.3596717481585755
+        },
+        "dixon_coles": {
+          "1": 0.41273332941264096,
+          "0": 0.217746877796739,
+          "2": 0.3695197927906197
+        },
+        "ensemble": {
+          "1": 0.3858936403659197,
+          "0": 0.251918874282868,
+          "2": 0.3621874853512121
+        },
+        "calibrated_ensemble": {
+          "1": 0.3806807436821344,
+          "0": 0.2552746603857025,
+          "2": 0.3640445959321632
+        },
+        "calibrated_dc": {
+          "1": 0.39249585853602115,
+          "0": 0.24174717025134812,
+          "2": 0.3657569712126307
+        }
+      }
+    },
+    {
+      "id": "J3|2026-12-12|j90-57b0555d7e11|j90-95bedd0573c6",
+      "date": "2026-12-12",
+      "league": "J3",
+      "home": "FC大阪",
+      "away": "相模原",
+      "home_team_id": "j90-57b0555d7e11",
+      "away_team_id": "j90-95bedd0573c6",
+      "models": {
+        "current": {
+          "1": 0.37090434823747687,
+          "0": 0.30107532467532466,
+          "2": 0.32802032708719847
+        },
+        "league_mean": {
+          "1": 0.4281419122068551,
+          "0": 0.2417318099819603,
+          "2": 0.3301262778111846
+        },
+        "elo": {
+          "1": 0.48304151379531235,
+          "0": 0.2861815536011903,
+          "2": 0.23077693260349733
+        },
+        "poisson": {
+          "1": 0.459086324269756,
+          "0": 0.2821895267002733,
+          "2": 0.25872414902997076
+        },
+        "dixon_coles": {
+          "1": 0.4709834305021887,
+          "0": 0.25890711372329134,
+          "2": 0.2701094557745199
+        },
+        "ensemble": {
+          "1": 0.471037089522419,
+          "0": 0.2757593980082516,
+          "2": 0.2532035124693293
+        },
+        "calibrated_ensemble": {
+          "1": 0.4411791953202581,
+          "0": 0.2739755416791631,
+          "2": 0.28484526300057883
+        },
+        "calibrated_dc": {
+          "1": 0.4285090158973943,
+          "0": 0.2709428536677729,
+          "2": 0.3005481304348328
+        }
+      }
+    },
+    {
+      "id": "J3|2026-12-12|j90-c0cf4d6ddb8a|j90-88a6e3a06ff0",
+      "date": "2026-12-12",
+      "league": "J3",
+      "home": "琉球",
+      "away": "奈良",
+      "home_team_id": "j90-c0cf4d6ddb8a",
+      "away_team_id": "j90-88a6e3a06ff0",
+      "models": {
+        "current": {
+          "1": 0.37664678905380333,
+          "0": 0.2991220779220779,
+          "2": 0.32423113302411877
+        },
+        "league_mean": {
+          "1": 0.4281419122068551,
+          "0": 0.2417318099819603,
+          "2": 0.3301262778111846
+        },
+        "elo": {
+          "1": 0.3285034062850485,
+          "0": 0.2995962823365912,
+          "2": 0.3719003113783604
+        },
+        "poisson": {
+          "1": 0.3696527658442533,
+          "0": 0.24513571534607967,
+          "2": 0.38521151880966725
+        },
+        "dixon_coles": {
+          "1": 0.3786979065771179,
+          "0": 0.2231255948510387,
+          "2": 0.3981764985718435
+        },
+        "ensemble": {
+          "1": 0.3589513595688065,
+          "0": 0.25595253084456987,
+          "2": 0.3850961095866237
+        },
+        "calibrated_ensemble": {
+          "1": 0.36174040688971293,
+          "0": 0.2581425797569194,
+          "2": 0.3801170133533677
+        },
+        "calibrated_dc": {
+          "1": 0.37127661361206715,
+          "0": 0.2453745649893671,
+          "2": 0.3833488213985657
+        }
+      }
+    },
+    {
+      "id": "J3|2026-12-13|j90-a175f82fb520|j90-3120f29a8a60",
+      "date": "2026-12-13",
+      "league": "J3",
+      "home": "熊本",
+      "away": "金沢",
+      "home_team_id": "j90-a175f82fb520",
+      "away_team_id": "j90-3120f29a8a60",
+      "models": {
+        "current": {
+          "1": 0.3242198967727158,
+          "0": 0.2991163059163059,
+          "2": 0.3766637973109783
+        },
+        "league_mean": {
+          "1": 0.4281419122068551,
+          "0": 0.2417318099819603,
+          "2": 0.3301262778111846
+        },
+        "elo": {
+          "1": 0.39140663337994414,
+          "0": 0.2985785137537488,
+          "2": 0.3100148528663071
+        },
+        "poisson": {
+          "1": 0.3855814745564964,
+          "0": 0.28470070341780834,
+          "2": 0.32971782202569533
+        },
+        "dixon_coles": {
+          "1": 0.39595143734893556,
+          "0": 0.2610693100869177,
+          "2": 0.3429792525641469
+        },
+        "ensemble": {
+          "1": 0.39097984842845873,
+          "0": 0.28144950908615823,
+          "2": 0.3275706424853831
+        },
+        "calibrated_ensemble": {
+          "1": 0.384445467278243,
+          "0": 0.2761867226378245,
+          "2": 0.33936781008393246
+        },
+        "calibrated_dc": {
+          "1": 0.3813130550621786,
+          "0": 0.27075892096699467,
+          "2": 0.34792802397082684
+        }
+      }
+    },
+    {
+      "id": "J3|2026-12-13|j90-8bbce0db37b2|j90-b934ae7375be",
+      "date": "2026-12-13",
+      "league": "J3",
+      "home": "栃木SC",
+      "away": "岐阜",
+      "home_team_id": "j90-8bbce0db37b2",
+      "away_team_id": "j90-b934ae7375be",
+      "models": {
+        "current": {
+          "1": 0.33726451214411685,
+          "0": 0.3058984126984127,
+          "2": 0.3568370751574704
+        },
+        "league_mean": {
+          "1": 0.4281419122068551,
+          "0": 0.2417318099819603,
+          "2": 0.3301262778111846
+        },
+        "elo": {
+          "1": 0.42367613747875427,
+          "0": 0.29560242923336655,
+          "2": 0.2807214332878793
+        },
+        "poisson": {
+          "1": 0.3760661521138361,
+          "0": 0.3048081696882789,
+          "2": 0.3191256781978851
+        },
+        "dixon_coles": {
+          "1": 0.38657191613621317,
+          "0": 0.2802094026609702,
+          "2": 0.3332186812028167
+        },
+        "ensemble": {
+          "1": 0.3954380685762679,
+          "0": 0.29354000052753854,
+          "2": 0.31102193089619373
+        },
+        "calibrated_ensemble": {
+          "1": 0.3878329724140786,
+          "0": 0.28471924386567765,
+          "2": 0.32744778372024375
+        },
+        "calibrated_dc": {
+          "1": 0.37538890886193355,
+          "0": 0.283157014376884,
+          "2": 0.3414540767611824
+        }
+      }
+    },
+    {
+      "id": "J3|2026-12-13|j90-ee8564af5f03|j90-809c7d83805f",
+      "date": "2026-12-13",
+      "league": "J3",
+      "home": "讃岐",
+      "away": "愛媛",
+      "home_team_id": "j90-ee8564af5f03",
+      "away_team_id": "j90-809c7d83805f",
+      "models": {
+        "current": {
+          "1": 0.3426348404040404,
+          "0": 0.3087393939393939,
+          "2": 0.34862576565656567
+        },
+        "league_mean": {
+          "1": 0.4281419122068551,
+          "0": 0.2417318099819603,
+          "2": 0.3301262778111846
+        },
+        "elo": {
+          "1": 0.22811982946759393,
+          "0": 0.2855084098254465,
+          "2": 0.48637176070695953
+        },
+        "poisson": {
+          "1": 0.3364494012265719,
+          "0": 0.2362773080503513,
+          "2": 0.42727329072307696
+        },
+        "dixon_coles": {
+          "1": 0.3474863958632428,
+          "0": 0.21609894058334164,
+          "2": 0.43641466355341574
+        },
+        "ensemble": {
+          "1": 0.3040185421858029,
+          "0": 0.24596155281971313,
+          "2": 0.45001990499448413
+        },
+        "calibrated_ensemble": {
+          "1": 0.32274184154434993,
+          "0": 0.2517514212420458,
+          "2": 0.42550673721360427
+        },
+        "calibrated_dc": {
+          "1": 0.3520465743966306,
+          "0": 0.2408227957800723,
+          "2": 0.40713062982329706
+        }
+      }
+    },
+    {
+      "id": "J3|2026-12-13|j90-3c437a9c2dcf|j90-31e9bf970d19",
+      "date": "2026-12-13",
+      "league": "J3",
+      "home": "高知",
+      "away": "山口",
+      "home_team_id": "j90-3c437a9c2dcf",
+      "away_team_id": "j90-31e9bf970d19",
+      "models": {
+        "current": {
+          "1": 0.2486913157584919,
+          "0": 0.2626643578643579,
+          "2": 0.48864432637715016
+        },
+        "league_mean": {
+          "1": 0.4281419122068551,
+          "0": 0.2417318099819603,
+          "2": 0.3301262778111846
+        },
+        "elo": {
+          "1": 0.21706295177784438,
+          "0": 0.28250118574592853,
+          "2": 0.5004358624762271
+        },
+        "poisson": {
+          "1": 0.16456761200069178,
+          "0": 0.25100473589800526,
+          "2": 0.5844276521013029
+        },
+        "dixon_coles": {
+          "1": 0.1759454562786228,
+          "0": 0.22986083368221027,
+          "2": 0.5941937100391669
+        },
+        "ensemble": {
+          "1": 0.1858586733523863,
+          "0": 0.2544555851087147,
+          "2": 0.5596857415388989
+        },
+        "calibrated_ensemble": {
+          "1": 0.2322861404189824,
+          "0": 0.2625196878989494,
+          "2": 0.5051941716820681
+        },
+        "calibrated_dc": {
+          "1": 0.23407857353070952,
+          "0": 0.25711069766445915,
+          "2": 0.5088107288048314
+        }
+      }
+    },
+    {
+      "id": "J3|2026-12-13|j90-ac1c1ab4d3ed|j90-64627adc4e5e",
+      "date": "2026-12-13",
+      "league": "J3",
+      "home": "鹿児島",
+      "away": "松本",
+      "home_team_id": "j90-ac1c1ab4d3ed",
+      "away_team_id": "j90-64627adc4e5e",
+      "models": {
+        "current": {
+          "1": 0.49133933086419757,
+          "0": 0.26182222222222223,
+          "2": 0.24683844691358023
+        },
+        "league_mean": {
+          "1": 0.4281419122068551,
+          "0": 0.2417318099819603,
+          "2": 0.3301262778111846
+        },
+        "elo": {
+          "1": 0.5890460017524676,
+          "0": 0.25760951332536836,
+          "2": 0.1533444849221641
+        },
+        "poisson": {
+          "1": 0.5510358240050207,
+          "0": 0.2397100235488542,
+          "2": 0.209254152446125
+        },
+        "dixon_coles": {
+          "1": 0.5607794183290875,
+          "0": 0.2199587323375908,
+          "2": 0.21926184933332185
+        },
+        "ensemble": {
+          "1": 0.5669537480288586,
+          "0": 0.2390927564039378,
+          "2": 0.19395349556720365
+        },
+        "calibrated_ensemble": {
+          "1": 0.5095914504982206,
+          "0": 0.2511391523551458,
+          "2": 0.2392693971466336
+        },
+        "calibrated_dc": {
+          "1": 0.48564584499517904,
+          "0": 0.24758203379847005,
+          "2": 0.26677212120635097
+        }
+      }
+    }
+  ],
+  "status": "success"
+}
