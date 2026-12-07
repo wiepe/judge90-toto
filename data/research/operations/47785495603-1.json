@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "run_id": "47785495603",
+  "attempt": "1",
+  "checked_at": "2026-12-07T09:00:02.800Z",
+  "state": "success",
+  "failed_stages": [],
+  "stages": {
+    "source": "success",
+    "reconcile": "success",
+    "evaluate": "success",
+    "diagnostics": "success",
+    "proposal": "success",
+    "persist": "success",
+    "propose": "skipped"
+  },
+  "production_model_changed": false,
+  "proposal_note": "条件未達または前段失敗でPR作成を省略"
+}
