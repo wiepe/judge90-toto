@@ -1,0 +1,107 @@
+{
+  "run_id": "faef8edf-32b1-4897-bf82-ed8c31435132",
+  "events": [
+    {
+      "state": "started",
+      "trigger": "schedule",
+      "at": "2026-12-08T04:26:36.285Z"
+    },
+    {
+      "state": "results_success",
+      "attempt": 1,
+      "completed": 104,
+      "at": "2026-12-08T04:26:40.088Z"
+    },
+    {
+      "state": "idle",
+      "reason": "official_game_data_unavailable",
+      "checked_at": "2026-12-08T04:26:42.867Z",
+      "target_round_id": "1678",
+      "target_sales_close_at": "2026-12-08T19:00:00+09:00",
+      "previous_data_retained": true,
+      "result_error": null,
+      "unavailable_matches": [
+        {
+          "number": 1,
+          "home": "バイエルン・ミュンヘン",
+          "away": "スラヴィアプラハ",
+          "match_date": "2026-12-09"
+        },
+        {
+          "number": 2,
+          "home": "アストン・ヴィラ",
+          "away": "パリ・サンジェルマン",
+          "match_date": "2026-12-09"
+        },
+        {
+          "number": 3,
+          "home": "リヴァプール",
+          "away": "ポルト",
+          "match_date": "2026-12-10"
+        },
+        {
+          "number": 4,
+          "home": "PSVアイントホーフェン",
+          "away": "アトレティコ・マドリード",
+          "match_date": "2026-12-10"
+        },
+        {
+          "number": 5,
+          "home": "シュツットガルト",
+          "away": "リール",
+          "match_date": "2026-12-10"
+        },
+        {
+          "number": 6,
+          "home": "バイキングFK",
+          "away": "フェイエノールト",
+          "match_date": "2026-12-09"
+        },
+        {
+          "number": 7,
+          "home": "バルセロナ",
+          "away": "マンチェスター・シティ",
+          "match_date": "2026-12-09"
+        },
+        {
+          "number": 8,
+          "home": "アーセナル",
+          "away": "レアル・マドリード",
+          "match_date": "2026-12-10"
+        },
+        {
+          "number": 9,
+          "home": "ボルシア・ドルトムント",
+          "away": "インテル・ミラノ",
+          "match_date": "2026-12-10"
+        },
+        {
+          "number": 10,
+          "home": "マンチェスター・ユナイテッド",
+          "away": "ＲＢライプツィヒ",
+          "match_date": "2026-12-09"
+        },
+        {
+          "number": 11,
+          "home": "ローマ",
+          "away": "スポルティングCP",
+          "match_date": "2026-12-09"
+        },
+        {
+          "number": 12,
+          "home": "ベティス",
+          "away": "コモ",
+          "match_date": "2026-12-10"
+        },
+        {
+          "number": 13,
+          "home": "ナポリ",
+          "away": "クルブ・ブルッヘ",
+          "match_date": "2026-12-09"
+        }
+      ],
+      "message": "第1678回の13試合は確認できましたが、公式ページに対戦チームデータ・試合IDが提供されていないため、現行モデルでは予測できません。表示中は前回の保存予測です。購入候補は停止し、結果照合と次回開催回の定期確認を継続します。",
+      "at": "2026-12-08T04:26:42.867Z"
+    }
+  ]
+}
