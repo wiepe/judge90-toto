@@ -1,6 +1,6 @@
 {
   "state": "error",
-  "checked_at": "2026-12-11T05:59:37.382Z",
+  "checked_at": "2026-12-11T11:52:09.180Z",
   "failed_step": "automatic_operation",
   "error": "Command failed: /opt/hostedtoolcache/node/22.23.5/x64/bin/node /home/runner/work/judge90-toto/judge90-toto/scripts/fetch_jleague.mjs\nJ1: invalid/empty fixtures\nJ3: invalid/empty fixtures\nNOT ALL LEAGUES WERE FETCHED.\n",
   "previous_data_retained": true
