@@ -51,3 +51,53 @@ test('result-source failure never uses stale league data to claim a supported wa
  await assert.rejects(operate({root:r,now,refreshResults:async()=>{throw Error('robots.txt disallows /')},discoverRound:async()=>round,checkSupport:async()=>{checks++;return {supported:false}},updateRun:async()=>{throw Error('fixtures unavailable')},wait:async()=>{}}));
  assert.equal(checks,0);assert.equal(JSON.parse(readFileSync(join(r,'data/update_status.json'))).state,'error');
 });
+
+const overseas = [
+  ['58785',19,'ﾚｳﾞｧｰ','ﾌﾗﾝｸﾌﾙ','058','054'],
+  ['58787',19,'ﾏｲﾝﾂ','ｹﾙﾝ','049','152'],
+  ['58790',20,'ﾌﾗｲﾌﾞﾙ','ｼｭﾂｯﾄ','050','051'],
+  ['58791',21,'ｳﾆｵﾝ','ﾎｯﾌｪﾝ','274','062'],
+  ['58792',21,'ｼｬﾙｹ','ﾒﾝﾍﾝ','056','064'],
+  ['58786',19,'ｱｳｸﾞｽ','ﾊﾟｰﾀﾞｰ','048','153'],
+  ['58788',19,'ｴﾙﾌｪｱ','ﾊﾝﾌﾞﾙｶ','488','060'],
+  ['58789',20,'ﾗｲﾌﾟﾂｨ','ﾄﾞﾙﾄ','206','063'],
+  ['58734',20,'ﾌﾞﾗｲﾄﾝ','ｲﾌﾟｽ','098','086'],
+  ['58731',20,'ﾏﾝC','ﾊﾙｼﾃｨ','082','080'],
+  ['58733',20,'ﾘｳﾞｧﾌﾟ','ﾄﾃﾅﾑ','084','077'],
+  ['58730',20,'ﾘｰｽﾞ','ﾌﾗﾑ','105','081'],
+  ['58729',20,'ﾎﾞﾝﾏｳｽ','ｺｳﾞｪﾝﾄ','085','302']
+];
+const round1682 = {
+  round_id:'1682', sales_close_at:'2026-12-19T19:00:00+09:00',
+  matches:overseas.map(([official_game_id,day,home,away],i) => ({
+    number:i+1, match_date:'2026-12-'+day, home, away, official_game_id
+  }))
+};
+function gamePage(url) {
+  const index = overseas.findIndex(row => gameInfoURL(row[0]) === url);
+  const [,day,,,home,away] = overseas[index];
+  const label = index < 8 ? '独1 - 第14節' : '英1 - 第16節';
+  const logo = id => '<th><img src="https://store.toto-dream.com/img_system/taisen_team_data/'+id+'_lo_s.gif"></th>';
+  return '<div id="contents"><table class="type1"><thead><tr><th>'+label+' 2026年12月'+day+'日 (土) 23:30 開始予定</th></tr></thead><tbody><tr>'+logo(home)+'<th>vs</th>'+logo(away)+'</tr></tbody></table></div>';
+}
+test('1682 remains stopped with both overseas leagues identified and historical data retained', async()=>{
+  const r=root();
+  const status=await operate({root:r,now:()=>new Date('2026-12-12T15:00:00Z'),
+    refreshResults:async()=>fixtures, discoverRound:async()=>round1682,
+    checkSupport:(r,f)=>inspectRoundSupport(r,f,{fetcher:gamePage}),
+    updateRun:async()=>assert.fail('unexpected prediction'), wait:async()=>assert.fail('unexpected retry')});
+  assert.equal(status.reason,'unsupported_competition');
+  assert.equal(status.unsupported_matches.length,13);
+  assert.match(status.message,/ドイツ1部・イングランド1部/);
+  assert.equal(JSON.parse(readFileSync(join(r,'predictions.json'))).round_id,'1670');
+  assert.equal(readFileSync(join(r,'recommendation.json'),'utf8'),'saved-purchase-candidates');
+});
+test('overseas verification requires the right ordered teams, date and competition', async()=>{
+  for (const [a,b] of [['058','054'],['独1','英1'],['独1','Ｊ１'],['19日','18日'],['<th>','<th></th><th>']]) {
+    await assert.rejects(inspectRoundSupport(round1682,fixtures,{fetcher:url=>gamePage(url).replace(a,b)}),/mismatch/);
+  }
+  const mixed=structuredClone(round1682);
+  mixed.matches[0].away='町田';
+  await assert.rejects(inspectRoundSupport(mixed,fixtures,{fetcher:gamePage}),/Unknown team/);
+  await assert.rejects(inspectRoundSupport(round1682,fixtures,{fetcher:async()=>{throw Error('HTTP 403')}}),/HTTP 403/);
+});

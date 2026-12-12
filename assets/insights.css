@@ -1,0 +1,38 @@
+.insights {
+  color: #102f29;
+  background: #fff;
+  font-variant-numeric: tabular-nums;
+  border-bottom: 1px solid #ceded6;
+  padding: 0 0 20px;
+  margin-bottom: 24px;
+}
+.insight-heading,.insight-hero,.insight-pair {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:4px 12px;
+}
+.insights h3,.insights h4 {margin:0;color:#102f29}
+.insights select {
+  font:inherit;
+  font-size:14px;
+  padding:6px 12px;
+  min-height:44px;
+  color:#153c33;
+  border:1px solid #abc9bb;
+  background:#fff;
+  border-radius:8px;
+}
+.insight-hero {justify-content:flex-start;align-items:baseline;margin:10px 0 4px;font-weight:650}
+.insight-hero strong {font:750 clamp(38px,6vw,60px)/1.12 system-ui;letter-spacing:-.05em;color:#007853}
+.insights p {font-size:14px;color:#456057;margin:8px 0 12px}
+.insight-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));gap:12px}
+.insight-chart {background:#f2f7f4;padding:16px;border-radius:12px}
+.insight-chart small {font-size:12px;color:#48675d}
+.insight-chart>div {margin-top:14px}
+.insight-pair {font-size:14px}
+.insight-track {background:#dae8df;height:9px;margin:6px 0 3px;border-radius:3px;position:relative}
+.insight-track span {display:block;background:#00865d;height:100%;border-radius:3px}
+.insight-track i {position:absolute;top:-3px;width:3px;height:15px;transform:translateX(-50%);background:#152e28;box-shadow:0 0 0 1px #fff}
+.insights summary {font-size:14px;color:#006548;min-height:44px;line-height:1.5;padding:10px 0}

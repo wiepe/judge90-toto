@@ -302,7 +302,7 @@ function probabilities(
  * このファイルから predict.mjs は変更しない。
  */
 const VARIANTS = {
-  baseline: {
+  legacyBaseline: {
     ppg: 0.25,
     winRate: 0.20,
     gd: 0.20,
@@ -323,8 +323,8 @@ const VARIANTS = {
     venue: 0.20,
     homeAdvantage: 0.055,
     h2hScale: 0,
-    drawBase: 0.24,
-    drawRange: 0.12,
+    drawBase: 0.23,
+    drawRange: 0.08,
     directionScale: 0.55
   },
 
@@ -341,7 +341,7 @@ const VARIANTS = {
     directionScale: 0.55
   },
 
-  drawMid: {
+  baseline: {
     ppg: 0.25,
     winRate: 0.20,
     gd: 0.20,
@@ -362,8 +362,8 @@ const VARIANTS = {
     venue: 0.20,
     homeAdvantage: 0.055,
     h2hScale: 1,
-    drawBase: 0.24,
-    drawRange: 0.12,
+    drawBase: 0.23,
+    drawRange: 0.08,
     directionScale: 0.70
   },
 
@@ -375,8 +375,8 @@ const VARIANTS = {
     venue: 0.20,
     homeAdvantage: 0.055,
     h2hScale: 1,
-    drawBase: 0.24,
-    drawRange: 0.12,
+    drawBase: 0.23,
+    drawRange: 0.08,
     directionScale: 0.55
   },
 
@@ -388,8 +388,8 @@ const VARIANTS = {
     venue: 0.20,
     homeAdvantage: 0.055,
     h2hScale: 1,
-    drawBase: 0.24,
-    drawRange: 0.12,
+    drawBase: 0.23,
+    drawRange: 0.08,
     directionScale: 0.55
   },
 
@@ -401,8 +401,8 @@ const VARIANTS = {
     venue: 0.15,
     homeAdvantage: 0.055,
     h2hScale: 1,
-    drawBase: 0.24,
-    drawRange: 0.12,
+    drawBase: 0.23,
+    drawRange: 0.08,
     directionScale: 0.55
   }
 };
@@ -449,7 +449,18 @@ function runBacktest(startIndex = 0) {
     ])
   );
 
+  // Hold back every result until the entire match date is predicted.
+  let pending = [];
+  function commitDay() {
+    for (const { match, home, away, actual, homeGoals, awayGoals } of pending) {
+      addResult(home, actual === "1" ? "W" : actual === "0" ? "D" : "L", homeGoals, awayGoals, "home");
+      addResult(away, actual === "2" ? "W" : actual === "0" ? "D" : "L", awayGoals, homeGoals, "away");
+      prior.push(match);
+    }
+    pending = [];
+  }
   for (let i = 0; i < matches.length; i++) {
+    if (i && matches[i].date !== matches[i - 1].date) commitDay();
     const match = matches[i];
 
     const [homeGoals, awayGoals] =
@@ -548,41 +559,7 @@ function runBacktest(startIndex = 0) {
       }
     }
 
-    /*
-     * 試合結果をチーム状態へ追加。
-     * 次の試合から初めて利用可能になる。
-     */
-    const homeResult =
-      actual === "1"
-        ? "W"
-        : actual === "0"
-        ? "D"
-        : "L";
-
-    const awayResult =
-      actual === "2"
-        ? "W"
-        : actual === "0"
-        ? "D"
-        : "L";
-
-    addResult(
-      home,
-      homeResult,
-      homeGoals,
-      awayGoals,
-      "home"
-    );
-
-    addResult(
-      away,
-      awayResult,
-      awayGoals,
-      homeGoals,
-      "away"
-    );
-
-    prior.push(match);
+    pending.push({ match, home, away, actual, homeGoals, awayGoals });
   }
 
   for (const result of Object.values(results)) {
@@ -631,13 +608,14 @@ function runBacktest(startIndex = 0) {
  * 過去全体に合わせすぎたモデルより、
  * 最近の未知データで強いモデルを優先するため。
  */
-const half = Math.floor(
-  matches.length / 2
-);
+function dayBoundary(fraction) {
+  let i = Math.floor(matches.length * fraction);
+  while (i > 0 && matches[i - 1].date === matches[i].date) i--;
+  return i;
+}
 
-const late = Math.floor(
-  matches.length * 0.70
-);
+const half = dayBoundary(0.5);
+const late = dayBoundary(0.7);
 
 const output = {
   generated_at:
@@ -647,10 +625,10 @@ const output = {
 
   methodology: {
     type: "walk-forward",
-    leakage_safe: true,
+    same_day_results_excluded: true,
 
     note:
-      "各試合の予測時点より後の結果をチーム成績・H2Hに使用しない。2026シーズンの完了済みJ1/J2/J3リーグ戦を対象。",
+      "試合日の前日までの結果のみ使用。baselineは現行式、legacyBaselineは旧比較式。直接対決は入力シーズンのリーグ戦に限定。当時の公開予測実績ではない。",
 
     interpretation:
       "accuracyだけでなくLogLossとBrierも比較し、単純な的中率の偶然を避ける。"
