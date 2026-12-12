@@ -2,6 +2,13 @@ name: Run JUDGE90 Prediction
 on:
   workflow_dispatch:
   workflow_call:
+  # Re-run production automatically when a fixture-source fix lands on main.
+  push:
+    branches: [main]
+    paths:
+      - scripts/fetch_jleague.mjs
+      - scripts/lib/jleague-fixture-date.mjs
+      - .github/workflows/predict.yml
   schedule:
     # UTC: Saturday 00:17 = Saturday 09:17 JST, plus rollover/result/recovery checks.
     - cron: "17 */3 * * *"
