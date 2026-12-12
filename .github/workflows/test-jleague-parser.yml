@@ -2,6 +2,11 @@ name: Test J.League Parser
 
 on:
   workflow_dispatch:
+  pull_request:
+    paths:
+      - scripts/fetch_jleague.mjs
+      - scripts/lib/jleague-fixture-date.mjs
+      - tests/jleague-fixture-date.test.mjs
 
 permissions:
   contents: read
@@ -24,3 +29,9 @@ jobs:
 
       - name: Run J.League parser test
         run: node scripts/parse_jleague_test.mjs
+
+      - name: Validate production fixture fetch against live official schedules
+        run: |
+          mkdir -p /tmp/judge90-fixture-smoke/data
+          cd /tmp/judge90-fixture-smoke
+          node "$GITHUB_WORKSPACE/scripts/fetch_jleague.mjs"

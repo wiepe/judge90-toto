@@ -1,4 +1,5 @@
 import { fetchText } from './lib/http.mjs';
+import { parseJLeagueFixtureDate, assertValidFixtureDates } from './lib/jleague-fixture-date.mjs';
 import { teamRegistry } from './lib/teams.mjs';
 const resolveTeam = teamRegistry();
 import { writeFileSync, mkdirSync } from "node:fs";
@@ -31,18 +32,6 @@ function stripTags(html) {
     .replace(/&#39;/g, "'")
     .replace(/\s+/g, " ")
     .trim();
-}
-
-function parseDate(text) {
-  const match = text.match(/(\d{2})\/(\d{2})\/(\d{2})/);
-
-  if (!match) {
-    return null;
-  }
-
-  const [, yy, mm, dd] = match;
-
-  return `20${yy}-${mm}-${dd}`;
 }
 
 function extractRows(html) {
@@ -84,7 +73,7 @@ function extractRows(html) {
       season,
       competition,
       section,
-      date: parseDate(dateText),
+      ...parseJLeagueFixtureDate(dateText),
       kickoff,
       home,
       score: score === "vs" ? null : score,
@@ -107,7 +96,8 @@ async function fetchLeague(target) {
 
   const html = await fetchText(url);
   const matches = extractRows(html).map(m => ({ ...m, home_team_id: resolveTeam(m.home).id, away_team_id: resolveTeam(m.away).id }));
-  if (matches.length !== 380 || matches.some(m => !m.date)) throw new Error(`${target.league}: invalid/empty fixtures`);
+  if (matches.length !== 380) throw new Error(`${target.league}: invalid/empty fixtures (got ${matches.length}, expected 380)`);
+  assertValidFixtureDates(matches, target.league);
   if (new Set(matches.flatMap(m => [m.home_team_id,m.away_team_id])).size !== 20) throw new Error(`${target.league}: expected 20 registered teams`);
   if (new Set(matches.map(m => `${m.date}|${m.home_team_id}|${m.away_team_id}`)).size !== matches.length) throw new Error('Duplicate fixture');
 
