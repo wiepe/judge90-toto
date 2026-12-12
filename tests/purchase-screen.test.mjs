@@ -1,11 +1,11 @@
 import test from'node:test';import assert from'node:assert/strict';import{JSDOM}from'jsdom';import{comparePlans,renderPurchase}from'../assets/purchase.mjs';
 const matches=Array.from({length:13},(_,i)=>({number:i+1,home:'ホーム'+(i+1),away:'アウェイ'+(i+1),probabilities:{'1':.43,'0':.32,'2':.25}}));
-test('all four budgets have unique affordable tickets and equivalent exact-union rectangular probability',()=>{for(const budget of[100,500,1000,3000]){const c=comparePlans(matches,budget);for(const p of[c.individual,c.rectangular]){assert.ok(p.cost_yen<=budget);assert.equal(p.combinations*100,p.cost_yen);assert.equal(new Set(p.tickets.map(t=>t.outcomes.join(''))).size,p.combinations);assert.ok(Math.abs(p.estimated_all_13_covered_probability-p.prizes.highest_prize['1'])<1e-12);}assert.ok(c.individual.estimated_all_13_covered_probability+1e-12>=c.rectangular.estimated_all_13_covered_probability);assert.equal(c.high_payout_available,false);}});
+test('all five budgets have unique affordable tickets and equivalent exact-union rectangular probability',()=>{for(const budget of[100,500,1000,2000,3000]){const c=comparePlans(matches,budget);for(const p of[c.individual,c.rectangular]){assert.ok(p.cost_yen<=budget);assert.equal(p.combinations*100,p.cost_yen);assert.equal(new Set(p.tickets.map(t=>t.outcomes.join(''))).size,p.combinations);assert.ok(Math.abs(p.estimated_all_13_covered_probability-p.prizes.highest_prize['1'])<1e-12);}assert.ok(c.individual.estimated_all_13_covered_probability+1e-12>=c.rectangular.estimated_all_13_covered_probability);assert.equal(c.high_payout_available,false);}});
 test('budget buttons keep teams and ticket outcomes matched by official number, even for unsorted input',()=>{
  const dom=new JSDOM('<main></main>'),root=dom.window.document.querySelector('main');
  const shuffled=structuredClone(matches).reverse();shuffled.find(m=>m.number===1).home='<img src=x>';
  renderPurchase(dom.window.document,root,{current:true,predictions:{matches:shuffled},evaluation:{overall:{n:0}}});
- for(const budget of [100,500,1000,3000]){
+ for(const budget of [100,500,1000,2000,3000]){
   root.querySelector('[data-amount="'+budget+'"]').click();
   const plan=root.querySelector('[data-kind=rectangular]'),rows=plan.querySelectorAll(':scope>.selection-grid>.purchase-match');
   assert.equal(rows.length,13);

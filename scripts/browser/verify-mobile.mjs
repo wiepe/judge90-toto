@@ -7,7 +7,7 @@ import {dashboardFiles} from '../../tests/helpers/dashboard-fixture.mjs';
 import {reviewRounds} from '../lib/round-review.mjs';
 const fixtures=dashboardFiles();
 const root=process.cwd(),prediction=fixtures['predictions.json'],out=resolve('work/mobile-verification');mkdirSync(out,{recursive:true});
-const types={'.html':'text/html','.mjs':'text/javascript','.js':'text/javascript','.css':'text/css','.json':'application/json'};
+const types={'.svg':'image/svg+xml','.html':'text/html','.mjs':'text/javascript','.js':'text/javascript','.css':'text/css','.json':'application/json'};
 let warmOldUI=false;
 const oldPurchase="export function renderPurchase(doc,root){root.textContent='No.1 2 シングル（旧表示）';}";
 const server=createServer((req,res)=>{
@@ -37,7 +37,7 @@ try{
   const strip=await page.locator('#quickPicks').boundingBox();assert.ok(strip.y+strip.height<760,'All thirteen picks must fit in the initial viewport');
   for(const tab of['forecast','purchase','performance']){await page.locator(`.bottom-nav a[href="#${tab}"]`).click();await page.locator('#'+tab).waitFor({state:'visible'});assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,`${width}px ${tab} overflows`);}
   await page.locator('.bottom-nav a[href="#purchase"]').click();await page.locator('#purchase').waitFor({state:'visible'});
-  for(const budget of[100,500,1000,3000]){await page.locator(`[data-amount="${budget}"]`).click();assert.equal(await page.locator('.purchase-plan').count(),2);assert.equal(await page.locator(`[data-amount="${budget}"]`).getAttribute('aria-pressed'),'true');}
+  for(const budget of[100,500,1000,2000,3000]){await page.locator(`[data-amount="${budget}"]`).click();assert.equal(await page.locator('.purchase-plan').count(),2);assert.equal(await page.locator(`[data-amount="${budget}"]`).getAttribute('aria-pressed'),'true');}
   const rectangular=page.locator('[data-kind="rectangular"]');
   assert.equal(await rectangular.locator(':scope > .selection-grid .purchase-home').count(),13);
   assert.equal(await rectangular.locator(':scope > .selection-grid .purchase-away').first().textContent(),prediction.matches[0].away);
@@ -113,5 +113,5 @@ try{
  await page.locator('.bottom-nav a[href="#forecast"]').click();await page.locator('.bottom-nav a[href="#performance"]').click();await page.locator('#performance').waitFor({state:'visible'});await page.locator('input[name=passphrase]').waitFor();await page.locator('input[name=passphrase]').fill('synthetic-test-passphrase');await page.getByRole('button',{name:'開く / 初回作成'}).click();await page.getByText('購入総額 100円',{exact:false}).waitFor();await page.clock.fastForward(301000);await page.locator('input[name=passphrase]').waitFor();
  // Minute revalidation must remove purchase candidates when freshness expires.
  await page.locator('.bottom-nav a[href="#purchase"]').click();await page.clock.fastForward(7*3600000);assert.equal(await page.locator('.purchase-plan').count(),0);await page.close();
- assert.deepEqual(errors,[]);assert.deepEqual(writes,[]);console.log(JSON.stringify({widths:[360,393,412,768],screens:3,budgets:4,failure_states:7,private_encryption:true,auto_lock:true,old_cache_recovery:true,external_writes:writes.length,errors:errors.length}));
+ assert.deepEqual(errors,[]);assert.deepEqual(writes,[]);console.log(JSON.stringify({widths:[360,393,412,768],screens:3,budgets:5,failure_states:7,private_encryption:true,auto_lock:true,old_cache_recovery:true,external_writes:writes.length,errors:errors.length}));
 }finally{await browser.close();await new Promise(r=>server.close(r));}

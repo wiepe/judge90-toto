@@ -65,7 +65,7 @@ export async function operate({root=process.cwd(),now=()=>new Date(),discoverRou
       if(verifiedFixtures&&round.matches){
         const support=await checkSupport(round,verifiedFixtures);
         if(!support.supported){
-          const status={state:'idle',reason:'unsupported_competition',checked_at:now().toISOString(),target_round_id:round.round_id,target_sales_close_at:round.sales_close_at,unsupported_matches:support.unsupported,previous_data_retained:true,result_error:null,message:`第${round.round_id}回は未対応のリーグカップ戦を${support.unsupported.length}試合含むため、予測・購入候補を作成していません。表示中は前回の保存予測です。結果照合と定期確認は継続します。`};
+          const status={state:'idle',reason:'unsupported_competition',checked_at:now().toISOString(),target_round_id:round.round_id,target_sales_close_at:round.sales_close_at,unsupported_matches:support.unsupported,previous_data_retained:true,result_error:null,message:`第${round.round_id}回は未対応の${[...new Set(support.unsupported.map(m=>m.label))].join("・")}を${support.unsupported.length}試合含むため、予測・購入候補を作成していません。表示中は前回の保存予測です。結果照合と定期確認は継続します。`};
           saveJSON(join(root,'data/update_status.json'),status);record(status);return status;
         }
       }

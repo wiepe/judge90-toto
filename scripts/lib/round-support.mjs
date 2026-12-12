@@ -32,10 +32,69 @@ export async function inspectRoundSupport(round,fixtures,{fetcher=fetchText}={})
   for(const match of round.matches){
     try{matchFixture(match,fixtures);}
     catch(e){
+      if (/^Unknown team:/.test(e.message)) {
+        unsupported.push(await inspectOverseas(match, fetcher, e));
+        continue;
+      }
       // Ambiguous matches, completed games and registry errors need a fix.
       if(!/^Fixture must match exactly once:.*\(0\)$/.test(e.message)) throw e;
       unsupported.push(verifyCupGame(await fetcher(gameInfoURL(match.official_game_id)),match));
     }
   }
   return {supported:unsupported.length===0,unsupported};
+}
+
+// Public toto 1682 fixture list and its per-game data pages, checked 2026-12-13 JST.
+// https://store.toto-dream.com/dcs/subos/screen/pi01/spin000/PGSPIN00001DisptotoLotInfo.form?holdCntId=1682
+// Some overseas win cells contain only 勝ち. Compare BOTH official ordered
+// team image IDs instead. Never register these aliases as J.League team IDs.
+const teams = new Map();
+function register(competition, rows) {
+  for (const [id, short, full] of rows) {
+    for (const name of [short, full]) {
+      const key = name.normalize('NFKC');
+      if (teams.has(key) && teams.get(key).id !== id) throw new Error('Ambiguous overseas team alias: '+name);
+      teams.set(key, {id, competition});
+    }
+  }
+}
+register('独1', [
+  ['058','ﾚｳﾞｧｰ','バイヤー・レヴァークーゼン'], ['054','ﾌﾗﾝｸﾌﾙ','アイントラハト・フランクフルト'],
+  ['049','ﾏｲﾝﾂ','ＦＳＶマインツ０５'], ['152','ｹﾙﾝ','１．ＦＣケルン'],
+  ['050','ﾌﾗｲﾌﾞﾙ','ＳＣフライブルク'], ['051','ｼｭﾂｯﾄ','シュツットガルト'],
+  ['274','ｳﾆｵﾝ','ウニオン・ベルリン'], ['062','ﾎｯﾌｪﾝ','ホッフェンハイム'],
+  ['056','ｼｬﾙｹ','シャルケ０４'], ['064','ﾒﾝﾍﾝ','ボルシア・メンヘングラードバッ'],
+  ['048','ｱｳｸﾞｽ','ＦＣアウグスブルク'], ['153','ﾊﾟｰﾀﾞｰ','ＳＣパーダーボルン'],
+  ['488','ｴﾙﾌｪｱ','エルフェアスベルク'], ['060','ﾊﾝﾌﾞﾙｶ','ハンブルガー'],
+  ['206','ﾗｲﾌﾟﾂｨ','ＲＢライプツィヒ'], ['063','ﾄﾞﾙﾄ','ボルシア・ドルトムント']
+]);
+register('英1', [
+  ['098','ﾌﾞﾗｲﾄﾝ','ブライトンアンドホーヴアルビオ'], ['086','ｲﾌﾟｽ','イプスウィッチ・タウン'],
+  ['082','ﾏﾝC','マンチェスター・シティ'], ['080','ﾊﾙｼﾃｨ','ハル・シティ'],
+  ['084','ﾘｳﾞｧﾌﾟ','リヴァプール'], ['077','ﾄﾃﾅﾑ','トテナム・ホットスパー'],
+  ['105','ﾘｰｽﾞ','リーズ・ユナイテッド'], ['081','ﾌﾗﾑ','フラム'],
+  ['085','ﾎﾞﾝﾏｳｽ','ＡＦＣボーンマウス'], ['302','ｺｳﾞｪﾝﾄ','コヴェントリー・シティ']
+]);
+
+async function inspectOverseas(match, fetcher, originalError) {
+  const [home, away] = [match.home, match.away].map(n => teams.get(n.normalize('NFKC')));
+  if (!home || !away || home.id === away.id || home.competition !== away.competition) throw originalError;
+  const source_url = gameInfoURL(match.official_game_id);
+  const $ = load(await fetcher(source_url));
+  const table = $('#contents table.type1').first();
+  const heading = table.children('thead').find('th');
+  const title = heading.text().replace(/\s+/g, ' ').trim();
+  const parts = /^(独1|英1) - 第\d+節 (\d{4})年(\d{1,2})月(\d{1,2})日 /.exec(title);
+  if (heading.length !== 1 || !parts || parts[1] !== home.competition ||
+      [parts[2],parts[3].padStart(2,'0'),parts[4].padStart(2,'0')].join('-') !== match.match_date) {
+    throw new Error('Overseas competition or game date mismatch');
+  }
+  const images = table.find('tbody th img');
+  const expected = [home,away].map(team => 'https://store.toto-dream.com/img_system/taisen_team_data/'+team.id+'_lo_s.gif');
+  if (images.length !== 2 || expected.some((src,i) => images.eq(i).attr('src') !== src)) {
+    throw new Error('Overseas team identity mismatch');
+  }
+  return {number:match.number, home:match.home, away:match.away, match_date:match.match_date,
+    official_game_id:match.official_game_id, competition:'overseas_league',
+    label:parts[1] === '独1' ? 'ドイツ1部' : 'イングランド1部', source_url};
 }
