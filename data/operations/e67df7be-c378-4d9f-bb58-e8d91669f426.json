@@ -1,0 +1,30 @@
+{
+  "run_id": "e67df7be-c378-4d9f-bb58-e8d91669f426",
+  "events": [
+    {
+      "state": "started",
+      "trigger": "schedule",
+      "at": "2026-12-12T14:52:32.516Z"
+    },
+    {
+      "state": "results_success",
+      "attempt": 1,
+      "completed": 104,
+      "at": "2026-12-12T14:52:37.046Z"
+    },
+    {
+      "state": "attempt_error",
+      "attempt": 1,
+      "error": "Unknown team: ﾚｳﾞｧｰ. Register a verified alias/ID before publishing.",
+      "at": "2026-12-12T14:52:41.997Z"
+    },
+    {
+      "state": "error",
+      "checked_at": "2026-12-12T14:52:42.010Z",
+      "failed_step": "automatic_operation",
+      "error": "Unknown team: ﾚｳﾞｧｰ. Register a verified alias/ID before publishing.",
+      "previous_data_retained": true,
+      "at": "2026-12-12T14:52:42.011Z"
+    }
+  ]
+}
