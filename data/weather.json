@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T01:10:15.670Z",
+  "fetched_at": "2026-12-12T01:12:05.028Z",
   "source": "Open-Meteo",
   "note": "Weather is currently recorded as an environment signal. It does not directly modify prediction probabilities yet.",
   "available": "0/13",
@@ -200,7 +200,7 @@
       "reason": "fetch_error: robots.txt disallows /v1/forecast"
     }
   ],
-  "dataset_id": "e747412f03b7b5ead862a770bb9fb6809c4a6b17118707baf17159ccda5c7d69",
+  "dataset_id": "ce6f312e1656d5d472fe64a91c48859e3de80c7b3d6f55692053b5756897c0a5",
   "round_id": "1679",
   "product": "toto",
   "product_id": "01",
