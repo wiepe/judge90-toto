@@ -41,6 +41,11 @@ jobs:
       - name: Reconcile verified published forecasts and update diagnostics
         id: reconcile
         run: node scripts/evaluate_published.mjs /tmp/judge90-research/data/jleague_matches.json
+      - name: Replay weekly alternatives on earlier rounds only
+        run: |
+          python research/weekly_review.py > data/weekly_review.tmp
+          mv data/weekly_review.tmp data/weekly_review.json
+          git add data/weekly_review.json
       - name: Generate registered shadow forecasts and evaluate fixed future window
         id: evaluate
         env:

@@ -78,3 +78,7 @@ button:hover,.quick-budget a:hover,.quick-picks button:focus-visible{border-colo
 #official p{display:grid;grid-template-columns:1fr 1fr;gap:8px;border-top:1px solid var(--line);padding:10px 0;margin:0;align-items:center}
 #official small{color:var(--muted)}
 @media(max-width:420px){#official p{grid-template-columns:1fr;gap:2px}.quick-budget a{font-size:12px}}
+.lab-link{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:13px;border:1px solid #bddccd;padding:12px;background:linear-gradient(110deg,#e0f4eb,#fcfff8);border-radius:12px;margin:14px 0}
+.lab-link b{white-space:nowrap}.lab-link span{font-size:19px;margin-left:auto}
+.compare{display:block;font-weight:650;font-size:13px;padding:10px 0;border-top:1px solid var(--line);text-decoration:none}
+.lab-link:hover,.compare:hover{text-decoration:underline}
