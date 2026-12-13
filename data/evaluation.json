@@ -9,7 +9,7 @@
       "snapshot_id": "d11e190e4a9b4865ce47b9fc77e26745ee7b4cd48190bcf084cd92e9cd0b3e16"
     }
   ],
-  "checked_at": "2026-12-13T05:59:04.895Z",
+  "checked_at": "2026-12-13T15:04:07.579Z",
   "scope": "Verified Pages delivery before sales close and kickoff; unique fixtures, latest eligible round snapshot",
   "logloss_floor": 1e-15,
   "overall": {
@@ -20,56 +20,56 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "n": 73,
-              "mean_probability": 0.2745448868188594,
-              "observed_rate": 0.2191780821917808
+              "n": 80,
+              "mean_probability": 0.2742722092222092,
+              "observed_rate": 0.225
             },
             {
               "lower": 0.3,
               "upper": 0.4,
-              "n": 23,
-              "mean_probability": 0.3041610061175279,
-              "observed_rate": 0.30434782608695654
+              "n": 24,
+              "mean_probability": 0.3043209641959642,
+              "observed_rate": 0.2916666666666667
             }
           ],
-          "ece": 0.042146599969516634
+          "ece": 0.04082192190846034
         },
         "1": {
           "bins": [
             {
               "lower": 0.1,
               "upper": 0.2,
-              "n": 1,
-              "mean_probability": 0.196,
+              "n": 2,
+              "mean_probability": 0.187,
               "observed_rate": 0
             },
             {
               "lower": 0.2,
               "upper": 0.3,
-              "n": 13,
-              "mean_probability": 0.27286433994126297,
-              "observed_rate": 0.3076923076923077
+              "n": 14,
+              "mean_probability": 0.27394545851688706,
+              "observed_rate": 0.2857142857142857
             },
             {
               "lower": 0.3,
               "upper": 0.4,
-              "n": 39,
-              "mean_probability": 0.3516429846942667,
-              "observed_rate": 0.4358974358974359
+              "n": 41,
+              "mean_probability": 0.35268479031893657,
+              "observed_rate": 0.4146341463414634
             },
             {
               "lower": 0.4,
               "upper": 0.5,
-              "n": 31,
-              "mean_probability": 0.4466772119675345,
-              "observed_rate": 0.5161290322580645
+              "n": 34,
+              "mean_probability": 0.4454115756174579,
+              "observed_rate": 0.5
             },
             {
               "lower": 0.5,
               "upper": 0.6,
-              "n": 11,
-              "mean_probability": 0.5284077740441376,
-              "observed_rate": 0.6363636363636364
+              "n": 12,
+              "mean_probability": 0.5273737928737928,
+              "observed_rate": 0.6666666666666666
             },
             {
               "lower": 0.6,
@@ -79,7 +79,7 @@
               "observed_rate": 1
             }
           ],
-          "ece": 0.07966883429383434
+          "ece": 0.06710777011738554
         },
         "2": {
           "bins": [
@@ -93,86 +93,86 @@
             {
               "lower": 0.2,
               "upper": 0.3,
-              "n": 33,
-              "mean_probability": 0.26167572249390436,
-              "observed_rate": 0.21212121212121213
+              "n": 36,
+              "mean_probability": 0.2616749678416346,
+              "observed_rate": 0.2222222222222222
             },
             {
               "lower": 0.3,
               "upper": 0.4,
-              "n": 42,
-              "mean_probability": 0.33797433776005203,
-              "observed_rate": 0.2619047619047619
+              "n": 45,
+              "mean_probability": 0.33675382635382634,
+              "observed_rate": 0.28888888888888886
             },
             {
               "lower": 0.4,
               "upper": 0.5,
-              "n": 15,
-              "mean_probability": 0.4385004790338124,
-              "observed_rate": 0.5333333333333333
+              "n": 16,
+              "mean_probability": 0.43803169909419915,
+              "observed_rate": 0.5
             },
             {
               "lower": 0.5,
               "upper": 0.6,
-              "n": 2,
-              "mean_probability": 0.5475,
+              "n": 3,
+              "mean_probability": 0.5623333333333332,
               "observed_rate": 1
             }
           ],
-          "ece": 0.08201785252826921
+          "ece": 0.06341071002609468
         }
       },
-      "macro_ece": 0.06794442893054006,
+      "macro_ece": 0.05711346735064685,
       "warning": "等幅10ビンの記述統計。少数例のECEだけで校正成功や改善を判定しない。"
     },
     "by_outcome": {
       "0": {
-        "actual": 23,
+        "actual": 25,
         "picks": 0,
         "hits": 0,
         "precision": null,
         "recall": 0
       },
       "1": {
-        "actual": 45,
-        "picks": 65,
-        "hits": 33,
-        "precision": 0.5076923076923077,
-        "recall": 0.7333333333333333
+        "actual": 47,
+        "picks": 71,
+        "hits": 35,
+        "precision": 0.49295774647887325,
+        "recall": 0.7446808510638298
       },
       "2": {
-        "actual": 28,
-        "picks": 31,
-        "hits": 15,
-        "precision": 0.4838709677419355,
-        "recall": 0.5357142857142857
+        "actual": 32,
+        "picks": 33,
+        "hits": 16,
+        "precision": 0.48484848484848486,
+        "recall": 0.5
       }
     },
-    "n": 96,
-    "hits": 48,
-    "accuracy": 0.5,
-    "logloss": 1.0314699202126112,
-    "brier": 0.6195838613031998,
-    "draw_actual": 23,
+    "n": 104,
+    "hits": 51,
+    "accuracy": 0.49038461538461536,
+    "logloss": 1.0295593595422852,
+    "brier": 0.6180401412029535,
+    "draw_actual": 25,
     "draw_picks": 0,
     "draw_hits": 0,
     "draw_precision": null,
     "draw_recall": 0,
-    "draw_brier": 0.18408805106060644,
+    "draw_brier": 0.18407695097902133,
     "draw_calibration": [
       {
         "lower": 0.2,
         "upper": 0.3,
-        "n": 73,
-        "mean_probability": 0.2745448868188594,
-        "observed_draw_rate": 0.2191780821917808
+        "n": 80,
+        "mean_probability": 0.2742722092222092,
+        "observed_draw_rate": 0.225
       },
       {
         "lower": 0.3,
         "upper": 0.4,
-        "n": 23,
-        "mean_probability": 0.3041610061175279,
-        "observed_draw_rate": 0.30434782608695654
+        "n": 24,
+        "mean_probability": 0.3043209641959642,
+        "observed_draw_rate": 0.2916666666666667
       }
     ]
   },
@@ -185,56 +185,56 @@
               {
                 "lower": 0.2,
                 "upper": 0.3,
-                "n": 45,
-                "mean_probability": 0.27191517869295645,
-                "observed_rate": 0.28888888888888886
+                "n": 51,
+                "mean_probability": 0.2714349615918243,
+                "observed_rate": 0.29411764705882354
               },
               {
                 "lower": 0.3,
                 "upper": 0.4,
-                "n": 11,
-                "mean_probability": 0.30479090169999257,
-                "observed_rate": 0.36363636363636365
+                "n": 12,
+                "mean_probability": 0.3050583265583265,
+                "observed_rate": 0.3333333333333333
               }
             ],
-            "ece": 0.02519851857351858
+            "ece": 0.023747889525667365
           },
           "1": {
             "bins": [
               {
                 "lower": 0.1,
                 "upper": 0.2,
-                "n": 1,
-                "mean_probability": 0.196,
+                "n": 2,
+                "mean_probability": 0.187,
                 "observed_rate": 0
               },
               {
                 "lower": 0.2,
                 "upper": 0.3,
-                "n": 8,
-                "mean_probability": 0.26353198040698045,
-                "observed_rate": 0.25
+                "n": 9,
+                "mean_probability": 0.2662506492506493,
+                "observed_rate": 0.2222222222222222
               },
               {
                 "lower": 0.3,
                 "upper": 0.4,
-                "n": 19,
-                "mean_probability": 0.3517554390185969,
-                "observed_rate": 0.42105263157894735
+                "n": 20,
+                "mean_probability": 0.35171766706766705,
+                "observed_rate": 0.4
               },
               {
                 "lower": 0.4,
                 "upper": 0.5,
-                "n": 21,
-                "mean_probability": 0.4471928890976509,
-                "observed_rate": 0.5238095238095238
+                "n": 24,
+                "mean_probability": 0.44533544462711117,
+                "observed_rate": 0.5
               },
               {
                 "lower": 0.5,
                 "upper": 0.6,
-                "n": 6,
-                "mean_probability": 0.5424142524142525,
-                "observed_rate": 0.5
+                "n": 7,
+                "mean_probability": 0.5386407877836449,
+                "observed_rate": 0.5714285714285714
               },
               {
                 "lower": 0.6,
@@ -244,7 +244,7 @@
                 "observed_rate": 1
               }
             ],
-            "ece": 0.06888102402388122
+            "ece": 0.05794232248200509
           },
           "2": {
             "bins": [
@@ -258,86 +258,86 @@
               {
                 "lower": 0.2,
                 "upper": 0.3,
-                "n": 19,
-                "mean_probability": 0.26285580485580495,
-                "observed_rate": 0.15789473684210525
+                "n": 22,
+                "mean_probability": 0.2626936496481952,
+                "observed_rate": 0.18181818181818182
               },
               {
                 "lower": 0.3,
                 "upper": 0.4,
-                "n": 22,
-                "mean_probability": 0.3332378661015025,
-                "observed_rate": 0.22727272727272727
+                "n": 24,
+                "mean_probability": 0.33242637725971064,
+                "observed_rate": 0.25
               },
               {
                 "lower": 0.4,
                 "upper": 0.5,
-                "n": 9,
-                "mean_probability": 0.44605314705314697,
-                "observed_rate": 0.4444444444444444
+                "n": 10,
+                "mean_probability": 0.4445478323478323,
+                "observed_rate": 0.4
               },
               {
                 "lower": 0.5,
                 "upper": 0.6,
-                "n": 2,
-                "mean_probability": 0.5475,
+                "n": 3,
+                "mean_probability": 0.5623333333333332,
                 "observed_rate": 1
               }
             ],
-            "ece": 0.1064459226780656
+            "ece": 0.09892018523764559
           }
         },
-        "macro_ece": 0.06684182175848846,
+        "macro_ece": 0.06020346574843935,
         "warning": "等幅10ビンの記述統計。少数例のECEだけで校正成功や改善を判定しない。"
       },
       "by_outcome": {
         "0": {
-          "actual": 17,
+          "actual": 19,
           "picks": 0,
           "hits": 0,
           "precision": null,
           "recall": 0
         },
         "1": {
-          "actual": 25,
-          "picks": 39,
-          "hits": 17,
-          "precision": 0.4358974358974359,
-          "recall": 0.68
+          "actual": 27,
+          "picks": 44,
+          "hits": 19,
+          "precision": 0.4318181818181818,
+          "recall": 0.7037037037037037
         },
         "2": {
-          "actual": 14,
-          "picks": 17,
-          "hits": 7,
-          "precision": 0.4117647058823529,
-          "recall": 0.5
+          "actual": 17,
+          "picks": 19,
+          "hits": 8,
+          "precision": 0.42105263157894735,
+          "recall": 0.47058823529411764
         }
       },
-      "n": 56,
-      "hits": 24,
+      "n": 63,
+      "hits": 27,
       "accuracy": 0.42857142857142855,
-      "logloss": 1.0420214849704286,
-      "brier": 0.6271320608778091,
-      "draw_actual": 17,
+      "logloss": 1.0355795574469577,
+      "brier": 0.6222270064945605,
+      "draw_actual": 19,
       "draw_picks": 0,
       "draw_hits": 0,
       "draw_precision": null,
       "draw_recall": 0,
-      "draw_brier": 0.21174901451479225,
+      "draw_brier": 0.21021660020362481,
       "draw_calibration": [
         {
           "lower": 0.2,
           "upper": 0.3,
-          "n": 45,
-          "mean_probability": 0.27191517869295645,
-          "observed_draw_rate": 0.28888888888888886
+          "n": 51,
+          "mean_probability": 0.2714349615918243,
+          "observed_draw_rate": 0.29411764705882354
         },
         {
           "lower": 0.3,
           "upper": 0.4,
-          "n": 11,
-          "mean_probability": 0.30479090169999257,
-          "observed_draw_rate": 0.36363636363636365
+          "n": 12,
+          "mean_probability": 0.3050583265583265,
+          "observed_draw_rate": 0.3333333333333333
         }
       ]
     },
@@ -349,9 +349,9 @@
               {
                 "lower": 0.2,
                 "upper": 0.3,
-                "n": 26,
-                "mean_probability": 0.2798583623199008,
-                "observed_rate": 0.11538461538461539
+                "n": 27,
+                "mean_probability": 0.28034508964138594,
+                "observed_rate": 0.1111111111111111
               },
               {
                 "lower": 0.3,
@@ -361,7 +361,7 @@
                 "observed_rate": 0.18181818181818182
               }
             ],
-            "ece": 0.15184650384650386
+            "ece": 0.15556106953475374
           },
           "1": {
             "bins": [
@@ -375,9 +375,9 @@
               {
                 "lower": 0.3,
                 "upper": 0.4,
-                "n": 19,
-                "mean_probability": 0.3505117400906874,
-                "observed_rate": 0.47368421052631576
+                "n": 20,
+                "mean_probability": 0.3527361530861531,
+                "observed_rate": 0.45
               },
               {
                 "lower": 0.4,
@@ -394,7 +394,7 @@
                 "observed_rate": 0.75
               }
             ],
-            "ece": 0.10832530637936043
+            "ece": 0.09507990357990359
           },
           "2": {
             "bins": [
@@ -408,9 +408,9 @@
               {
                 "lower": 0.3,
                 "upper": 0.4,
-                "n": 19,
-                "mean_probability": 0.3439836385099544,
-                "observed_rate": 0.3157894736842105
+                "n": 20,
+                "mean_probability": 0.34238445658445665,
+                "observed_rate": 0.35
               },
               {
                 "lower": 0.4,
@@ -420,10 +420,10 @@
                 "observed_rate": 0.8
               }
             ],
-            "ece": 0.08116397743424777
+            "ece": 0.0689391816233921
           }
         },
-        "macro_ece": 0.11377859588670403,
+        "macro_ece": 0.10652671824601649,
         "warning": "等幅10ビンの記述統計。少数例のECEだけで校正成功や改善を判定しない。"
       },
       "by_outcome": {
@@ -436,37 +436,37 @@
         },
         "1": {
           "actual": 18,
-          "picks": 24,
+          "picks": 25,
           "hits": 15,
-          "precision": 0.625,
+          "precision": 0.6,
           "recall": 0.8333333333333334
         },
         "2": {
-          "actual": 14,
+          "actual": 15,
           "picks": 13,
           "hits": 8,
           "precision": 0.6153846153846154,
-          "recall": 0.5714285714285714
+          "recall": 0.5333333333333333
         }
       },
-      "n": 37,
+      "n": 38,
       "hits": 23,
-      "accuracy": 0.6216216216216216,
-      "logloss": 1.0144898720445068,
-      "brier": 0.6077478596390202,
+      "accuracy": 0.6052631578947368,
+      "logloss": 1.0184441409689318,
+      "brier": 0.610576021227467,
       "draw_actual": 5,
       "draw_picks": 0,
       "draw_hits": 0,
       "draw_precision": null,
       "draw_recall": 0,
-      "draw_brier": 0.14015052724748028,
+      "draw_brier": 0.13872153968833603,
       "draw_calibration": [
         {
           "lower": 0.2,
           "upper": 0.3,
-          "n": 26,
-          "mean_probability": 0.2798583623199008,
-          "observed_draw_rate": 0.11538461538461539
+          "n": 27,
+          "mean_probability": 0.28034508964138594,
+          "observed_draw_rate": 0.1111111111111111
         },
         {
           "lower": 0.3,
@@ -2508,6 +2508,171 @@
           "n": 23,
           "mean_probability": 0.3041610061175279,
           "observed_draw_rate": 0.30434782608695654
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "calibration": {
+        "by_outcome": {
+          "0": {
+            "bins": [
+              {
+                "lower": 0.2,
+                "upper": 0.3,
+                "n": 80,
+                "mean_probability": 0.2742722092222092,
+                "observed_rate": 0.225
+              },
+              {
+                "lower": 0.3,
+                "upper": 0.4,
+                "n": 24,
+                "mean_probability": 0.3043209641959642,
+                "observed_rate": 0.2916666666666667
+              }
+            ],
+            "ece": 0.04082192190846034
+          },
+          "1": {
+            "bins": [
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "n": 2,
+                "mean_probability": 0.187,
+                "observed_rate": 0
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.3,
+                "n": 14,
+                "mean_probability": 0.27394545851688706,
+                "observed_rate": 0.2857142857142857
+              },
+              {
+                "lower": 0.3,
+                "upper": 0.4,
+                "n": 41,
+                "mean_probability": 0.35268479031893657,
+                "observed_rate": 0.4146341463414634
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.5,
+                "n": 34,
+                "mean_probability": 0.4454115756174579,
+                "observed_rate": 0.5
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.6,
+                "n": 12,
+                "mean_probability": 0.5273737928737928,
+                "observed_rate": 0.6666666666666666
+              },
+              {
+                "lower": 0.6,
+                "upper": 0.7,
+                "n": 1,
+                "mean_probability": 0.627,
+                "observed_rate": 1
+              }
+            ],
+            "ece": 0.06710777011738554
+          },
+          "2": {
+            "bins": [
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "n": 4,
+                "mean_probability": 0.179,
+                "observed_rate": 0
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.3,
+                "n": 36,
+                "mean_probability": 0.2616749678416346,
+                "observed_rate": 0.2222222222222222
+              },
+              {
+                "lower": 0.3,
+                "upper": 0.4,
+                "n": 45,
+                "mean_probability": 0.33675382635382634,
+                "observed_rate": 0.28888888888888886
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.5,
+                "n": 16,
+                "mean_probability": 0.43803169909419915,
+                "observed_rate": 0.5
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.6,
+                "n": 3,
+                "mean_probability": 0.5623333333333332,
+                "observed_rate": 1
+              }
+            ],
+            "ece": 0.06341071002609468
+          }
+        },
+        "macro_ece": 0.05711346735064685,
+        "warning": "等幅10ビンの記述統計。少数例のECEだけで校正成功や改善を判定しない。"
+      },
+      "by_outcome": {
+        "0": {
+          "actual": 25,
+          "picks": 0,
+          "hits": 0,
+          "precision": null,
+          "recall": 0
+        },
+        "1": {
+          "actual": 47,
+          "picks": 71,
+          "hits": 35,
+          "precision": 0.49295774647887325,
+          "recall": 0.7446808510638298
+        },
+        "2": {
+          "actual": 32,
+          "picks": 33,
+          "hits": 16,
+          "precision": 0.48484848484848486,
+          "recall": 0.5
+        }
+      },
+      "n": 104,
+      "hits": 51,
+      "accuracy": 0.49038461538461536,
+      "logloss": 1.0295593595422852,
+      "brier": 0.6180401412029535,
+      "draw_actual": 25,
+      "draw_picks": 0,
+      "draw_hits": 0,
+      "draw_precision": null,
+      "draw_recall": 0,
+      "draw_brier": 0.18407695097902133,
+      "draw_calibration": [
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "n": 80,
+          "mean_probability": 0.2742722092222092,
+          "observed_draw_rate": 0.225
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "n": 24,
+          "mean_probability": 0.3043209641959642,
+          "observed_draw_rate": 0.2916666666666667
         }
       ]
     }
@@ -6675,10 +6840,358 @@
           "通算対戦の勝敗内訳に欠損・不整合があります。0勝という実績として扱いません。"
         ]
       }
+    },
+    {
+      "id": "J1|2026-12-13|j90-2695cb203ac6|j90-b5e1e720fe06",
+      "date": "2026-12-13",
+      "league": "J1",
+      "round_id": "1679",
+      "number": 8,
+      "home": "岡山",
+      "away": "柏",
+      "actual": "0",
+      "prediction": "2",
+      "probabilities": {
+        "0": 0.281,
+        "1": 0.288,
+        "2": 0.431
+      },
+      "published_at": "2026-12-12T01:11:01.421Z",
+      "snapshot_id": "0a8a0d32053156a3acb52fd1576510b3aef25f4bdcc1986458828a894e2fbf91",
+      "model": {
+        "data_usage": {
+          "season_results": true,
+          "recent_form": true,
+          "venue_results": true,
+          "h2h": "when_available",
+          "weather": false,
+          "stadium_information": "display_only",
+          "injuries": false,
+          "lineups": false
+        },
+        "name": "JUDGE SCORE",
+        "version": "2.1",
+        "description": "今季成績・得失点・ホーム/アウェイ成績・直近5試合・ホームアドバンテージ・H2Hを統合"
+      },
+      "review_context": {
+        "score": "0-0",
+        "saved_reasons": [
+          "H2H直近5戦は拮抗（2-1-2）"
+        ],
+        "data_notes": [
+          "通算対戦の勝敗内訳に欠損・不整合があります。0勝という実績として扱いません。"
+        ]
+      }
+    },
+    {
+      "id": "J1|2026-12-13|j90-3cbf98a10e3e|j90-3700e53a6baa",
+      "date": "2026-12-13",
+      "league": "J1",
+      "round_id": "1679",
+      "number": 9,
+      "home": "福岡",
+      "away": "FC東京",
+      "actual": "2",
+      "prediction": "2",
+      "probabilities": {
+        "0": 0.23,
+        "1": 0.178,
+        "2": 0.592
+      },
+      "published_at": "2026-12-12T01:11:01.421Z",
+      "snapshot_id": "0a8a0d32053156a3acb52fd1576510b3aef25f4bdcc1986458828a894e2fbf91",
+      "model": {
+        "data_usage": {
+          "season_results": true,
+          "recent_form": true,
+          "venue_results": true,
+          "h2h": "when_available",
+          "weather": false,
+          "stadium_information": "display_only",
+          "injuries": false,
+          "lineups": false
+        },
+        "name": "JUDGE SCORE",
+        "version": "2.1",
+        "description": "今季成績・得失点・ホーム/アウェイ成績・直近5試合・ホームアドバンテージ・H2Hを統合"
+      },
+      "review_context": {
+        "score": "1-3",
+        "saved_reasons": [
+          "アウェイ側の直近フォームが優位",
+          "H2H直近5戦はホーム側が優勢（3-0-2）"
+        ],
+        "data_notes": [
+          "通算対戦の勝敗内訳に欠損・不整合があります。0勝という実績として扱いません。"
+        ]
+      }
+    },
+    {
+      "id": "J1|2026-12-13|j90-58d07b8a6951|j90-40ab7fc1a5a5",
+      "date": "2026-12-13",
+      "league": "J1",
+      "round_id": "1679",
+      "number": 2,
+      "home": "京都",
+      "away": "千葉",
+      "actual": "2",
+      "prediction": "1",
+      "probabilities": {
+        "0": 0.274,
+        "1": 0.453,
+        "2": 0.273
+      },
+      "published_at": "2026-12-12T01:11:01.421Z",
+      "snapshot_id": "0a8a0d32053156a3acb52fd1576510b3aef25f4bdcc1986458828a894e2fbf91",
+      "model": {
+        "data_usage": {
+          "season_results": true,
+          "recent_form": true,
+          "venue_results": true,
+          "h2h": "when_available",
+          "weather": false,
+          "stadium_information": "display_only",
+          "injuries": false,
+          "lineups": false
+        },
+        "name": "JUDGE SCORE",
+        "version": "2.1",
+        "description": "今季成績・得失点・ホーム/アウェイ成績・直近5試合・ホームアドバンテージ・H2Hを統合"
+      },
+      "review_context": {
+        "score": "1-3",
+        "saved_reasons": [
+          "ホーム側の開催地成績が優位",
+          "ホーム側の直近フォームが優位",
+          "H2H直近5戦はホーム側が優勢（3-2-0）"
+        ],
+        "data_notes": [
+          "通算対戦の勝敗内訳に欠損・不整合があります。0勝という実績として扱いません。"
+        ]
+      }
+    },
+    {
+      "id": "J1|2026-12-13|j90-7bb283a4ef4d|j90-2b14bdc566b9",
+      "date": "2026-12-13",
+      "league": "J1",
+      "round_id": "1679",
+      "number": 5,
+      "home": "名古屋",
+      "away": "水戸",
+      "actual": "0",
+      "prediction": "1",
+      "probabilities": {
+        "0": 0.29,
+        "1": 0.404,
+        "2": 0.306
+      },
+      "published_at": "2026-12-12T01:11:01.421Z",
+      "snapshot_id": "0a8a0d32053156a3acb52fd1576510b3aef25f4bdcc1986458828a894e2fbf91",
+      "model": {
+        "data_usage": {
+          "season_results": true,
+          "recent_form": true,
+          "venue_results": true,
+          "h2h": "when_available",
+          "weather": false,
+          "stadium_information": "display_only",
+          "injuries": false,
+          "lineups": false
+        },
+        "name": "JUDGE SCORE",
+        "version": "2.1",
+        "description": "今季成績・得失点・ホーム/アウェイ成績・直近5試合・ホームアドバンテージ・H2Hを統合"
+      },
+      "review_context": {
+        "score": "1-1",
+        "saved_reasons": [
+          "両チームの総合評価が近い",
+          "ホーム側の開催地成績が優位",
+          "H2H直近2戦はホーム側が優勢（1-1-0）"
+        ],
+        "data_notes": [
+          "通算対戦の勝敗内訳に欠損・不整合があります。0勝という実績として扱いません。"
+        ]
+      }
+    },
+    {
+      "id": "J1|2026-12-13|j90-b1da38d84f72|j90-2a7000ee7b92",
+      "date": "2026-12-13",
+      "league": "J1",
+      "round_id": "1679",
+      "number": 4,
+      "home": "浦和",
+      "away": "川崎Ｆ",
+      "actual": "2",
+      "prediction": "1",
+      "probabilities": {
+        "0": 0.308,
+        "1": 0.351,
+        "2": 0.341
+      },
+      "published_at": "2026-12-12T01:11:01.421Z",
+      "snapshot_id": "0a8a0d32053156a3acb52fd1576510b3aef25f4bdcc1986458828a894e2fbf91",
+      "model": {
+        "data_usage": {
+          "season_results": true,
+          "recent_form": true,
+          "venue_results": true,
+          "h2h": "when_available",
+          "weather": false,
+          "stadium_information": "display_only",
+          "injuries": false,
+          "lineups": false
+        },
+        "name": "JUDGE SCORE",
+        "version": "2.1",
+        "description": "今季成績・得失点・ホーム/アウェイ成績・直近5試合・ホームアドバンテージ・H2Hを統合"
+      },
+      "review_context": {
+        "score": "0-3",
+        "saved_reasons": [
+          "両チームの総合評価が近い",
+          "ホーム側の開催地成績が優位",
+          "H2H直近5戦は拮抗（1-3-1）"
+        ],
+        "data_notes": [
+          "通算対戦の勝敗内訳に欠損・不整合があります。0勝という実績として扱いません。"
+        ]
+      }
+    },
+    {
+      "id": "J1|2026-12-13|j90-b41dbc5583c2|j90-2c90fecc4a9d",
+      "date": "2026-12-13",
+      "league": "J1",
+      "round_id": "1679",
+      "number": 7,
+      "home": "横浜FM",
+      "away": "長崎",
+      "actual": "1",
+      "prediction": "1",
+      "probabilities": {
+        "0": 0.254,
+        "1": 0.516,
+        "2": 0.23
+      },
+      "published_at": "2026-12-12T01:11:01.421Z",
+      "snapshot_id": "0a8a0d32053156a3acb52fd1576510b3aef25f4bdcc1986458828a894e2fbf91",
+      "model": {
+        "data_usage": {
+          "season_results": true,
+          "recent_form": true,
+          "venue_results": true,
+          "h2h": "when_available",
+          "weather": false,
+          "stadium_information": "display_only",
+          "injuries": false,
+          "lineups": false
+        },
+        "name": "JUDGE SCORE",
+        "version": "2.1",
+        "description": "今季成績・得失点・ホーム/アウェイ成績・直近5試合・ホームアドバンテージ・H2Hを統合"
+      },
+      "review_context": {
+        "score": "1-0",
+        "saved_reasons": [
+          "ホーム側の開催地成績が優位",
+          "ホーム側の直近フォームが優位",
+          "H2H直近2戦はホーム側が優勢（2-0-0）"
+        ],
+        "data_notes": [
+          "通算対戦の勝敗内訳に欠損・不整合があります。0勝という実績として扱いません。"
+        ]
+      }
+    },
+    {
+      "id": "J1|2026-12-13|j90-c735c704d4d5|j90-9f1667f3fd94",
+      "date": "2026-12-13",
+      "league": "J1",
+      "round_id": "1679",
+      "number": 3,
+      "home": "広島",
+      "away": "鹿島",
+      "actual": "1",
+      "prediction": "1",
+      "probabilities": {
+        "0": 0.278,
+        "1": 0.44,
+        "2": 0.282
+      },
+      "published_at": "2026-12-12T01:11:01.421Z",
+      "snapshot_id": "0a8a0d32053156a3acb52fd1576510b3aef25f4bdcc1986458828a894e2fbf91",
+      "model": {
+        "data_usage": {
+          "season_results": true,
+          "recent_form": true,
+          "venue_results": true,
+          "h2h": "when_available",
+          "weather": false,
+          "stadium_information": "display_only",
+          "injuries": false,
+          "lineups": false
+        },
+        "name": "JUDGE SCORE",
+        "version": "2.1",
+        "description": "今季成績・得失点・ホーム/アウェイ成績・直近5試合・ホームアドバンテージ・H2Hを統合"
+      },
+      "review_context": {
+        "score": "3-1",
+        "saved_reasons": [
+          "ホーム側の開催地成績が優位",
+          "H2H直近5戦は拮抗（1-3-1）"
+        ],
+        "data_notes": [
+          "通算対戦の勝敗内訳に欠損・不整合があります。0勝という実績として扱いません。"
+        ]
+      }
+    },
+    {
+      "id": "J2|2026-12-13|j90-9c204ad92d5d|j90-ba6d5fee6d06",
+      "date": "2026-12-13",
+      "league": "J2",
+      "round_id": "1679",
+      "number": 13,
+      "home": "山形",
+      "away": "八戸",
+      "actual": "2",
+      "prediction": "1",
+      "probabilities": {
+        "0": 0.293,
+        "1": 0.395,
+        "2": 0.312
+      },
+      "published_at": "2026-12-12T01:11:01.421Z",
+      "snapshot_id": "0a8a0d32053156a3acb52fd1576510b3aef25f4bdcc1986458828a894e2fbf91",
+      "model": {
+        "data_usage": {
+          "season_results": true,
+          "recent_form": true,
+          "venue_results": true,
+          "h2h": "when_available",
+          "weather": false,
+          "stadium_information": "display_only",
+          "injuries": false,
+          "lineups": false
+        },
+        "name": "JUDGE SCORE",
+        "version": "2.1",
+        "description": "今季成績・得失点・ホーム/アウェイ成績・直近5試合・ホームアドバンテージ・H2Hを統合"
+      },
+      "review_context": {
+        "score": "0-1",
+        "saved_reasons": [
+          "両チームの総合評価が近い",
+          "アウェイ側の直近フォームが優位",
+          "H2H直近1戦はホーム側が優勢（1-0-0）"
+        ],
+        "data_notes": [
+          "通算対戦の勝敗内訳に欠損・不整合があります。0勝という実績として扱いません。"
+        ]
+      }
     }
   ],
   "diagnostics": {
-    "as_of": "2026-12-13",
+    "as_of": "2026-12-14",
     "long_term": {
       "calibration": {
         "by_outcome": {
@@ -6687,56 +7200,56 @@
               {
                 "lower": 0.2,
                 "upper": 0.3,
-                "n": 73,
-                "mean_probability": 0.2745448868188594,
-                "observed_rate": 0.2191780821917808
+                "n": 80,
+                "mean_probability": 0.2742722092222092,
+                "observed_rate": 0.225
               },
               {
                 "lower": 0.3,
                 "upper": 0.4,
-                "n": 23,
-                "mean_probability": 0.3041610061175279,
-                "observed_rate": 0.30434782608695654
+                "n": 24,
+                "mean_probability": 0.3043209641959642,
+                "observed_rate": 0.2916666666666667
               }
             ],
-            "ece": 0.042146599969516634
+            "ece": 0.04082192190846034
           },
           "1": {
             "bins": [
               {
                 "lower": 0.1,
                 "upper": 0.2,
-                "n": 1,
-                "mean_probability": 0.196,
+                "n": 2,
+                "mean_probability": 0.187,
                 "observed_rate": 0
               },
               {
                 "lower": 0.2,
                 "upper": 0.3,
-                "n": 13,
-                "mean_probability": 0.27286433994126297,
-                "observed_rate": 0.3076923076923077
+                "n": 14,
+                "mean_probability": 0.27394545851688706,
+                "observed_rate": 0.2857142857142857
               },
               {
                 "lower": 0.3,
                 "upper": 0.4,
-                "n": 39,
-                "mean_probability": 0.3516429846942667,
-                "observed_rate": 0.4358974358974359
+                "n": 41,
+                "mean_probability": 0.35268479031893657,
+                "observed_rate": 0.4146341463414634
               },
               {
                 "lower": 0.4,
                 "upper": 0.5,
-                "n": 31,
-                "mean_probability": 0.4466772119675345,
-                "observed_rate": 0.5161290322580645
+                "n": 34,
+                "mean_probability": 0.4454115756174579,
+                "observed_rate": 0.5
               },
               {
                 "lower": 0.5,
                 "upper": 0.6,
-                "n": 11,
-                "mean_probability": 0.5284077740441376,
-                "observed_rate": 0.6363636363636364
+                "n": 12,
+                "mean_probability": 0.5273737928737928,
+                "observed_rate": 0.6666666666666666
               },
               {
                 "lower": 0.6,
@@ -6746,7 +7259,7 @@
                 "observed_rate": 1
               }
             ],
-            "ece": 0.07966883429383434
+            "ece": 0.06710777011738554
           },
           "2": {
             "bins": [
@@ -6760,86 +7273,86 @@
               {
                 "lower": 0.2,
                 "upper": 0.3,
-                "n": 33,
-                "mean_probability": 0.26167572249390436,
-                "observed_rate": 0.21212121212121213
+                "n": 36,
+                "mean_probability": 0.2616749678416346,
+                "observed_rate": 0.2222222222222222
               },
               {
                 "lower": 0.3,
                 "upper": 0.4,
-                "n": 42,
-                "mean_probability": 0.33797433776005203,
-                "observed_rate": 0.2619047619047619
+                "n": 45,
+                "mean_probability": 0.33675382635382634,
+                "observed_rate": 0.28888888888888886
               },
               {
                 "lower": 0.4,
                 "upper": 0.5,
-                "n": 15,
-                "mean_probability": 0.4385004790338124,
-                "observed_rate": 0.5333333333333333
+                "n": 16,
+                "mean_probability": 0.43803169909419915,
+                "observed_rate": 0.5
               },
               {
                 "lower": 0.5,
                 "upper": 0.6,
-                "n": 2,
-                "mean_probability": 0.5475,
+                "n": 3,
+                "mean_probability": 0.5623333333333332,
                 "observed_rate": 1
               }
             ],
-            "ece": 0.08201785252826921
+            "ece": 0.06341071002609468
           }
         },
-        "macro_ece": 0.06794442893054006,
+        "macro_ece": 0.05711346735064685,
         "warning": "等幅10ビンの記述統計。少数例のECEだけで校正成功や改善を判定しない。"
       },
       "by_outcome": {
         "0": {
-          "actual": 23,
+          "actual": 25,
           "picks": 0,
           "hits": 0,
           "precision": null,
           "recall": 0
         },
         "1": {
-          "actual": 45,
-          "picks": 65,
-          "hits": 33,
-          "precision": 0.5076923076923077,
-          "recall": 0.7333333333333333
+          "actual": 47,
+          "picks": 71,
+          "hits": 35,
+          "precision": 0.49295774647887325,
+          "recall": 0.7446808510638298
         },
         "2": {
-          "actual": 28,
-          "picks": 31,
-          "hits": 15,
-          "precision": 0.4838709677419355,
-          "recall": 0.5357142857142857
+          "actual": 32,
+          "picks": 33,
+          "hits": 16,
+          "precision": 0.48484848484848486,
+          "recall": 0.5
         }
       },
-      "n": 96,
-      "hits": 48,
-      "accuracy": 0.5,
-      "logloss": 1.0314699202126112,
-      "brier": 0.6195838613031998,
-      "draw_actual": 23,
+      "n": 104,
+      "hits": 51,
+      "accuracy": 0.49038461538461536,
+      "logloss": 1.0295593595422852,
+      "brier": 0.6180401412029535,
+      "draw_actual": 25,
       "draw_picks": 0,
       "draw_hits": 0,
       "draw_precision": null,
       "draw_recall": 0,
-      "draw_brier": 0.18408805106060644,
+      "draw_brier": 0.18407695097902133,
       "draw_calibration": [
         {
           "lower": 0.2,
           "upper": 0.3,
-          "n": 73,
-          "mean_probability": 0.2745448868188594,
-          "observed_draw_rate": 0.2191780821917808
+          "n": 80,
+          "mean_probability": 0.2742722092222092,
+          "observed_draw_rate": 0.225
         },
         {
           "lower": 0.3,
           "upper": 0.4,
-          "n": 23,
-          "mean_probability": 0.3041610061175279,
-          "observed_draw_rate": 0.30434782608695654
+          "n": 24,
+          "mean_probability": 0.3043209641959642,
+          "observed_draw_rate": 0.2916666666666667
         }
       ]
     },
@@ -6851,49 +7364,56 @@
               {
                 "lower": 0.2,
                 "upper": 0.3,
-                "n": 42,
-                "mean_probability": 0.27429697013030346,
-                "observed_rate": 0.30952380952380953
+                "n": 49,
+                "mean_probability": 0.27388719888719887,
+                "observed_rate": 0.30612244897959184
               },
               {
                 "lower": 0.3,
                 "upper": 0.4,
-                "n": 15,
-                "mean_probability": 0.3038469275135941,
-                "observed_rate": 0.26666666666666666
+                "n": 16,
+                "mean_probability": 0.30410649454399447,
+                "observed_rate": 0.25
               }
             ],
-            "ece": 0.03574089767072222
+            "ece": 0.03761894103432565
           },
           "1": {
             "bins": [
               {
+                "lower": 0.1,
+                "upper": 0.2,
+                "n": 1,
+                "mean_probability": 0.178,
+                "observed_rate": 0
+              },
+              {
                 "lower": 0.2,
                 "upper": 0.3,
-                "n": 8,
-                "mean_probability": 0.2702819804069804,
-                "observed_rate": 0.375
+                "n": 9,
+                "mean_probability": 0.27225064925064923,
+                "observed_rate": 0.3333333333333333
               },
               {
                 "lower": 0.3,
                 "upper": 0.4,
-                "n": 24,
-                "mean_probability": 0.3494740551407218,
-                "observed_rate": 0.4583333333333333
+                "n": 26,
+                "mean_probability": 0.35128374320682004,
+                "observed_rate": 0.4230769230769231
               },
               {
                 "lower": 0.4,
                 "upper": 0.5,
-                "n": 18,
-                "mean_probability": 0.4478586269141826,
-                "observed_rate": 0.5
+                "n": 21,
+                "mean_probability": 0.44564072783120406,
+                "observed_rate": 0.47619047619047616
               },
               {
                 "lower": 0.5,
                 "upper": 0.6,
-                "n": 6,
-                "mean_probability": 0.5297475857475858,
-                "observed_rate": 0.5
+                "n": 7,
+                "mean_probability": 0.5277836449265021,
+                "observed_rate": 0.5714285714285714
               },
               {
                 "lower": 0.6,
@@ -6903,7 +7423,7 @@
                 "observed_rate": 1
               }
             ],
-            "ece": 0.08667363269117652
+            "ece": 0.06022193899116977
           },
           "2": {
             "bins": [
@@ -6917,86 +7437,86 @@
               {
                 "lower": 0.2,
                 "upper": 0.3,
-                "n": 19,
-                "mean_probability": 0.2631872938188728,
-                "observed_rate": 0.21052631578947367
+                "n": 22,
+                "mean_probability": 0.26297993557084465,
+                "observed_rate": 0.22727272727272727
               },
               {
                 "lower": 0.3,
                 "upper": 0.4,
-                "n": 25,
-                "mean_probability": 0.34044849880849887,
-                "observed_rate": 0.2
+                "n": 28,
+                "mean_probability": 0.33822187393615966,
+                "observed_rate": 0.25
               },
               {
                 "lower": 0.4,
                 "upper": 0.5,
-                "n": 9,
-                "mean_probability": 0.43716425816425813,
-                "observed_rate": 0.3333333333333333
+                "n": 10,
+                "mean_probability": 0.4365478323478323,
+                "observed_rate": 0.3
               },
               {
                 "lower": 0.5,
                 "upper": 0.6,
-                "n": 1,
-                "mean_probability": 0.526,
+                "n": 2,
+                "mean_probability": 0.5589999999999999,
                 "observed_rate": 1
               }
             ],
-            "ece": 0.11321490133770837
+            "ece": 0.09286537501922118
           }
         },
-        "macro_ece": 0.07854314389986904,
+        "macro_ece": 0.06356875168157221,
         "warning": "等幅10ビンの記述統計。少数例のECEだけで校正成功や改善を判定しない。"
       },
       "by_outcome": {
         "0": {
-          "actual": 17,
+          "actual": 19,
           "picks": 0,
           "hits": 0,
           "precision": null,
           "recall": 0
         },
         "1": {
-          "actual": 27,
-          "picks": 38,
-          "hits": 19,
-          "precision": 0.5,
-          "recall": 0.7037037037037037
+          "actual": 29,
+          "picks": 44,
+          "hits": 21,
+          "precision": 0.4772727272727273,
+          "recall": 0.7241379310344828
         },
         "2": {
-          "actual": 13,
-          "picks": 19,
-          "hits": 7,
-          "precision": 0.3684210526315789,
-          "recall": 0.5384615384615384
+          "actual": 17,
+          "picks": 21,
+          "hits": 8,
+          "precision": 0.38095238095238093,
+          "recall": 0.47058823529411764
         }
       },
-      "n": 57,
-      "hits": 26,
-      "accuracy": 0.45614035087719296,
-      "logloss": 1.0607394370736776,
-      "brier": 0.6400709515799867,
-      "draw_actual": 17,
+      "n": 65,
+      "hits": 29,
+      "accuracy": 0.4461538461538462,
+      "logloss": 1.054080137925948,
+      "brier": 0.6350795113855268,
+      "draw_actual": 19,
       "draw_picks": 0,
       "draw_hits": 0,
       "draw_precision": null,
       "draw_recall": 0,
-      "draw_brier": 0.20989419632116676,
+      "draw_brier": 0.20670029523548464,
       "draw_calibration": [
         {
           "lower": 0.2,
           "upper": 0.3,
-          "n": 42,
-          "mean_probability": 0.27429697013030346,
-          "observed_draw_rate": 0.30952380952380953
+          "n": 49,
+          "mean_probability": 0.27388719888719887,
+          "observed_draw_rate": 0.30612244897959184
         },
         {
           "lower": 0.3,
           "upper": 0.4,
-          "n": 15,
-          "mean_probability": 0.3038469275135941,
-          "observed_draw_rate": 0.26666666666666666
+          "n": 16,
+          "mean_probability": 0.30410649454399447,
+          "observed_draw_rate": 0.25
         }
       ]
     },
@@ -7008,56 +7528,56 @@
               {
                 "lower": 0.2,
                 "upper": 0.3,
-                "n": 73,
-                "mean_probability": 0.2745448868188594,
-                "observed_rate": 0.2191780821917808
+                "n": 80,
+                "mean_probability": 0.2742722092222092,
+                "observed_rate": 0.225
               },
               {
                 "lower": 0.3,
                 "upper": 0.4,
-                "n": 23,
-                "mean_probability": 0.3041610061175279,
-                "observed_rate": 0.30434782608695654
+                "n": 24,
+                "mean_probability": 0.3043209641959642,
+                "observed_rate": 0.2916666666666667
               }
             ],
-            "ece": 0.042146599969516634
+            "ece": 0.04082192190846034
           },
           "1": {
             "bins": [
               {
                 "lower": 0.1,
                 "upper": 0.2,
-                "n": 1,
-                "mean_probability": 0.196,
+                "n": 2,
+                "mean_probability": 0.187,
                 "observed_rate": 0
               },
               {
                 "lower": 0.2,
                 "upper": 0.3,
-                "n": 13,
-                "mean_probability": 0.27286433994126297,
-                "observed_rate": 0.3076923076923077
+                "n": 14,
+                "mean_probability": 0.27394545851688706,
+                "observed_rate": 0.2857142857142857
               },
               {
                 "lower": 0.3,
                 "upper": 0.4,
-                "n": 39,
-                "mean_probability": 0.3516429846942667,
-                "observed_rate": 0.4358974358974359
+                "n": 41,
+                "mean_probability": 0.35268479031893657,
+                "observed_rate": 0.4146341463414634
               },
               {
                 "lower": 0.4,
                 "upper": 0.5,
-                "n": 31,
-                "mean_probability": 0.4466772119675345,
-                "observed_rate": 0.5161290322580645
+                "n": 34,
+                "mean_probability": 0.4454115756174579,
+                "observed_rate": 0.5
               },
               {
                 "lower": 0.5,
                 "upper": 0.6,
-                "n": 11,
-                "mean_probability": 0.5284077740441376,
-                "observed_rate": 0.6363636363636364
+                "n": 12,
+                "mean_probability": 0.5273737928737928,
+                "observed_rate": 0.6666666666666666
               },
               {
                 "lower": 0.6,
@@ -7067,7 +7587,7 @@
                 "observed_rate": 1
               }
             ],
-            "ece": 0.07966883429383434
+            "ece": 0.06710777011738554
           },
           "2": {
             "bins": [
@@ -7081,86 +7601,86 @@
               {
                 "lower": 0.2,
                 "upper": 0.3,
-                "n": 33,
-                "mean_probability": 0.26167572249390436,
-                "observed_rate": 0.21212121212121213
+                "n": 36,
+                "mean_probability": 0.2616749678416346,
+                "observed_rate": 0.2222222222222222
               },
               {
                 "lower": 0.3,
                 "upper": 0.4,
-                "n": 42,
-                "mean_probability": 0.33797433776005203,
-                "observed_rate": 0.2619047619047619
+                "n": 45,
+                "mean_probability": 0.33675382635382634,
+                "observed_rate": 0.28888888888888886
               },
               {
                 "lower": 0.4,
                 "upper": 0.5,
-                "n": 15,
-                "mean_probability": 0.4385004790338124,
-                "observed_rate": 0.5333333333333333
+                "n": 16,
+                "mean_probability": 0.43803169909419915,
+                "observed_rate": 0.5
               },
               {
                 "lower": 0.5,
                 "upper": 0.6,
-                "n": 2,
-                "mean_probability": 0.5475,
+                "n": 3,
+                "mean_probability": 0.5623333333333332,
                 "observed_rate": 1
               }
             ],
-            "ece": 0.08201785252826921
+            "ece": 0.06341071002609468
           }
         },
-        "macro_ece": 0.06794442893054006,
+        "macro_ece": 0.05711346735064685,
         "warning": "等幅10ビンの記述統計。少数例のECEだけで校正成功や改善を判定しない。"
       },
       "by_outcome": {
         "0": {
-          "actual": 23,
+          "actual": 25,
           "picks": 0,
           "hits": 0,
           "precision": null,
           "recall": 0
         },
         "1": {
-          "actual": 45,
-          "picks": 65,
-          "hits": 33,
-          "precision": 0.5076923076923077,
-          "recall": 0.7333333333333333
+          "actual": 47,
+          "picks": 71,
+          "hits": 35,
+          "precision": 0.49295774647887325,
+          "recall": 0.7446808510638298
         },
         "2": {
-          "actual": 28,
-          "picks": 31,
-          "hits": 15,
-          "precision": 0.4838709677419355,
-          "recall": 0.5357142857142857
+          "actual": 32,
+          "picks": 33,
+          "hits": 16,
+          "precision": 0.48484848484848486,
+          "recall": 0.5
         }
       },
-      "n": 96,
-      "hits": 48,
-      "accuracy": 0.5,
-      "logloss": 1.0314699202126112,
-      "brier": 0.6195838613031998,
-      "draw_actual": 23,
+      "n": 104,
+      "hits": 51,
+      "accuracy": 0.49038461538461536,
+      "logloss": 1.0295593595422852,
+      "brier": 0.6180401412029535,
+      "draw_actual": 25,
       "draw_picks": 0,
       "draw_hits": 0,
       "draw_precision": null,
       "draw_recall": 0,
-      "draw_brier": 0.18408805106060644,
+      "draw_brier": 0.18407695097902133,
       "draw_calibration": [
         {
           "lower": 0.2,
           "upper": 0.3,
-          "n": 73,
-          "mean_probability": 0.2745448868188594,
-          "observed_draw_rate": 0.2191780821917808
+          "n": 80,
+          "mean_probability": 0.2742722092222092,
+          "observed_draw_rate": 0.225
         },
         {
           "lower": 0.3,
           "upper": 0.4,
-          "n": 23,
-          "mean_probability": 0.3041610061175279,
-          "observed_draw_rate": 0.30434782608695654
+          "n": 24,
+          "mean_probability": 0.3043209641959642,
+          "observed_draw_rate": 0.2916666666666667
         }
       ]
     },
@@ -8153,109 +8673,144 @@
                 {
                   "lower": 0.2,
                   "upper": 0.3,
-                  "n": 4,
-                  "mean_probability": 0.281,
-                  "observed_rate": 0.25
+                  "n": 11,
+                  "mean_probability": 0.27490909090909094,
+                  "observed_rate": 0.2727272727272727
                 },
                 {
                   "lower": 0.3,
                   "upper": 0.4,
-                  "n": 1,
-                  "mean_probability": 0.306,
+                  "n": 2,
+                  "mean_probability": 0.307,
                   "observed_rate": 0
                 }
               ],
-              "ece": 0.08600000000000002
+              "ece": 0.04907692307692312
             },
             "1": {
               "bins": [
                 {
+                  "lower": 0.1,
+                  "upper": 0.2,
+                  "n": 1,
+                  "mean_probability": 0.178,
+                  "observed_rate": 0
+                },
+                {
                   "lower": 0.2,
                   "upper": 0.3,
-                  "n": 2,
-                  "mean_probability": 0.2565,
-                  "observed_rate": 0.5
+                  "n": 3,
+                  "mean_probability": 0.26699999999999996,
+                  "observed_rate": 0.3333333333333333
                 },
                 {
                   "lower": 0.3,
                   "upper": 0.4,
-                  "n": 3,
-                  "mean_probability": 0.37633333333333335,
-                  "observed_rate": 0.6666666666666666
-                }
-              ],
-              "ece": 0.27159999999999995
-            },
-            "2": {
-              "bins": [
-                {
-                  "lower": 0.3,
-                  "upper": 0.4,
-                  "n": 3,
-                  "mean_probability": 0.32433333333333336,
-                  "observed_rate": 0
+                  "n": 5,
+                  "mean_probability": 0.375,
+                  "observed_rate": 0.4
                 },
                 {
                   "lower": 0.4,
                   "upper": 0.5,
-                  "n": 2,
-                  "mean_probability": 0.47750000000000004,
-                  "observed_rate": 0.5
+                  "n": 3,
+                  "mean_probability": 0.4323333333333333,
+                  "observed_rate": 0.3333333333333333
+                },
+                {
+                  "lower": 0.5,
+                  "upper": 0.6,
+                  "n": 1,
+                  "mean_probability": 0.516,
+                  "observed_rate": 1
                 }
               ],
-              "ece": 0.2036
+              "ece": 0.0986923076923077
+            },
+            "2": {
+              "bins": [
+                {
+                  "lower": 0.2,
+                  "upper": 0.3,
+                  "n": 3,
+                  "mean_probability": 0.26166666666666666,
+                  "observed_rate": 0.3333333333333333
+                },
+                {
+                  "lower": 0.3,
+                  "upper": 0.4,
+                  "n": 6,
+                  "mean_probability": 0.322,
+                  "observed_rate": 0.3333333333333333
+                },
+                {
+                  "lower": 0.4,
+                  "upper": 0.5,
+                  "n": 3,
+                  "mean_probability": 0.462,
+                  "observed_rate": 0.3333333333333333
+                },
+                {
+                  "lower": 0.5,
+                  "upper": 0.6,
+                  "n": 1,
+                  "mean_probability": 0.592,
+                  "observed_rate": 1
+                }
+              ],
+              "ece": 0.08284615384615385
             }
           },
-          "macro_ece": 0.18706666666666663,
+          "macro_ece": 0.0768717948717949,
           "warning": "等幅10ビンの記述統計。少数例のECEだけで校正成功や改善を判定しない。"
         },
         "by_outcome": {
           "0": {
-            "actual": 1,
+            "actual": 3,
             "picks": 0,
             "hits": 0,
             "precision": null,
             "recall": 0
           },
           "1": {
-            "actual": 3,
-            "picks": 3,
-            "hits": 2,
-            "precision": 0.6666666666666666,
-            "recall": 0.6666666666666666
+            "actual": 5,
+            "picks": 9,
+            "hits": 4,
+            "precision": 0.4444444444444444,
+            "recall": 0.8
           },
           "2": {
-            "actual": 1,
-            "picks": 2,
-            "hits": 1,
+            "actual": 5,
+            "picks": 4,
+            "hits": 2,
             "precision": 0.5,
-            "recall": 1
+            "recall": 0.4
           }
         },
-        "n": 5,
-        "hits": 3,
-        "accuracy": 0.6,
-        "logloss": 1.0454607368523745,
-        "brier": 0.6284172,
-        "draw_actual": 1,
+        "n": 13,
+        "hits": 6,
+        "accuracy": 0.46153846153846156,
+        "logloss": 1.0215665181729903,
+        "brier": 0.6106315384615384,
+        "draw_actual": 3,
         "draw_picks": 0,
         "draw_hits": 0,
         "draw_precision": null,
         "draw_recall": 0,
-        "draw_brier": 0.163686,
+        "draw_brier": 0.1761523076923077,
         "draw_calibration": [
           {
             "lower": 0.2,
             "upper": 0.3,
-            "n": 4,
-            "mean_probability": 0.281,
-            "observed_draw_rate": 0.25
+            "n": 11,
+            "mean_probability": 0.27490909090909094,
+            "observed_draw_rate": 0.2727272727272727
           },
           {
             "lower": 0.3,
             "upper": 0.4,
-            "n": 1,
-            "mean_probability": 0.306,
+            "n": 2,
+            "mean_probability": 0.307,
             "observed_draw_rate": 0
           }
         ]
@@ -8570,42 +9125,56 @@
                 {
                   "lower": 0.2,
                   "upper": 0.3,
-                  "n": 11,
-                  "mean_probability": 0.277792389428753,
-                  "observed_rate": 0.36363636363636365
+                  "n": 18,
+                  "mean_probability": 0.27531757131757134,
+                  "observed_rate": 0.3333333333333333
                 },
                 {
                   "lower": 0.3,
                   "upper": 0.4,
-                  "n": 7,
-                  "mean_probability": 0.30395770181484466,
-                  "observed_rate": 0.42857142857142855
+                  "n": 8,
+                  "mean_probability": 0.3044629890879891,
+                  "observed_rate": 0.375
                 }
               ],
-              "ece": 0.10092110019887801
+              "ece": 0.06186845398383857
             },
             "1": {
               "bins": [
                 {
+                  "lower": 0.1,
+                  "upper": 0.2,
+                  "n": 1,
+                  "mean_probability": 0.178,
+                  "observed_rate": 0
+                },
+                {
                   "lower": 0.2,
                   "upper": 0.3,
-                  "n": 4,
-                  "mean_probability": 0.2726765734265734,
-                  "observed_rate": 0.5
+                  "n": 5,
+                  "mean_probability": 0.27574125874125877,
+                  "observed_rate": 0.4
                 },
                 {
                   "lower": 0.3,
                   "upper": 0.4,
-                  "n": 11,
-                  "mean_probability": 0.3626082736082736,
-                  "observed_rate": 0.36363636363636365
+                  "n": 13,
+                  "mean_probability": 0.3642070007454622,
+                  "observed_rate": 0.3076923076923077
                 },
                 {
                   "lower": 0.4,
                   "upper": 0.5,
-                  "n": 2,
-                  "mean_probability": 0.4485,
-                  "observed_rate": 0.5
+                  "n": 5,
+                  "mean_probability": 0.43879999999999997,
+                  "observed_rate": 0.4
+                },
+                {
+                  "lower": 0.5,
+                  "upper": 0.6,
+                  "n": 1,
+                  "mean_probability": 0.516,
+                  "observed_rate": 1
                 },
                 {
                   "lower": 0.6,
@@ -8615,7 +9184,7 @@
                   "observed_rate": 1
                 }
               ],
-              "ece": 0.07758903870014983
+              "ece": 0.09942248907633516
             },
             "2": {
               "bins": [
@@ -8629,79 +9198,86 @@
                 {
                   "lower": 0.2,
                   "upper": 0.3,
-                  "n": 2,
-                  "mean_probability": 0.276,
-                  "observed_rate": 0
+                  "n": 5,
+                  "mean_probability": 0.2674,
+                  "observed_rate": 0.2
                 },
                 {
                   "lower": 0.3,
                   "upper": 0.4,
-                  "n": 11,
-                  "mean_probability": 0.33669137069137073,
-                  "observed_rate": 0.18181818181818182
+                  "n": 14,
+                  "mean_probability": 0.33304321982893414,
+                  "observed_rate": 0.2857142857142857
                 },
                 {
                   "lower": 0.4,
                   "upper": 0.5,
-                  "n": 4,
-                  "mean_probability": 0.4536443556443556,
-                  "observed_rate": 0.25
+                  "n": 5,
+                  "mean_probability": 0.44911548451548444,
+                  "observed_rate": 0.2
+                },
+                {
+                  "lower": 0.5,
+                  "upper": 0.6,
+                  "n": 1,
+                  "mean_probability": 0.592,
+                  "observed_rate": 1
                 }
               ],
-              "ece": 0.1785101388990278
+              "ece": 0.10754548077625004
             }
           },
-          "macro_ece": 0.11900675926601856,
+          "macro_ece": 0.08961214127880791,
           "warning": "等幅10ビンの記述統計。少数例のECEだけで校正成功や改善を判定しない。"
         },
         "by_outcome": {
           "0": {
-            "actual": 7,
+            "actual": 9,
             "picks": 0,
             "hits": 0,
             "precision": null,
             "recall": 0
           },
           "1": {
-            "actual": 8,
-            "picks": 11,
-            "hits": 5,
-            "precision": 0.45454545454545453,
-            "recall": 0.625
+            "actual": 10,
+            "picks": 17,
+            "hits": 7,
+            "precision": 0.4117647058823529,
+            "recall": 0.7
           },
           "2": {
-            "actual": 3,
-            "picks": 7,
-            "hits": 2,
-            "precision": 0.2857142857142857,
-            "recall": 0.6666666666666666
+            "actual": 7,
+            "picks": 9,
+            "hits": 3,
+            "precision": 0.3333333333333333,
+            "recall": 0.42857142857142855
           }
         },
-        "n": 18,
-        "hits": 7,
-        "accuracy": 0.3888888888888889,
-        "logloss": 1.084157864449018,
-        "brier": 0.6556681008197197,
-        "draw_actual": 7,
+        "n": 26,
+        "hits": 10,
+        "accuracy": 0.38461538461538464,
+        "logloss": 1.0603039466180508,
+        "brier": 0.6383903774905751,
+        "draw_actual": 9,
         "draw_picks": 0,
         "draw_hits": 0,
         "draw_precision": null,
         "draw_recall": 0,
-        "draw_brier": 0.24486774805142064,
+        "draw_brier": 0.22612190249713737,
         "draw_calibration": [
           {
             "lower": 0.2,
             "upper": 0.3,
-            "n": 11,
-            "mean_probability": 0.277792389428753,
-            "observed_draw_rate": 0.36363636363636365
+            "n": 18,
+            "mean_probability": 0.27531757131757134,
+            "observed_draw_rate": 0.3333333333333333
           },
           {
             "lower": 0.3,
             "upper": 0.4,
-            "n": 7,
-            "mean_probability": 0.30395770181484466,
-            "observed_draw_rate": 0.42857142857142855
+            "n": 8,
+            "mean_probability": 0.3044629890879891,
+            "observed_draw_rate": 0.375
           }
         ]
       }
@@ -8715,56 +9291,56 @@
                 {
                   "lower": 0.2,
                   "upper": 0.3,
-                  "n": 73,
-                  "mean_probability": 0.2745448868188594,
-                  "observed_rate": 0.2191780821917808
+                  "n": 80,
+                  "mean_probability": 0.2742722092222092,
+                  "observed_rate": 0.225
                 },
                 {
                   "lower": 0.3,
                   "upper": 0.4,
-                  "n": 23,
-                  "mean_probability": 0.3041610061175279,
-                  "observed_rate": 0.30434782608695654
+                  "n": 24,
+                  "mean_probability": 0.3043209641959642,
+                  "observed_rate": 0.2916666666666667
                 }
               ],
-              "ece": 0.042146599969516634
+              "ece": 0.04082192190846034
             },
             "1": {
               "bins": [
                 {
                   "lower": 0.1,
                   "upper": 0.2,
-                  "n": 1,
-                  "mean_probability": 0.196,
+                  "n": 2,
+                  "mean_probability": 0.187,
                   "observed_rate": 0
                 },
                 {
                   "lower": 0.2,
                   "upper": 0.3,
-                  "n": 13,
-                  "mean_probability": 0.27286433994126297,
-                  "observed_rate": 0.3076923076923077
+                  "n": 14,
+                  "mean_probability": 0.27394545851688706,
+                  "observed_rate": 0.2857142857142857
                 },
                 {
                   "lower": 0.3,
                   "upper": 0.4,
-                  "n": 39,
-                  "mean_probability": 0.3516429846942667,
-                  "observed_rate": 0.4358974358974359
+                  "n": 41,
+                  "mean_probability": 0.35268479031893657,
+                  "observed_rate": 0.4146341463414634
                 },
                 {
                   "lower": 0.4,
                   "upper": 0.5,
-                  "n": 31,
-                  "mean_probability": 0.4466772119675345,
-                  "observed_rate": 0.5161290322580645
+                  "n": 34,
+                  "mean_probability": 0.4454115756174579,
+                  "observed_rate": 0.5
                 },
                 {
                   "lower": 0.5,
                   "upper": 0.6,
-                  "n": 11,
-                  "mean_probability": 0.5284077740441376,
-                  "observed_rate": 0.6363636363636364
+                  "n": 12,
+                  "mean_probability": 0.5273737928737928,
+                  "observed_rate": 0.6666666666666666
                 },
                 {
                   "lower": 0.6,
@@ -8774,7 +9350,7 @@
                   "observed_rate": 1
                 }
               ],
-              "ece": 0.07966883429383434
+              "ece": 0.06710777011738554
             },
             "2": {
               "bins": [
@@ -8788,86 +9364,86 @@
                 {
                   "lower": 0.2,
                   "upper": 0.3,
-                  "n": 33,
-                  "mean_probability": 0.26167572249390436,
-                  "observed_rate": 0.21212121212121213
+                  "n": 36,
+                  "mean_probability": 0.2616749678416346,
+                  "observed_rate": 0.2222222222222222
                 },
                 {
                   "lower": 0.3,
                   "upper": 0.4,
-                  "n": 42,
-                  "mean_probability": 0.33797433776005203,
-                  "observed_rate": 0.2619047619047619
+                  "n": 45,
+                  "mean_probability": 0.33675382635382634,
+                  "observed_rate": 0.28888888888888886
                 },
                 {
                   "lower": 0.4,
                   "upper": 0.5,
-                  "n": 15,
-                  "mean_probability": 0.4385004790338124,
-                  "observed_rate": 0.5333333333333333
+                  "n": 16,
+                  "mean_probability": 0.43803169909419915,
+                  "observed_rate": 0.5
                 },
                 {
                   "lower": 0.5,
                   "upper": 0.6,
-                  "n": 2,
-                  "mean_probability": 0.5475,
+                  "n": 3,
+                  "mean_probability": 0.5623333333333332,
                   "observed_rate": 1
                 }
               ],
-              "ece": 0.08201785252826921
+              "ece": 0.06341071002609468
             }
           },
-          "macro_ece": 0.06794442893054006,
+          "macro_ece": 0.05711346735064685,
           "warning": "等幅10ビンの記述統計。少数例のECEだけで校正成功や改善を判定しない。"
         },
         "by_outcome": {
           "0": {
-            "actual": 23,
+            "actual": 25,
             "picks": 0,
             "hits": 0,
             "precision": null,
             "recall": 0
           },
           "1": {
-            "actual": 45,
-            "picks": 65,
-            "hits": 33,
-            "precision": 0.5076923076923077,
-            "recall": 0.7333333333333333
+            "actual": 47,
+            "picks": 71,
+            "hits": 35,
+            "precision": 0.49295774647887325,
+            "recall": 0.7446808510638298
           },
           "2": {
-            "actual": 28,
-            "picks": 31,
-            "hits": 15,
-            "precision": 0.4838709677419355,
-            "recall": 0.5357142857142857
+            "actual": 32,
+            "picks": 33,
+            "hits": 16,
+            "precision": 0.48484848484848486,
+            "recall": 0.5
           }
         },
-        "n": 96,
-        "hits": 48,
-        "accuracy": 0.5,
-        "logloss": 1.0314699202126112,
-        "brier": 0.6195838613031998,
-        "draw_actual": 23,
+        "n": 104,
+        "hits": 51,
+        "accuracy": 0.49038461538461536,
+        "logloss": 1.0295593595422852,
+        "brier": 0.6180401412029535,
+        "draw_actual": 25,
         "draw_picks": 0,
         "draw_hits": 0,
         "draw_precision": null,
         "draw_recall": 0,
-        "draw_brier": 0.18408805106060644,
+        "draw_brier": 0.18407695097902133,
         "draw_calibration": [
           {
             "lower": 0.2,
             "upper": 0.3,
-            "n": 73,
-            "mean_probability": 0.2745448868188594,
-            "observed_draw_rate": 0.2191780821917808
+            "n": 80,
+            "mean_probability": 0.2742722092222092,
+            "observed_draw_rate": 0.225
           },
           {
             "lower": 0.3,
             "upper": 0.4,
-            "n": 23,
-            "mean_probability": 0.3041610061175279,
-            "observed_draw_rate": 0.30434782608695654
+            "n": 24,
+            "mean_probability": 0.3043209641959642,
+            "observed_draw_rate": 0.2916666666666667
           }
         ]
       }
@@ -9099,6 +9675,26 @@
         "home": "いわき",
         "away": "徳島",
         "date": "2026-12-12",
+        "prediction": "1",
+        "actual": "0",
+        "hit": false
+      },
+      {
+        "round_id": "1679",
+        "number": 8,
+        "home": "岡山",
+        "away": "柏",
+        "date": "2026-12-13",
+        "prediction": "2",
+        "actual": "0",
+        "hit": false
+      },
+      {
+        "round_id": "1679",
+        "number": 5,
+        "home": "名古屋",
+        "away": "水戸",
+        "date": "2026-12-13",
         "prediction": "1",
         "actual": "0",
         "hit": false
@@ -15755,8 +16351,8 @@
     },
     {
       "round_id": "1679",
-      "last_match_date": "2026-12-12",
-      "complete": false,
+      "last_match_date": "2026-12-13",
+      "complete": true,
       "metrics": {
         "calibration": {
           "by_outcome": {
@@ -15765,109 +16361,144 @@
                 {
                   "lower": 0.2,
                   "upper": 0.3,
-                  "n": 4,
-                  "mean_probability": 0.281,
-                  "observed_rate": 0.25
+                  "n": 11,
+                  "mean_probability": 0.27490909090909094,
+                  "observed_rate": 0.2727272727272727
                 },
                 {
                   "lower": 0.3,
                   "upper": 0.4,
-                  "n": 1,
-                  "mean_probability": 0.306,
+                  "n": 2,
+                  "mean_probability": 0.307,
                   "observed_rate": 0
                 }
               ],
-              "ece": 0.08600000000000002
+              "ece": 0.04907692307692312
             },
             "1": {
               "bins": [
                 {
+                  "lower": 0.1,
+                  "upper": 0.2,
+                  "n": 1,
+                  "mean_probability": 0.178,
+                  "observed_rate": 0
+                },
+                {
                   "lower": 0.2,
                   "upper": 0.3,
-                  "n": 2,
-                  "mean_probability": 0.2565,
-                  "observed_rate": 0.5
+                  "n": 3,
+                  "mean_probability": 0.26699999999999996,
+                  "observed_rate": 0.3333333333333333
                 },
                 {
                   "lower": 0.3,
                   "upper": 0.4,
-                  "n": 3,
-                  "mean_probability": 0.37633333333333335,
-                  "observed_rate": 0.6666666666666666
-                }
-              ],
-              "ece": 0.27159999999999995
-            },
-            "2": {
-              "bins": [
-                {
-                  "lower": 0.3,
-                  "upper": 0.4,
-                  "n": 3,
-                  "mean_probability": 0.32433333333333336,
-                  "observed_rate": 0
+                  "n": 5,
+                  "mean_probability": 0.375,
+                  "observed_rate": 0.4
                 },
                 {
                   "lower": 0.4,
                   "upper": 0.5,
-                  "n": 2,
-                  "mean_probability": 0.47750000000000004,
-                  "observed_rate": 0.5
+                  "n": 3,
+                  "mean_probability": 0.4323333333333333,
+                  "observed_rate": 0.3333333333333333
+                },
+                {
+                  "lower": 0.5,
+                  "upper": 0.6,
+                  "n": 1,
+                  "mean_probability": 0.516,
+                  "observed_rate": 1
                 }
               ],
-              "ece": 0.2036
+              "ece": 0.0986923076923077
+            },
+            "2": {
+              "bins": [
+                {
+                  "lower": 0.2,
+                  "upper": 0.3,
+                  "n": 3,
+                  "mean_probability": 0.26166666666666666,
+                  "observed_rate": 0.3333333333333333
+                },
+                {
+                  "lower": 0.3,
+                  "upper": 0.4,
+                  "n": 6,
+                  "mean_probability": 0.322,
+                  "observed_rate": 0.3333333333333333
+                },
+                {
+                  "lower": 0.4,
+                  "upper": 0.5,
+                  "n": 3,
+                  "mean_probability": 0.462,
+                  "observed_rate": 0.3333333333333333
+                },
+                {
+                  "lower": 0.5,
+                  "upper": 0.6,
+                  "n": 1,
+                  "mean_probability": 0.592,
+                  "observed_rate": 1
+                }
+              ],
+              "ece": 0.08284615384615385
             }
           },
-          "macro_ece": 0.18706666666666663,
+          "macro_ece": 0.0768717948717949,
           "warning": "等幅10ビンの記述統計。少数例のECEだけで校正成功や改善を判定しない。"
         },
         "by_outcome": {
           "0": {
-            "actual": 1,
+            "actual": 3,
             "picks": 0,
             "hits": 0,
             "precision": null,
             "recall": 0
           },
           "1": {
-            "actual": 3,
-            "picks": 3,
-            "hits": 2,
-            "precision": 0.6666666666666666,
-            "recall": 0.6666666666666666
+            "actual": 5,
+            "picks": 9,
+            "hits": 4,
+            "precision": 0.4444444444444444,
+            "recall": 0.8
           },
           "2": {
-            "actual": 1,
-            "picks": 2,
-            "hits": 1,
+            "actual": 5,
+            "picks": 4,
+            "hits": 2,
             "precision": 0.5,
-            "recall": 1
+            "recall": 0.4
           }
         },
-        "n": 5,
-        "hits": 3,
-        "accuracy": 0.6,
-        "logloss": 1.0454607368523745,
-        "brier": 0.6284172,
-        "draw_actual": 1,
+        "n": 13,
+        "hits": 6,
+        "accuracy": 0.46153846153846156,
+        "logloss": 1.0215665181729903,
+        "brier": 0.6106315384615384,
+        "draw_actual": 3,
         "draw_picks": 0,
         "draw_hits": 0,
         "draw_precision": null,
         "draw_recall": 0,
-        "draw_brier": 0.163686,
+        "draw_brier": 0.1761523076923077,
         "draw_calibration": [
           {
             "lower": 0.2,
             "upper": 0.3,
-            "n": 4,
-            "mean_probability": 0.281,
-            "observed_draw_rate": 0.25
+            "n": 11,
+            "mean_probability": 0.27490909090909094,
+            "observed_draw_rate": 0.2727272727272727
           },
           {
             "lower": 0.3,
             "upper": 0.4,
-            "n": 1,
-            "mean_probability": 0.306,
+            "n": 2,
+            "mean_probability": 0.307,
             "observed_draw_rate": 0
           }
         ]
@@ -15881,109 +16512,144 @@
                   {
                     "lower": 0.2,
                     "upper": 0.3,
-                    "n": 2,
-                    "mean_probability": 0.266,
-                    "observed_rate": 0
+                    "n": 8,
+                    "mean_probability": 0.26737500000000003,
+                    "observed_rate": 0.25
                   },
                   {
                     "lower": 0.3,
                     "upper": 0.4,
-                    "n": 1,
-                    "mean_probability": 0.306,
+                    "n": 2,
+                    "mean_probability": 0.307,
                     "observed_rate": 0
                   }
                 ],
-                "ece": 0.2793333333333333
+                "ece": 0.07530000000000003
               },
               "1": {
                 "bins": [
                   {
+                    "lower": 0.1,
+                    "upper": 0.2,
+                    "n": 1,
+                    "mean_probability": 0.178,
+                    "observed_rate": 0
+                  },
+                  {
                     "lower": 0.2,
                     "upper": 0.3,
-                    "n": 2,
-                    "mean_probability": 0.2565,
-                    "observed_rate": 0.5
+                    "n": 3,
+                    "mean_probability": 0.26699999999999996,
+                    "observed_rate": 0.3333333333333333
                   },
                   {
                     "lower": 0.3,
                     "upper": 0.4,
-                    "n": 1,
-                    "mean_probability": 0.356,
-                    "observed_rate": 1
-                  }
-                ],
-                "ece": 0.377
-              },
-              "2": {
-                "bins": [
-                  {
-                    "lower": 0.3,
-                    "upper": 0.4,
-                    "n": 1,
-                    "mean_probability": 0.338,
-                    "observed_rate": 0
+                    "n": 2,
+                    "mean_probability": 0.3535,
+                    "observed_rate": 0.5
                   },
                   {
                     "lower": 0.4,
                     "upper": 0.5,
-                    "n": 2,
-                    "mean_probability": 0.47750000000000004,
-                    "observed_rate": 0.5
+                    "n": 3,
+                    "mean_probability": 0.4323333333333333,
+                    "observed_rate": 0.3333333333333333
+                  },
+                  {
+                    "lower": 0.5,
+                    "upper": 0.6,
+                    "n": 1,
+                    "mean_probability": 0.516,
+                    "observed_rate": 1
                   }
                 ],
-                "ece": 0.12766666666666665
+                "ece": 0.1451
+              },
+              "2": {
+                "bins": [
+                  {
+                    "lower": 0.2,
+                    "upper": 0.3,
+                    "n": 3,
+                    "mean_probability": 0.26166666666666666,
+                    "observed_rate": 0.3333333333333333
+                  },
+                  {
+                    "lower": 0.3,
+                    "upper": 0.4,
+                    "n": 3,
+                    "mean_probability": 0.32833333333333337,
+                    "observed_rate": 0.3333333333333333
+                  },
+                  {
+                    "lower": 0.4,
+                    "upper": 0.5,
+                    "n": 3,
+                    "mean_probability": 0.462,
+                    "observed_rate": 0.3333333333333333
+                  },
+                  {
+                    "lower": 0.5,
+                    "upper": 0.6,
+                    "n": 1,
+                    "mean_probability": 0.592,
+                    "observed_rate": 1
+                  }
+                ],
+                "ece": 0.10239999999999999
               }
             },
-            "macro_ece": 0.26133333333333336,
+            "macro_ece": 0.10760000000000002,
             "warning": "等幅10ビンの記述統計。少数例のECEだけで校正成功や改善を判定しない。"
           },
           "by_outcome": {
             "0": {
-              "actual": 0,
+              "actual": 2,
               "picks": 0,
               "hits": 0,
               "precision": null,
-              "recall": null
+              "recall": 0
             },
             "1": {
-              "actual": 2,
-              "picks": 1,
-              "hits": 1,
-              "precision": 1,
-              "recall": 0.5
+              "actual": 4,
+              "picks": 6,
+              "hits": 3,
+              "precision": 0.5,
+              "recall": 0.75
             },
             "2": {
-              "actual": 1,
-              "picks": 2,
-              "hits": 1,
+              "actual": 4,
+              "picks": 4,
+              "hits": 2,
               "precision": 0.5,
-              "recall": 1
+              "recall": 0.5
             }
           },
-          "n": 3,
-          "hits": 2,
-          "accuracy": 0.6666666666666666,
-          "logloss": 1.0201924245504803,
-          "brier": 0.6108253333333333,
-          "draw_actual": 0,
+          "n": 10,
+          "hits": 5,
+          "accuracy": 0.5,
+          "logloss": 0.9948886234465784,
+          "brier": 0.5913381999999998,
+          "draw_actual": 2,
           "draw_picks": 0,
           "draw_hits": 0,
           "draw_precision": null,
-          "draw_recall": null,
-          "draw_brier": 0.07839933333333333,
+          "draw_recall": 0,
+          "draw_brier": 0.1620899,
           "draw_calibration": [
             {
               "lower": 0.2,
               "upper": 0.3,
-              "n": 2,
-              "mean_probability": 0.266,
-              "observed_draw_rate": 0
+              "n": 8,
+              "mean_probability": 0.26737500000000003,
+              "observed_draw_rate": 0.25
             },
             {
               "lower": 0.3,
               "upper": 0.4,
-              "n": 1,
-              "mean_probability": 0.306,
+              "n": 2,
+              "mean_probability": 0.307,
               "observed_draw_rate": 0
             }
           ]
@@ -15996,39 +16662,39 @@
                   {
                     "lower": 0.2,
                     "upper": 0.3,
-                    "n": 2,
-                    "mean_probability": 0.296,
-                    "observed_rate": 0.5
+                    "n": 3,
+                    "mean_probability": 0.295,
+                    "observed_rate": 0.3333333333333333
                   }
                 ],
-                "ece": 0.20400000000000001
+                "ece": 0.03833333333333333
               },
               "1": {
                 "bins": [
                   {
                     "lower": 0.3,
                     "upper": 0.4,
-                    "n": 2,
-                    "mean_probability": 0.3865,
-                    "observed_rate": 0.5
+                    "n": 3,
+                    "mean_probability": 0.38933333333333336,
+                    "observed_rate": 0.3333333333333333
                   }
                 ],
-                "ece": 0.11349999999999999
+                "ece": 0.05600000000000005
               },
               "2": {
                 "bins": [
                   {
                     "lower": 0.3,
                     "upper": 0.4,
-                    "n": 2,
-                    "mean_probability": 0.3175,
-                    "observed_rate": 0
+                    "n": 3,
+                    "mean_probability": 0.3156666666666667,
+                    "observed_rate": 0.3333333333333333
                   }
                 ],
-                "ece": 0.3175
+                "ece": 0.01766666666666661
               }
             },
-            "macro_ece": 0.21166666666666667,
+            "macro_ece": 0.03733333333333333,
             "warning": "等幅10ビンの記述統計。少数例のECEだけで校正成功や改善を判定しない。"
           },
           "by_outcome": {
@@ -16041,37 +16707,37 @@
             },
             "1": {
               "actual": 1,
-              "picks": 2,
+              "picks": 3,
               "hits": 1,
-              "precision": 0.5,
+              "precision": 0.3333333333333333,
               "recall": 1
             },
             "2": {
-              "actual": 0,
+              "actual": 1,
               "picks": 0,
               "hits": 0,
               "precision": null,
-              "recall": null
+              "recall": 0
             }
           },
-          "n": 2,
+          "n": 3,
           "hits": 1,
-          "accuracy": 0.5,
-          "logloss": 1.083363205305216,
-          "brier": 0.654805,
+          "accuracy": 0.3333333333333333,
+          "logloss": 1.1104928339276956,
+          "brier": 0.6749426666666666,
           "draw_actual": 1,
           "draw_picks": 0,
           "draw_hits": 0,
           "draw_precision": null,
           "draw_recall": 0,
-          "draw_brier": 0.291616,
+          "draw_brier": 0.22302699999999998,
           "draw_calibration": [
             {
               "lower": 0.2,
               "upper": 0.3,
-              "n": 2,
-              "mean_probability": 0.296,
-              "observed_draw_rate": 0.5
+              "n": 3,
+              "mean_probability": 0.295,
+              "observed_draw_rate": 0.3333333333333333
             }
           ]
         },
@@ -16089,12 +16755,12 @@
         }
       },
       "home_always": {
-        "n": 5,
-        "hits": 3,
-        "accuracy": 0.6
+        "n": 13,
+        "hits": 5,
+        "accuracy": 0.38461538461538464
       },
-      "expected_hits": 2.084,
-      "expected_draws": 1.4300000000000002,
+      "expected_hits": 5.666,
+      "expected_draws": 3.638,
       "matches": [
         {
           "number": 1,
@@ -16137,6 +16803,169 @@
           "snapshot_id": "0a8a0d32053156a3acb52fd1576510b3aef25f4bdcc1986458828a894e2fbf91"
         },
         {
+          "number": 2,
+          "home": "京都",
+          "away": "千葉",
+          "league": "J1",
+          "date": "2026-12-13",
+          "score": "1-3",
+          "prediction": "1",
+          "actual": "2",
+          "hit": false,
+          "probabilities": {
+            "0": 0.274,
+            "1": 0.453,
+            "2": 0.273
+          },
+          "picked_probability": 0.453,
+          "actual_probability": 0.273,
+          "top_two_gap": 0.179,
+          "logloss": 1.2982834837971773,
+          "brier": 0.8088139999999999,
+          "saved_reasons": [
+            "ホーム側の開催地成績が優位",
+            "ホーム側の直近フォームが優位",
+            "H2H直近5戦はホーム側が優勢（3-2-0）"
+          ],
+          "data_notes": [
+            "通算対戦の勝敗内訳に欠損・不整合があります。0勝という実績として扱いません。"
+          ],
+          "data_usage": {
+            "season_results": true,
+            "recent_form": true,
+            "venue_results": true,
+            "h2h": "when_available",
+            "weather": false,
+            "stadium_information": "display_only",
+            "injuries": false,
+            "lineups": false
+          },
+          "published_at": "2026-12-12T01:11:01.421Z",
+          "snapshot_id": "0a8a0d32053156a3acb52fd1576510b3aef25f4bdcc1986458828a894e2fbf91"
+        },
+        {
+          "number": 3,
+          "home": "広島",
+          "away": "鹿島",
+          "league": "J1",
+          "date": "2026-12-13",
+          "score": "3-1",
+          "prediction": "1",
+          "actual": "1",
+          "hit": true,
+          "probabilities": {
+            "0": 0.278,
+            "1": 0.44,
+            "2": 0.282
+          },
+          "picked_probability": 0.44,
+          "actual_probability": 0.44,
+          "top_two_gap": 0.15800000000000003,
+          "logloss": 0.8209805520698302,
+          "brier": 0.47040800000000005,
+          "saved_reasons": [
+            "ホーム側の開催地成績が優位",
+            "H2H直近5戦は拮抗（1-3-1）"
+          ],
+          "data_notes": [
+            "通算対戦の勝敗内訳に欠損・不整合があります。0勝という実績として扱いません。"
+          ],
+          "data_usage": {
+            "season_results": true,
+            "recent_form": true,
+            "venue_results": true,
+            "h2h": "when_available",
+            "weather": false,
+            "stadium_information": "display_only",
+            "injuries": false,
+            "lineups": false
+          },
+          "published_at": "2026-12-12T01:11:01.421Z",
+          "snapshot_id": "0a8a0d32053156a3acb52fd1576510b3aef25f4bdcc1986458828a894e2fbf91"
+        },
+        {
+          "number": 4,
+          "home": "浦和",
+          "away": "川崎Ｆ",
+          "league": "J1",
+          "date": "2026-12-13",
+          "score": "0-3",
+          "prediction": "1",
+          "actual": "2",
+          "hit": false,
+          "probabilities": {
+            "0": 0.308,
+            "1": 0.351,
+            "2": 0.341
+          },
+          "picked_probability": 0.351,
+          "actual_probability": 0.341,
+          "top_two_gap": 0.009999999999999953,
+          "logloss": 1.0758728016986203,
+          "brier": 0.6523460000000001,
+          "saved_reasons": [
+            "両チームの総合評価が近い",
+            "ホーム側の開催地成績が優位",
+            "H2H直近5戦は拮抗（1-3-1）"
+          ],
+          "data_notes": [
+            "通算対戦の勝敗内訳に欠損・不整合があります。0勝という実績として扱いません。"
+          ],
+          "data_usage": {
+            "season_results": true,
+            "recent_form": true,
+            "venue_results": true,
+            "h2h": "when_available",
+            "weather": false,
+            "stadium_information": "display_only",
+            "injuries": false,
+            "lineups": false
+          },
+          "published_at": "2026-12-12T01:11:01.421Z",
+          "snapshot_id": "0a8a0d32053156a3acb52fd1576510b3aef25f4bdcc1986458828a894e2fbf91"
+        },
+        {
+          "number": 5,
+          "home": "名古屋",
+          "away": "水戸",
+          "league": "J1",
+          "date": "2026-12-13",
+          "score": "1-1",
+          "prediction": "1",
+          "actual": "0",
+          "hit": false,
+          "probabilities": {
+            "0": 0.29,
+            "1": 0.404,
+            "2": 0.306
+          },
+          "picked_probability": 0.404,
+          "actual_probability": 0.29,
+          "top_two_gap": 0.09800000000000003,
+          "logloss": 1.2378743560016174,
+          "brier": 0.7609520000000001,
+          "saved_reasons": [
+            "両チームの総合評価が近い",
+            "ホーム側の開催地成績が優位",
+            "H2H直近2戦はホーム側が優勢（1-1-0）"
+          ],
+          "data_notes": [
+            "通算対戦の勝敗内訳に欠損・不整合があります。0勝という実績として扱いません。"
+          ],
+          "data_usage": {
+            "season_results": true,
+            "recent_form": true,
+            "venue_results": true,
+            "h2h": "when_available",
+            "weather": false,
+            "stadium_information": "display_only",
+            "injuries": false,
+            "lineups": false
+          },
+          "published_at": "2026-12-12T01:11:01.421Z",
+          "snapshot_id": "0a8a0d32053156a3acb52fd1576510b3aef25f4bdcc1986458828a894e2fbf91"
+        },
+        {
           "number": 6,
           "home": "清水",
           "away": "神戸",
@@ -16159,6 +16988,126 @@
           "saved_reasons": [
             "アウェイ側の直近フォームが優位",
             "H2H直近5戦はアウェイ側が優勢（1-1-3）"
+          ],
+          "data_notes": [
+            "通算対戦の勝敗内訳に欠損・不整合があります。0勝という実績として扱いません。"
+          ],
+          "data_usage": {
+            "season_results": true,
+            "recent_form": true,
+            "venue_results": true,
+            "h2h": "when_available",
+            "weather": false,
+            "stadium_information": "display_only",
+            "injuries": false,
+            "lineups": false
+          },
+          "published_at": "2026-12-12T01:11:01.421Z",
+          "snapshot_id": "0a8a0d32053156a3acb52fd1576510b3aef25f4bdcc1986458828a894e2fbf91"
+        },
+        {
+          "number": 7,
+          "home": "横浜FM",
+          "away": "長崎",
+          "league": "J1",
+          "date": "2026-12-13",
+          "score": "1-0",
+          "prediction": "1",
+          "actual": "1",
+          "hit": true,
+          "probabilities": {
+            "0": 0.254,
+            "1": 0.516,
+            "2": 0.23
+          },
+          "picked_probability": 0.516,
+          "actual_probability": 0.516,
+          "top_two_gap": 0.262,
+          "logloss": 0.6616485135005743,
+          "brier": 0.351672,
+          "saved_reasons": [
+            "ホーム側の開催地成績が優位",
+            "ホーム側の直近フォームが優位",
+            "H2H直近2戦はホーム側が優勢（2-0-0）"
+          ],
+          "data_notes": [
+            "通算対戦の勝敗内訳に欠損・不整合があります。0勝という実績として扱いません。"
+          ],
+          "data_usage": {
+            "season_results": true,
+            "recent_form": true,
+            "venue_results": true,
+            "h2h": "when_available",
+            "weather": false,
+            "stadium_information": "display_only",
+            "injuries": false,
+            "lineups": false
+          },
+          "published_at": "2026-12-12T01:11:01.421Z",
+          "snapshot_id": "0a8a0d32053156a3acb52fd1576510b3aef25f4bdcc1986458828a894e2fbf91"
+        },
+        {
+          "number": 8,
+          "home": "岡山",
+          "away": "柏",
+          "league": "J1",
+          "date": "2026-12-13",
+          "score": "0-0",
+          "prediction": "2",
+          "actual": "0",
+          "hit": false,
+          "probabilities": {
+            "0": 0.281,
+            "1": 0.288,
+            "2": 0.431
+          },
+          "picked_probability": 0.431,
+          "actual_probability": 0.281,
+          "top_two_gap": 0.14300000000000002,
+          "logloss": 1.2694006096483912,
+          "brier": 0.785666,
+          "saved_reasons": [
+            "H2H直近5戦は拮抗（2-1-2）"
+          ],
+          "data_notes": [
+            "通算対戦の勝敗内訳に欠損・不整合があります。0勝という実績として扱いません。"
+          ],
+          "data_usage": {
+            "season_results": true,
+            "recent_form": true,
+            "venue_results": true,
+            "h2h": "when_available",
+            "weather": false,
+            "stadium_information": "display_only",
+            "injuries": false,
+            "lineups": false
+          },
+          "published_at": "2026-12-12T01:11:01.421Z",
+          "snapshot_id": "0a8a0d32053156a3acb52fd1576510b3aef25f4bdcc1986458828a894e2fbf91"
+        },
+        {
+          "number": 9,
+          "home": "福岡",
+          "away": "FC東京",
+          "league": "J1",
+          "date": "2026-12-13",
+          "score": "1-3",
+          "prediction": "2",
+          "actual": "2",
+          "hit": true,
+          "probabilities": {
+            "0": 0.23,
+            "1": 0.178,
+            "2": 0.592
+          },
+          "picked_probability": 0.592,
+          "actual_probability": 0.592,
+          "top_two_gap": 0.362,
+          "logloss": 0.5242486440981314,
+          "brier": 0.25104800000000005,
+          "saved_reasons": [
+            "アウェイ側の直近フォームが優位",
+            "H2H直近5戦はホーム側が優勢（3-0-2）"
           ],
           "data_notes": [
             "通算対戦の勝敗内訳に欠損・不整合があります。0勝という実績として扱いません。"
@@ -16282,6 +17231,47 @@
             "両チームの総合評価が近い",
             "ホーム側の直近フォームが優位",
             "H2H直近5戦はホーム側が優勢（2-2-1）"
+          ],
+          "data_notes": [
+            "通算対戦の勝敗内訳に欠損・不整合があります。0勝という実績として扱いません。"
+          ],
+          "data_usage": {
+            "season_results": true,
+            "recent_form": true,
+            "venue_results": true,
+            "h2h": "when_available",
+            "weather": false,
+            "stadium_information": "display_only",
+            "injuries": false,
+            "lineups": false
+          },
+          "published_at": "2026-12-12T01:11:01.421Z",
+          "snapshot_id": "0a8a0d32053156a3acb52fd1576510b3aef25f4bdcc1986458828a894e2fbf91"
+        },
+        {
+          "number": 13,
+          "home": "山形",
+          "away": "八戸",
+          "league": "J2",
+          "date": "2026-12-13",
+          "score": "0-1",
+          "prediction": "1",
+          "actual": "2",
+          "hit": false,
+          "probabilities": {
+            "0": 0.293,
+            "1": 0.395,
+            "2": 0.312
+          },
+          "picked_probability": 0.395,
+          "actual_probability": 0.312,
+          "top_two_gap": 0.08300000000000002,
+          "logloss": 1.1647520911726548,
+          "brier": 0.7152179999999999,
+          "saved_reasons": [
+            "両チームの総合評価が近い",
+            "アウェイ側の直近フォームが優位",
+            "H2H直近1戦はホーム側が優勢（1-0-0）"
           ],
           "data_notes": [
             "通算対戦の勝敗内訳に欠損・不整合があります。0勝という実績として扱いません。"
