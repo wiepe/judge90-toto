@@ -8,6 +8,8 @@ import {reviewRounds} from '../lib/round-review.mjs';
 const fixtures=dashboardFiles();
 const root=process.cwd(),prediction=fixtures['predictions.json'],out=resolve('work/mobile-verification');mkdirSync(out,{recursive:true});
 const types={'.svg':'image/svg+xml','.html':'text/html','.mjs':'text/javascript','.js':'text/javascript','.css':'text/css','.json':'application/json'};
+const labFixture=JSON.parse(readFileSync('data/lab.json','utf8'));
+fixtures['data/lab.json']={...labFixture,dataset_id:prediction.dataset_id,round_id:prediction.round_id,replay:true};
 let warmOldUI=false;
 const oldPurchase="export function renderPurchase(doc,root){root.textContent='No.1 2 シングル（旧表示）';}";
 const server=createServer((req,res)=>{
@@ -32,7 +34,16 @@ const errors=[],writes=[];
 async function pageFor(width){const page=await browser.newPage({viewport:{width,height:851},deviceScaleFactor:1});page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(r.method()!=='GET')writes.push(r.url());});await page.clock.install({time:new Date(prediction.updated_at)});return page;}
 try{
  for(const width of[360,393,412,768]){
-  const page=await pageFor(width);await page.goto(base);await page.locator('.match-card').first().waitFor();assert.equal(await page.locator('#quickPicks strong').count(),13);
+  const page=await pageFor(width);
+  await page.goto(base+'/lab.html?match=2');
+  await page.locator('.feature').waitFor();
+  assert.equal(await page.locator('#picks button').count(),13);
+  assert.match(await page.locator('#status').textContent(),/事後/);
+  await page.locator('#sort').click();
+  await page.locator('#picks button').first().click();
+  assert.equal(await page.locator('#picks button[aria-pressed=true]').count(),1);
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+  await page.goto(base);await page.locator('.match-card').first().waitFor();assert.equal(await page.locator('#quickPicks strong').count(),13);
   assert.equal(await page.locator('#quickPicks .pick-probability').count(),13);await page.locator('#quickPicks button').first().click();assert.equal(await page.locator('.match-card details').first().getAttribute('open'),'');await page.clock.fastForward(61000);assert.equal(await page.locator('.match-card details').first().getAttribute('open'),'');await page.evaluate(()=>scrollTo(0,0));
   const strip=await page.locator('#quickPicks').boundingBox();assert.ok(strip.y+strip.height<760,'All thirteen picks must fit in the initial viewport');
   for(const tab of['forecast','purchase','performance']){await page.locator(`.bottom-nav a[href="#${tab}"]`).click();await page.locator('#'+tab).waitFor({state:'visible'});assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,`${width}px ${tab} overflows`);}

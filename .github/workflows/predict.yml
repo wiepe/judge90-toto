@@ -41,6 +41,24 @@ jobs:
       - name: Discover, reconcile, retry and update
         id: update
         run: npm run operate
+      - uses: actions/setup-python@v5
+        continue-on-error: true
+        with:
+          python-version: '3.12'
+      - name: Build independent match comparisons
+        if: steps.update.outcome == 'success'
+        timeout-minutes: 7
+        continue-on-error: true
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          rm -f data/availability.json
+          node scripts/availability.mjs || echo "::warning::Availability unavailable"
+          python3 -m venv /tmp/j90-lab
+          /tmp/j90-lab/bin/pip install -r research/requirements.txt
+          /tmp/j90-lab/bin/python research/lab.py
+          /tmp/j90-lab/bin/python research/weekly_review.py > data/weekly_review.tmp
+          mv data/weekly_review.tmp data/weekly_review.json
       - name: Commit valid data, status and operation history
         id: commit
         if: always() && steps.update.outcome != 'skipped' && steps.update.outcome != ''
@@ -49,6 +67,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in data/availability.json data/availability-history data/lab.json data/lab-history data/weekly_review.json; do
+            if [ -e "$f" ]; then git add "$f"; elif git ls-files --error-unmatch "$f" >/dev/null 2>&1; then git add -u "$f"; fi
+          done
           git add data/jleague_matches.json data/team_metrics.json data/toto_matches.json data/h2h.json data/weather.json data/history data/operations predictions.json recommendation.json data/update_status.json
           if [ -f data/results.json ]; then git add data/results.json; fi
           if [ -f data/evaluation.json ]; then git add data/evaluation.json data/evaluation-history; fi
@@ -69,7 +90,7 @@ jobs:
         if: always() && steps.pages.outputs.mode == 'workflow'
         run: |
           mkdir -p /tmp/judge90-site
-          cp index.html analysis.html validation.html predictions.json recommendation.json /tmp/judge90-site/
+          cp index.html lab.html analysis.html validation.html predictions.json recommendation.json /tmp/judge90-site/
           cp -R assets data /tmp/judge90-site/
           mkdir -p /tmp/judge90-site/scripts/lib
           cp scripts/lib/portfolio.mjs scripts/lib/scoring.mjs /tmp/judge90-site/scripts/lib/

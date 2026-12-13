@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-12T23:23:56.686Z",
+  "latest_round_id": "1679",
+  "verified_n": 96,
+  "weaknesses": [
+    {
+      "label": "J1",
+      "n": 56,
+      "hits": 24,
+      "misses": 32,
+      "accuracy": 0.42857142857142855,
+      "mean_probability": 0.4406115708972852,
+      "note": "外れの内訳はホーム勝ち8、引き分け17、アウェイ勝ち7。"
+    },
+    {
+      "label": "上位差5ポイント以内",
+      "n": 23,
+      "hits": 10,
+      "misses": 13,
+      "accuracy": 0.43478260869565216,
+      "mean_probability": 0.3619833261572392,
+      "note": "外れの内訳はホーム勝ち5、引き分け7、アウェイ勝ち1。"
+    },
+    {
+      "label": "アウェイ勝ちを本命",
+      "n": 31,
+      "hits": 15,
+      "misses": 16,
+      "accuracy": 0.4838709677419355,
+      "mean_probability": 0.41431552989617504,
+      "note": "外れの内訳はホーム勝ち12、引き分け4、アウェイ勝ち0。"
+    },
+    {
+      "label": "ホーム勝ちを本命",
+      "n": 65,
+      "hits": 33,
+      "misses": 32,
+      "accuracy": 0.5076923076923077,
+      "mean_probability": 0.43811110048033125,
+      "note": "外れの内訳はホーム勝ち0、引き分け19、アウェイ勝ち13。"
+    },
+    {
+      "label": "J2",
+      "n": 37,
+      "hits": 23,
+      "misses": 14,
+      "accuracy": 0.6216216216216216,
+      "mean_probability": 0.4137651227651228,
+      "note": "外れの内訳はホーム勝ち3、引き分け5、アウェイ勝ち6。"
+    }
+  ],
+  "test_rounds": 4,
+  "test_n": 52,
+  "baseline": {
+    "hits": 23,
+    "accuracy": 0.4423076923076923,
+    "logloss": 1.0622085428641879,
+    "brier": 0.641191504616524
+  },
+  "challengers": [
+    {
+      "id": "bias",
+      "label": "結果別の偏り補正",
+      "hits": 22,
+      "accuracy": 0.4230769230769231,
+      "logloss": 1.0746696533610243,
+      "brier": 0.6474489453688257,
+      "delta_hits": -1,
+      "delta_logloss": 0.012461110496836403,
+      "delta_brier": 0.006257440752301724,
+      "round_wins": 2
+    },
+    {
+      "id": "local",
+      "label": "似た予測の実績を加味",
+      "hits": 22,
+      "accuracy": 0.4230769230769231,
+      "logloss": 1.0734044681240944,
+      "brier": 0.6470568570200945,
+      "delta_hits": -1,
+      "delta_logloss": 0.011195925259906536,
+      "delta_brier": 0.005865352403570556,
+      "round_wins": 2
+    }
+  ],
+  "splits": [
+    {
+      "round_id": "1673",
+      "train_n": 39,
+      "archive_at": "2026-11-08T16:47:42.244Z"
+    },
+    {
+      "round_id": "1674",
+      "train_n": 52,
+      "archive_at": "2026-11-21T17:47:26.184Z"
+    },
+    {
+      "round_id": "1675",
+      "train_n": 65,
+      "archive_at": "2026-11-25T15:00:14.739Z"
+    },
+    {
+      "round_id": "1676",
+      "train_n": 78,
+      "archive_at": "2026-11-29T17:55:59.245Z"
+    }
+  ],
+  "status": "insufficient",
+  "summary": "実際の引き分け23試合のうち、本命で拾えなかったのは23試合。各回の公開前に記録された完了3回以上で補正し、次の完了回で比較。探索用の集計で、本番モデルは変更しません。",
+  "production_model_changed": false,
+  "paired": {
+    "production": {
+      "hits": 0,
+      "accuracy": null,
+      "logloss": null,
+      "brier": null,
+      "n": 0,
+      "draw_hits": 0
+    },
+    "online_goals": {
+      "hits": 0,
+      "accuracy": null,
+      "logloss": null,
+      "brier": null,
+      "n": 0,
+      "draw_hits": 0
+    },
+    "logistic": {
+      "hits": 0,
+      "accuracy": null,
+      "logloss": null,
+      "brier": null,
+      "n": 0,
+      "draw_hits": 0
+    },
+    "draw_specialist": {
+      "hits": 0,
+      "accuracy": null,
+      "logloss": null,
+      "brier": null,
+      "n": 0,
+      "draw_hits": 0
+    },
+    "ensemble": {
+      "hits": 0,
+      "accuracy": null,
+      "logloss": null,
+      "brier": null,
+      "n": 0,
+      "draw_hits": 0
+    }
+  }
+}

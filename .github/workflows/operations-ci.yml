@@ -38,7 +38,9 @@ jobs:
       - name: Run real weekly evaluation in scratch space without publishing
         env:
           OPENBLAS_NUM_THREADS: '1'
-        run: python research/continuous.py weekly --root /tmp/judge90-operations --fixtures /tmp/judge90-operations-source/data/jleague_matches.json
+        run: |
+          node scripts/research_fixtures.mjs /tmp/judge90-operations-source/data/jleague_matches.json /tmp/j90-dated.json
+          python research/continuous.py weekly --root /tmp/judge90-operations --fixtures /tmp/j90-dated.json
       - name: Verify no unconfirmed candidate can request a PR
         run: |
           cd /tmp/judge90-operations

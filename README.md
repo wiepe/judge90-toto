@@ -37,3 +37,19 @@ GitHub Actionsは毎週土曜9:17日本時間に更新します。手動実行�
 自動運用の実行時刻・検証・制約は [自動運用レポート](docs/automatic-operation.md) を参照してください。
 
 継続評価は [配信証跡と指標](docs/continuous-evaluation.md)、[候補登録・将来検定](docs/challenger-validation.md)、[予算と画面](docs/strategy-dashboard.md) を参照してください。画面は `validation.html` です。本番モデルは承認なしに変更しません。
+
+## AI 比較室
+
+公開先は [lab.html](lab.html)。Node.js 22、Python 3.12 と research/requirements.txt を利用します。
+リポジトリのルートで次の順に実行します。
+
+```sh
+node scripts/availability.mjs
+OPENBLAS_NUM_THREADS=1 python research/lab.py
+python research/weekly_review.py > data/weekly_review.tmp && mv data/weekly_review.tmp data/weekly_review.json
+```
+
+- 予測更新に合わせて、対戦相手補正付き得点モデル、勝分敗の多項ロジスティック回帰、引き分け専用の二値回帰とその3モデル平均を計算します。日程は取得できたリーグ戦の前戦からの日数と14日間の試合数です。カップ戦などは含みません。
+- 販売中のみJリーグ公式ニュース各リーグ先頭ページを確認します。負傷発表だけでは欠場扱いしません。欠場確認のないチームは不明です。試合日の前日までの記録がホーム・アウェイ各100件以上かつ人数に変動があるまで、欠場の影響は仮定による別枠の試算です。選手の重要度は未考慮です。
+- 開発用の2024年成績と公開後の照合を区別します。公開予測と同じデータ世代で配信時までに計算を終えた比較記録だけを13試合単位で照合します。比較記録自体の配信を証明するものではありません。
+- 月曜の週次処理と通常更新で、当時の評価履歴を使って過去の偏り補正と類似予測による補正を比較します。過去最低3回の完了データから次回を評価します。本番モデルや購入候補は自動変更しません。

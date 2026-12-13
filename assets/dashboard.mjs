@@ -66,7 +66,9 @@ export function renderDashboard(doc,data,now=new Date()){
   details.append(element(doc,'p',[m.league,m.match_date,m.kickoff,m.stadium].filter(Boolean).join(' ／ ')),element(doc,'p',(m.uncertainty?.reasons||[]).join('。')||'個別根拠は未取得'));
   appendMatchDetails(doc,details,m,p,data.teamMetrics);
   mini.onclick=()=>{query.value="";apply();details.open=true;card.scrollIntoView?.({behavior:'auto',block:'start'});details.querySelector('summary').focus();};
-  const quality=data.status?.data_quality?.rows?.find(r=>r.number===m.number);details.append(element(doc,'p','天気：'+(quality?.weather?.label||'取得状態不明・利用は確認できません')));card.append(details);cards.append(card);
+  const quality=data.status?.data_quality?.rows?.find(r=>r.number===m.number);details.append(element(doc,'p','天気：'+(quality?.weather?.label||'取得状態不明・利用は確認できません')));const compare=element(doc,'a','この試合のAI比較・欠場情報 →','compare');
+  compare.href='lab.html?match='+encodeURIComponent(m.number)+'&dataset='+encodeURIComponent(p.dataset_id);
+  card.append(details,compare);cards.append(card);
  }
  const query=doc.getElementById('query'),order=doc.getElementById('order');
  function apply(){

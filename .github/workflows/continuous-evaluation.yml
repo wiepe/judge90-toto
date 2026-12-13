@@ -41,11 +41,18 @@ jobs:
       - name: Reconcile verified published forecasts and update diagnostics
         id: reconcile
         run: node scripts/evaluate_published.mjs /tmp/judge90-research/data/jleague_matches.json
+      - name: Replay weekly alternatives on earlier rounds only
+        run: |
+          python research/weekly_review.py > data/weekly_review.tmp
+          mv data/weekly_review.tmp data/weekly_review.json
+          git add data/weekly_review.json
       - name: Generate registered shadow forecasts and evaluate fixed future window
         id: evaluate
         env:
           OPENBLAS_NUM_THREADS: '1'
-        run: python research/continuous.py weekly --fixtures /tmp/judge90-research/data/jleague_matches.json
+        run: |
+          node scripts/research_fixtures.mjs /tmp/judge90-research/data/jleague_matches.json /tmp/j90-dated.json
+          python research/continuous.py weekly --fixtures /tmp/j90-dated.json
       - name: Diagnose frozen development predictions without selecting a model
         id: diagnostics
         env:
