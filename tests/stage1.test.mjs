@@ -97,7 +97,11 @@ test('offline end-to-end: metrics -> predictions -> recommendations -> validated
   const status=await update({root:path,now:()=>now,runner:async(step,stage)=>{
     if(step==='fetch_jleague')writeFileSync(join(stage,'data/jleague_matches.json'),JSON.stringify({...source,fetched_at:now.toISOString()}));
     else if(step==='fetch_toto')writeFileSync(join(stage,'data/toto_matches.json'),JSON.stringify(r));
-    else if(step==='fetch_h2h'){} // Existing public H2H snapshot; no network in CI.
+    else if(step==='fetch_h2h'){
+      // Simulate a return to domestic fixtures after an overseas round.
+      const unavailable={home:'バイヤー・レヴァークーゼン',away:'アイントラハト・フランクフルト',available:false,reason:'overseas_model_unused'};
+      writeFileSync(join(stage,'data/h2h.json'),JSON.stringify({matches:[unavailable,...r.matches.map(m=>({...m,h2h:{available:false}}))]}));
+    }
     else if(step==='fetch_weather')writeFileSync(join(stage,'data/weather.json'),JSON.stringify({available:'0/13',matches:r.matches.map(m=>({...m,available:false,reason:'test_offline'}))}));
     else await exec(process.execPath,['--import',preload,join(root,`scripts/${step}.mjs`)],{cwd:stage,stdio:'pipe'});
   }});

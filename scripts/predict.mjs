@@ -172,6 +172,8 @@ function findH2H(homeName, awayName) {
   }
 
   const item = h2hData.matches.find(match => {
+    // Unavailable overseas records do not belong to the domestic team registry.
+    if (!match.h2h || match.available === false) return false;
     const matchHome = canonicalName(match.home);
     const matchAway = canonicalName(match.away);
 
