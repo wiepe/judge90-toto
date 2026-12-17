@@ -1,0 +1,31 @@
+{
+  "run_id": "a04d349c-b59a-4166-a112-bc31856dd80e",
+  "events": [
+    {
+      "state": "started",
+      "trigger": "schedule",
+      "at": "2026-12-17T18:40:16.604Z"
+    },
+    {
+      "state": "results_success",
+      "attempt": 1,
+      "completed": 117,
+      "at": "2026-12-17T18:40:21.520Z"
+    },
+    {
+      "state": "success",
+      "attempt": 1,
+      "round_id": "1682",
+      "dataset_id": "6b1ffc4186b5f10da4dcd1b9b057d46764024bf935b9ce8cf562d73dd1291162",
+      "publication": {
+        "checked_at": "2026-12-17T18:40:31.853Z",
+        "sales_close_at": "2026-12-19T19:00:00+09:00",
+        "remaining_minutes": 2359.4691166666667,
+        "reserve_minutes": 30,
+        "on_time": true
+      },
+      "result_error": null,
+      "at": "2026-12-17T18:40:31.887Z"
+    }
+  ]
+}
