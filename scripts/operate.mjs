@@ -8,7 +8,7 @@ import { promisify } from 'node:util';
 import { fetchText } from './lib/http.mjs';
 import { parseToto,parseLotInfo,advertisedRounds } from './lib/toto.mjs';
 import { evaluatePublished } from './lib/evaluation.mjs';
-import { inspectRoundSupport } from './lib/round-support.mjs';
+import { inspectRoundSupport,knownOverseasRound } from './lib/round-support.mjs';
 import { update } from './update.mjs';
 import { readJSON,saveJSON,reconcileHistory,publicationWindow } from './lib/operation.mjs';
 const exec=promisify(execFile);
@@ -62,16 +62,18 @@ export async function operate({root=process.cwd(),now=()=>new Date(),discoverRou
       if(!publication.on_time)throw new Error('Sales close is less than 30 minutes away; retaining last forecast');
       // Real discovery always supplies 13 parsed games; minimal injected test
       // doubles may omit matches. Never use stale fixtures for classification.
-      if(verifiedFixtures&&round.matches){
-        const support=await checkSupport(round,verifiedFixtures);
+      let overseas;
+      if((verifiedFixtures || knownOverseasRound(round)) && round.matches){
+        const support=await checkSupport(round,verifiedFixtures ?? {leagues:[]},{now:now()});
+        overseas=support.overseas;
         if(!support.supported){
           const status={state:'idle',reason:'unsupported_competition',checked_at:now().toISOString(),target_round_id:round.round_id,target_sales_close_at:round.sales_close_at,unsupported_matches:support.unsupported,previous_data_retained:true,result_error:null,message:`第${round.round_id}回は未対応の${[...new Set(support.unsupported.map(m=>m.label))].join("・")}を${support.unsupported.length}試合含むため、予測・購入候補を作成していません。表示中は前回の保存予測です。結果照合と定期確認は継続します。`};
           saveJSON(join(root,'data/update_status.json'),status);record(status);return status;
         }
       }
-      // Scope the requested official round to this update only. The pipeline re-fetches and validates it.
+      // Domestic updates re-fetch the round. Overseas games already have verified official pages.
       const old=process.env.JUDGE90_ROUND;process.env.JUDGE90_ROUND=round.round_id;
-      let status;try{status=await updateRun({root,now});}finally{if(old===undefined)delete process.env.JUDGE90_ROUND;else process.env.JUDGE90_ROUND=old;}
+      let status;try{status=await updateRun({root,now,overseas:overseas && {round,records:overseas}});}finally{if(old===undefined)delete process.env.JUDGE90_ROUND;else process.env.JUDGE90_ROUND=old;}
       if(resultError){status.result_error=resultError;saveJSON(join(root,'data/update_status.json'),status);}
       record({state:'success',attempt,round_id:round.round_id,dataset_id:status.dataset_id,publication:status.publication,result_error:resultError||null});return status;
     }catch(e){last=e;record({state:'attempt_error',attempt,error:e.message});

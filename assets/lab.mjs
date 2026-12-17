@@ -60,6 +60,11 @@ function showMatch(m,lab){
  $('detail').replaceChildren(panel);
 }
 function init(lab,p,status){
+ if(p?.matches?.some(m=>['独1','英1'].includes(m.league))){
+  $('status').textContent='第'+p.round_id+'回は海外リーグのため、Jリーグ用の比較モデルと欠場情報は対象外です。';
+  $('compare').hidden=$('history').hidden=true;
+  return;
+ }
  if(!lab?.dataset_id||lab.dataset_id!==p?.dataset_id||lab.round_id!==p.round_id||lab.matches.length!==13)throw Error('stale');
  const query=new URLSearchParams(location.search);
  const wrong=query.has('dataset')&&query.get('dataset')!==lab.dataset_id;

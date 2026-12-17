@@ -2,7 +2,7 @@ import{riskEstimate,deadlineText,appendMatchDetails}from'./forecast-details.mjs'
 import{mountPersonal}from'./personal-ui.mjs';
 import{renderPerformance}from'./performance.mjs?v=cf0ed2901e8a2a99';
 import{optimizePortfolio}from'../scripts/lib/portfolio.mjs';
-import {renderPurchase} from './purchase.mjs?v=5b07474796b75bd8';
+import {renderPurchase} from './purchase.mjs?v=ee6c783a431c68b4';
 const keys=['1','0','2'],colors={'1':'home','0':'draw','2':'away'};
 export const percent=(x,d=1)=>Number.isFinite(x)?(100*x).toFixed(d)+'%':'未評価';
 export function element(doc,tag,text,className){const e=doc.createElement(tag);if(text!==undefined)e.textContent=text;if(className)e.className=className;return e;}
@@ -68,6 +68,10 @@ export function renderDashboard(doc,data,now=new Date()){
   mini.onclick=()=>{query.value="";apply();details.open=true;card.scrollIntoView?.({behavior:'auto',block:'start'});details.querySelector('summary').focus();};
   const quality=data.status?.data_quality?.rows?.find(r=>r.number===m.number);details.append(element(doc,'p','天気：'+(quality?.weather?.label||'取得状態不明・利用は確認できません')));const compare=element(doc,'a','この試合のAI比較・欠場情報 →','compare');
   compare.href='lab.html?match='+encodeURIComponent(m.number)+'&dataset='+encodeURIComponent(p.dataset_id);
+  if(['独1','英1'].includes(m.league) && /^\d+$/.test(m.official_game_id)){
+   compare.textContent='公式totoの対戦チームデータ →';
+   compare.href='https://store.toto-dream.com/dcs/subos/screen/pi03/spin002/PGSPIN00201InitRivalTeamData.form?popup=disp&gameid='+m.official_game_id;
+  }
   card.append(details,compare);cards.append(card);
  }
  const query=doc.getElementById('query'),order=doc.getElementById('order');

@@ -101,3 +101,36 @@ test('overseas verification requires the right ordered teams, date and competiti
   await assert.rejects(inspectRoundSupport(mixed,fixtures,{fetcher:gamePage}),/Unknown team/);
   await assert.rejects(inspectRoundSupport(round1682,fixtures,{fetcher:async()=>{throw Error('HTTP 403')}}),/HTTP 403/);
 });
+
+const seasonPage=url=>gamePage(url).replace('</tbody>',`
+ <tr><th>2026-2027年成績</th></tr>
+ <tr><td>2位9勝1分3敗(勝点28)32得点19失点</td><td>成績</td><td>6位5勝5分3敗(勝点20)22得点25失点</td></tr>
+ <tr><td>データ最終更新日：2026/12/15</td></tr></tbody>`);
+const overseasClock=()=>new Date('2026-12-17T02:00:00Z');
+test('automatic collection builds all missing overseas outputs with one request per match',async()=>{
+ const path=mkdtempSync(join(tmpdir(),'j90-new-'));
+ mkdirSync(join(path,'data'));
+ const round={...round1682,product:'toto',product_id:'01',sales_open_at:'2026-12-12T08:00:00+09:00'};
+ const calls=[];
+ const status=await operate({root:path,now:overseasClock,attempts:1,
+   discoverRound:async()=>round,refreshResults:async()=>fixtures,
+   checkSupport:(r,f,options)=>inspectRoundSupport(r,f,{...options,fetcher:url=>{calls.push(url);return seasonPage(url);}})});
+ assert.equal(status.state,'success');
+ assert.equal(calls.length,13);
+ assert.equal(new Set(calls).size,13);
+ const get=file=>JSON.parse(readFileSync(join(path,file)));
+ assert.equal(get('data/team_metrics.json').teams.length,26);
+ assert.equal(get('recommendation.json').dataset_id,status.dataset_id);
+ for(const m of get('predictions.json').matches){
+   assert.ok(m.probabilities['1']>m.probabilities['2']);
+   assert.ok(Math.abs(Object.values(m.probabilities).reduce((a,b)=>a+b)-1)<1e-10);
+ }
+});
+test('partial, inconsistent, stale or future season data never triggers the overseas model',async()=>{
+ for(const [from,to] of [['成績','欠損'],['勝点28','勝点27'],['12/15','12/18'],['12/15','11/01'],['2026-2027','2025-2026'],['23:30','99:99']]){
+  const result=await inspectRoundSupport(round1682,fixtures,{now:overseasClock(),
+    fetcher:url=>url.endsWith('58785')?seasonPage(url).replace(from,to):seasonPage(url)});
+  assert.equal(result.supported,false);
+  assert.equal(result.overseas,undefined);
+ }
+});

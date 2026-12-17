@@ -20,7 +20,7 @@ for (const selector of ['[data-amount="500"]', '[data-quick-budget="500"]']) {
   const start=Date.parse(data.predictions.updated_at);
   t.mock.timers.enable({apis:['Date'],now:start});
   renderDashboard(doc,data);
-  assert.equal(doc.querySelectorAll('.purchase-plan').length,2);
+  assert.equal(doc.querySelectorAll('.purchase-plan').length,3);
   // No rerender: an already displayed button must still check the live clock.
   t.mock.timers.setTime(start+6*3600000+1);
   doc.querySelector(selector).click();

@@ -59,3 +59,10 @@ test('future reports, closed forecasts and access refusal do not imply zero abse
     assert.equal(readdirSync(join(root,'data/availability-history')).length,1);
   }finally{rmSync(root,{recursive:true,force:true});}
 });
+
+test('overseas predictions never request domestic injury reports',async()=>{
+ let calls=0;
+ const result=await collectAvailability({...round,source:'official_toto_overseas'},{now,fetcher:async()=>{calls++;return '';}});
+ assert.equal(result.state,'not_applicable');
+ assert.equal(calls,0);
+});

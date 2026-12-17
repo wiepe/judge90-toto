@@ -55,6 +55,9 @@ def attach(m, report, cutoff):
 
 def generate():
     pred = read('predictions.json')
+    if any(m['league'] in ('独1', '英1') for m in pred['matches']):
+        print('Overseas round: skipping J.League comparisons')
+        return
     status = read('data/update_status.json')
     now = datetime.now(JST)
     first = min(instant(pred['sales_close_at']), *(instant(m['match_date']+'T'+m['kickoff']+':00+09:00') for m in pred['matches']))

@@ -27,6 +27,7 @@ export function reconcile(snapshot,fixtures,now=new Date()) {
 export function reconcileHistory(root,fixtures,now=new Date()) {
   const dir=join(root,'data/history');const snapshots=new Map();
   for(const file of [join(root,'predictions.json'),...(existsSync(dir)?readdirSync(dir).filter(f=>/^predictions-.*\.json$/.test(f)).map(f=>join(dir,f)):[])]) {
+    if (!existsSync(file)) continue;
     const p=readJSON(file);snapshots.set(digest(p),p);
   }
   const reports=[...snapshots.values()].map(p=>reconcile(p,fixtures,now));

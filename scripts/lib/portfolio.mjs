@@ -77,3 +77,87 @@ export function ticketPrizeProbabilities(matches,tickets){
   highest.none=Math.max(0,1-highest['1']-highest['2']-highest['3']);
   return {highest_prize:highest,any_ticket_exact_prize:any,estimated_at_least_third_probability:Math.min(1,highest['1']+highest['2']+highest['3']),assumption,warning:'最高等級の1・2・3は排他的。各等級に少なくとも1口は重複し得るため合計しない。公式の中止・みなし的中裁定は未反映。',expected_return:null,payout_estimate:null};
 }
+
+// Encode an outcome vector by ranks (0 = favorite) in base three.
+// Split the product so that looking up a result needs only one multiply.
+function resultMass(games) {
+  function products(group) {
+    return group.reduce((prev, game) =>
+      Object.values(game.p).sort((a,b)=>b-a).flatMap(p => prev.map(x=>x*p)), [1]);
+  }
+  const low = products(games.slice(0,6)), high = products(games.slice(6));
+  return code => low[code % low.length] * high[Math.floor(code / low.length)];
+}
+
+// Include all changes to at most two picks, plus three second choices.
+// The bounded search keeps mobile work independent of the full 3^13 space.
+function candidateCodes() {
+  const codes = [0];
+  for (let i=0; i<13; i++) {
+    const a = 3**i;
+    codes.push(a,2*a);
+    for (let j=0; j<i; j++) {
+      const b = 3**j;
+      codes.push(a+b,a+2*b,2*a+b,2*a+2*b);
+      for (let k=0; k<j; k++) codes.push(a+b+3**k);
+    }
+  }
+  return codes;
+}
+
+function winningResults(code) {
+  const results = [code];
+  for (let i=0; i<13; i++) {
+    const step = 3**i, rank = Math.floor(code/step)%3;
+    for (let r=0; r<3; r++) {
+      if (r===rank) continue;
+      const one = code+(r-rank)*step;
+      results.push(one);
+      for (let j=0; j<i; j++) {
+        const unit = 3**j, original = Math.floor(code/unit)%3;
+        for (let s=0; s<3; s++) if (s!==original) results.push(one+(s-original)*unit);
+      }
+    }
+  }
+  return results;
+}
+
+/** Greedy weighted coverage of 11+ correct. Compare with both existing plans. */
+export function diversifyTickets(matches, individual, rectangular) {
+  const metric = plan => plan.prizes.estimated_at_least_third_probability;
+  const fallback = metric(rectangular)>metric(individual) ? rectangular : individual;
+  const games = normalizedMatches(matches), mass = resultMass(games);
+  const order = games.map(game => Object.keys(game.p).sort((a,b)=>game.p[b]-game.p[a]));
+  const tickets = [individual.tickets[0]];
+  if (individual.combinations>1) {
+    const covered = new Uint8Array(3**13);
+    for (const code of winningResults(0)) covered[code]=1;
+    const candidates = candidateCodes().slice(1).map(code => ({
+      code, results:winningResults(code), bound:Infinity
+    }));
+    while (tickets.length<individual.combinations) {
+      let best, gain=0;
+      // Marginal gains can only decrease as results become covered.
+      for (const item of candidates) {
+        if (item.bound<=gain) continue;
+        let added=0;
+        for (const code of item.results) if (!covered[code]) added+=mass(code);
+        item.bound=added;
+        if (added>gain) { best=item; gain=added; }
+      }
+      if (!best) break;
+      for (const code of best.results) covered[code]=1;
+      best.bound=0;
+      tickets.push({outcomes:order.map((keys,i)=>keys[Math.floor(best.code/3**i)%3]), probability:mass(best.code)});
+    }
+  }
+  const prizes = ticketPrizeProbabilities(games,tickets);
+  const plan = prizes.estimated_at_least_third_probability > metric(fallback) ? {tickets,prizes} : fallback;
+  return {
+    tickets:plan.tickets, prizes:plan.prizes, combinations:plan.tickets.length,
+    estimated_all_13_covered_probability:plan.prizes.highest_prize['1'],
+    cost_yen:plan.tickets.length*100, budget_limit_yen:individual.budget_limit_yen,
+    objective:'11試合以上的中する結果の範囲を広げる近似探索', assumption,
+    expected_return:null, payout_estimate:null
+  };
+}

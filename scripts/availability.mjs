@@ -72,6 +72,7 @@ export async function collectAvailability(round,{now=()=>new Date(),fetcher=fetc
     data.matches.push({number,home,away,match_date,home_absences:null,away_absences:null,
       home_confirmed_at:null,away_confirmed_at:null,home_reports:[],away_reports:[]});
   }
+  if(round.source==='official_toto_overseas')return {...data,state:'not_applicable'};
   if(!(start<close&&start>=Date.parse(round.sales_open_at)))return data;
   const reports=[],links=new Set();
   let failed=false,blocked=false,parsed=0;

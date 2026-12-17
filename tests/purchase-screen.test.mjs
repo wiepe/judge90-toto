@@ -19,4 +19,26 @@ test('budget buttons keep teams and ticket outcomes matched by official number, 
  }
  renderPurchase(dom.window.document,root,{current:false});assert.equal(root.querySelectorAll('button,select').length,0);dom.window.close();
 });
-test('a budget click rechecks freshness instead of trusting the previous screen state',()=>{const dom=new JSDOM('<main></main>'),root=dom.window.document.querySelector('main');let fresh=true;renderPurchase(dom.window.document,root,{current:true,predictions:{matches},getCurrent:()=>fresh});fresh=false;root.querySelector('select').dispatchEvent(new dom.window.Event('change'));assert.equal(root.querySelector('[data-kind=individual] .ticket-preview .purchase-match'),null);root.querySelector('[data-amount="500"]').click();assert.equal(root.querySelectorAll('.purchase-plan').length,0);assert.match(root.textContent,/停止/);dom.window.close();});
+test('a ticket change clears all plans after expiration instead of trusting the previous screen state',()=>{const dom=new JSDOM('<main></main>'),root=dom.window.document.querySelector('main');let fresh=true;renderPurchase(dom.window.document,root,{current:true,predictions:{matches},getCurrent:()=>fresh});fresh=false;root.querySelector('select').dispatchEvent(new dom.window.Event('change'));assert.equal(root.querySelector('.purchase-plan'),null);assert.equal(root.querySelectorAll('.purchase-plan').length,0);assert.match(root.textContent,/停止/);dom.window.close();});
+
+test('distributed tickets cover at least both baseline plans at each budget',()=>{
+ const games=matches.map((m,i)=>({...m,probabilities:{1:.38+i*.02,0:.28,2:.34-i*.02}}));
+ for(const budget of [100,500,1000,2000,3000]){
+  const {diversified:plan,individual,rectangular}=comparePlans([...games].reverse(),budget);
+  const chance=p=>p.prizes.estimated_at_least_third_probability;
+  assert.ok(chance(plan)>=Math.max(chance(individual),chance(rectangular)));
+  if(budget===1000)assert.ok(chance(plan)>chance(individual));
+  assert.equal(new Set(plan.tickets.map(t=>t.outcomes.join(''))).size,plan.combinations);
+  assert.equal(plan.cost_yen,plan.combinations*100);
+  assert.ok(plan.cost_yen<=budget);
+  for(const t of plan.tickets){
+   const expected=t.outcomes.reduce((p,k,i)=>p*games[i].probabilities[k],1);
+   assert.ok(Math.abs(expected-t.probability)<1e-12);
+  }
+ }
+});
+test('certain outcomes need only one ticket',()=>{
+ const {diversified}=comparePlans(matches.map(m=>({...m,probabilities:{1:0,0:0,2:1}})),3000);
+ assert.equal(diversified.cost_yen,100);
+ assert.equal(diversified.prizes.estimated_at_least_third_probability,1);
+});

@@ -48,7 +48,7 @@ try{
   const strip=await page.locator('#quickPicks').boundingBox();assert.ok(strip.y+strip.height<760,'All thirteen picks must fit in the initial viewport');
   for(const tab of['forecast','purchase','performance']){await page.locator(`.bottom-nav a[href="#${tab}"]`).click();await page.locator('#'+tab).waitFor({state:'visible'});assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,`${width}px ${tab} overflows`);}
   await page.locator('.bottom-nav a[href="#purchase"]').click();await page.locator('#purchase').waitFor({state:'visible'});
-  for(const budget of[100,500,1000,2000,3000]){await page.locator(`[data-amount="${budget}"]`).click();assert.equal(await page.locator('.purchase-plan').count(),2);assert.equal(await page.locator(`[data-amount="${budget}"]`).getAttribute('aria-pressed'),'true');}
+  for(const budget of[100,500,1000,2000,3000]){await page.locator(`[data-amount="${budget}"]`).click();assert.equal(await page.locator('.purchase-plan').count(),3);assert.equal(await page.locator(`[data-amount="${budget}"]`).getAttribute('aria-pressed'),'true');}
   const rectangular=page.locator('[data-kind="rectangular"]');
   assert.equal(await rectangular.locator(':scope > .selection-grid .purchase-home').count(),13);
   assert.equal(await rectangular.locator(':scope > .selection-grid .purchase-away').first().textContent(),prediction.matches[0].away);
@@ -56,11 +56,11 @@ try{
   await rectangular.locator('.purchase-home').first().evaluate(e=>e.textContent='北海道コンサドーレ札幌');
   await rectangular.locator('.purchase-away').first().evaluate(e=>e.textContent='ヴァンフォーレ甲府');
   await rectangular.scrollIntoViewIfNeeded();await page.screenshot({path:resolve(out,`purchase-teams-${width}.png`)});
-  const individual=page.locator('[data-kind="individual"]');assert.equal(await individual.locator('details').getAttribute('open'),'');
-  await individual.locator('select').selectOption('29');
-  assert.equal(await individual.locator('.ticket-preview .purchase-home').count(),13);
+  const diversified=page.locator('[data-kind="diversified"]');assert.equal(await diversified.locator('details').getAttribute('open'),'');
+  await diversified.locator('select').selectOption('29');
+  assert.equal(await diversified.locator('.ticket-preview .purchase-home').count(),13);
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,`${width}px ticket details overflow`);
-  await individual.locator('select').scrollIntoViewIfNeeded();await page.screenshot({path:resolve(out,`purchase-ticket-${width}.png`)});
+  await diversified.locator('select').scrollIntoViewIfNeeded();await page.screenshot({path:resolve(out,`purchase-ticket-${width}.png`)});
   await page.locator('.bottom-nav a[href="#forecast"]').click();await page.screenshot({path:resolve(out,`forecast-${width}.png`),fullPage:true});await page.close();
  }
  // A completed, synthetic previous round: names, scores and saved explanations
@@ -87,9 +87,9 @@ try{
  await cached.evaluate(()=>localStorage.setItem('cache-test-private-sentinel','preserve'));
  warmOldUI=false;
  await cached.goto(base+'/?screen=teams#purchase');
- await cached.locator('[data-kind="individual"] .purchase-home').first().waitFor();
+ await cached.locator('[data-kind="diversified"] .purchase-home').first().waitFor();
  assert.equal(await cached.locator('[data-kind="rectangular"] > .selection-grid .purchase-home').count(),13);
- assert.equal(await cached.locator('[data-kind="individual"] details').getAttribute('open'),'');
+ assert.equal(await cached.locator('[data-kind="diversified"] details').getAttribute('open'),'');
  assert.equal(await cached.evaluate(()=>localStorage.getItem('cache-test-private-sentinel')),'preserve');
  assert.equal(await cached.evaluate(()=>getComputedStyle(document.querySelector('.selection-grid')).gridTemplateColumns.split(' ').length),1);
  await cached.close();

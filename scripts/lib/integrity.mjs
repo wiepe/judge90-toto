@@ -11,7 +11,12 @@ export function validateRound(round, now = new Date()) {
   if (round.matches?.length !== 13) throw new Error('Exactly 13 matches are required');
   const games = new Set(), teams = new Set();
   round.matches.forEach((m,i) => {
-    if (m.number !== i+1 || !m.official_game_id || !m.home_team_id || !m.away_team_id || !['J1','J2','J3'].includes(m.league)) throw new Error(`Invalid match identity: ${i+1}`);
+    const overseas=round.source==='official_toto_overseas';
+    if (overseas && (!['独1','英1'].includes(m.league) || !/^toto-\d{3}$/.test(m.home_team_id) ||
+        !/^toto-\d{3}$/.test(m.away_team_id) || m.season?.length!==2 ||
+        !m.season.every((t,j)=>t.team_id===(j?m.away_team_id:m.home_team_id) && t.league===m.league && t.played>0)))
+      throw new Error('Invalid overseas identity or missing team results');
+    if (m.number !== i+1 || !m.official_game_id || !m.home_team_id || !m.away_team_id || (!overseas && !['J1','J2','J3'].includes(m.league))) throw new Error(`Invalid match identity: ${i+1}`);
     if (!/^\d{4}-\d{2}-\d{2}$/.test(m.match_date || '')) throw new Error('Full match date required');
     games.add(m.official_game_id); teams.add(m.home_team_id); teams.add(m.away_team_id);
   });
