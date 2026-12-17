@@ -1,451 +1,96 @@
 {
-  "season": "2026/27",
-  "generated_at": "2026-12-12T01:12:04.893Z",
-  "source": "J.League Data Site",
-  "historical_range": "2004-2026",
   "matches": [
     {
       "number": 1,
-      "home": "Ｃ大阪",
-      "away": "町田",
-      "h2h": {
-        "available": true,
-        "teamA": "Ｃ大阪",
-        "teamB": "町田",
-        "recent5": {
-          "matches": 5,
-          "home_wins": 0,
-          "draws": 1,
-          "away_wins": 4,
-          "home_goals": 3,
-          "away_goals": 10,
-          "advantage": "AWAY_ADVANTAGE",
-          "stats": {
-            "matches": 5,
-            "teamA_wins": 0,
-            "draws": 1,
-            "teamB_wins": 4,
-            "teamA_goals": 3,
-            "teamB_goals": 10
-          }
-        },
-        "all_time": {
-          "matches": 6,
-          "stats": {
-            "matches": 6
-          }
-        },
-        "effect": 0
-      }
+      "home": "バイヤー・レヴァークーゼン",
+      "away": "アイントラハト・フランクフルト",
+      "available": false,
+      "reason": "overseas_model_unused"
     },
     {
       "number": 2,
-      "home": "京都",
-      "away": "千葉",
-      "h2h": {
-        "available": true,
-        "teamA": "京都",
-        "teamB": "千葉",
-        "recent5": {
-          "matches": 5,
-          "home_wins": 3,
-          "draws": 2,
-          "away_wins": 0,
-          "home_goals": 5,
-          "away_goals": 1,
-          "advantage": "HOME_ADVANTAGE",
-          "stats": {
-            "matches": 5,
-            "teamA_wins": 3,
-            "draws": 2,
-            "teamB_wins": 0,
-            "teamA_goals": 5,
-            "teamB_goals": 1
-          }
-        },
-        "all_time": {
-          "matches": 28,
-          "stats": {
-            "matches": 28
-          }
-        },
-        "effect": 0
-      }
+      "home": "ＦＳＶマインツ０５",
+      "away": "１．ＦＣケルン",
+      "available": false,
+      "reason": "overseas_model_unused"
     },
     {
       "number": 3,
-      "home": "広島",
-      "away": "鹿島",
-      "h2h": {
-        "available": true,
-        "teamA": "広島",
-        "teamB": "鹿島",
-        "recent5": {
-          "matches": 5,
-          "home_wins": 1,
-          "draws": 3,
-          "away_wins": 1,
-          "home_goals": 6,
-          "away_goals": 7,
-          "advantage": "neutral",
-          "stats": {
-            "matches": 5,
-            "teamA_wins": 1,
-            "draws": 3,
-            "teamB_wins": 1,
-            "teamA_goals": 6,
-            "teamB_goals": 7
-          }
-        },
-        "all_time": {
-          "matches": 42,
-          "stats": {
-            "matches": 42
-          }
-        },
-        "effect": 0
-      }
+      "home": "ＳＣフライブルク",
+      "away": "シュツットガルト",
+      "available": false,
+      "reason": "overseas_model_unused"
     },
     {
       "number": 4,
-      "home": "浦和",
-      "away": "川崎Ｆ",
-      "h2h": {
-        "available": true,
-        "teamA": "浦和",
-        "teamB": "川崎Ｆ",
-        "recent5": {
-          "matches": 5,
-          "home_wins": 1,
-          "draws": 3,
-          "away_wins": 1,
-          "home_goals": 9,
-          "away_goals": 7,
-          "advantage": "neutral",
-          "stats": {
-            "matches": 5,
-            "teamA_wins": 1,
-            "draws": 3,
-            "teamB_wins": 1,
-            "teamA_goals": 9,
-            "teamB_goals": 7
-          }
-        },
-        "all_time": {
-          "matches": 42,
-          "stats": {
-            "matches": 42
-          }
-        },
-        "effect": 0
-      }
+      "home": "ウニオン・ベルリン",
+      "away": "ホッフェンハイム",
+      "available": false,
+      "reason": "overseas_model_unused"
     },
     {
       "number": 5,
-      "home": "名古屋",
-      "away": "水戸",
-      "h2h": {
-        "available": true,
-        "teamA": "名古屋",
-        "teamB": "水戸",
-        "recent5": {
-          "matches": 2,
-          "home_wins": 1,
-          "draws": 1,
-          "away_wins": 0,
-          "home_goals": 3,
-          "away_goals": 2,
-          "advantage": "HOME_ADVANTAGE",
-          "stats": {
-            "matches": 2,
-            "teamA_wins": 1,
-            "draws": 1,
-            "teamB_wins": 0,
-            "teamA_goals": 3,
-            "teamB_goals": 2
-          }
-        },
-        "all_time": {
-          "matches": 2,
-          "stats": {
-            "matches": 2
-          }
-        },
-        "effect": 0
-      }
+      "home": "シャルケ０４",
+      "away": "ボルシア・メンヘングラードバッ",
+      "available": false,
+      "reason": "overseas_model_unused"
     },
     {
       "number": 6,
-      "home": "清水",
-      "away": "神戸",
-      "h2h": {
-        "available": true,
-        "teamA": "清水",
-        "teamB": "神戸",
-        "recent5": {
-          "matches": 5,
-          "home_wins": 1,
-          "draws": 1,
-          "away_wins": 3,
-          "home_goals": 5,
-          "away_goals": 8,
-          "advantage": "AWAY_ADVANTAGE",
-          "stats": {
-            "matches": 5,
-            "teamA_wins": 1,
-            "draws": 1,
-            "teamB_wins": 3,
-            "teamA_goals": 5,
-            "teamB_goals": 8
-          }
-        },
-        "all_time": {
-          "matches": 34,
-          "stats": {
-            "matches": 34
-          }
-        },
-        "effect": 0
-      }
+      "home": "ＦＣアウグスブルク",
+      "away": "ＳＣパーダーボルン",
+      "available": false,
+      "reason": "overseas_model_unused"
     },
     {
       "number": 7,
-      "home": "横浜FM",
-      "away": "長崎",
-      "h2h": {
-        "available": true,
-        "teamA": "横浜FM",
-        "teamB": "長崎",
-        "recent5": {
-          "matches": 2,
-          "home_wins": 2,
-          "draws": 0,
-          "away_wins": 0,
-          "home_goals": 6,
-          "away_goals": 2,
-          "advantage": "HOME_ADVANTAGE",
-          "stats": {
-            "matches": 2,
-            "teamA_wins": 2,
-            "draws": 0,
-            "teamB_wins": 0,
-            "teamA_goals": 6,
-            "teamB_goals": 2
-          }
-        },
-        "all_time": {
-          "matches": 2,
-          "stats": {
-            "matches": 2
-          }
-        },
-        "effect": 0
-      }
+      "home": "エルフェアスベルク",
+      "away": "ハンブルガー",
+      "available": false,
+      "reason": "overseas_model_unused"
     },
     {
       "number": 8,
-      "home": "岡山",
-      "away": "柏",
-      "h2h": {
-        "available": true,
-        "teamA": "岡山",
-        "teamB": "柏",
-        "recent5": {
-          "matches": 5,
-          "home_wins": 2,
-          "draws": 1,
-          "away_wins": 2,
-          "home_goals": 4,
-          "away_goals": 8,
-          "advantage": "neutral",
-          "stats": {
-            "matches": 5,
-            "teamA_wins": 2,
-            "draws": 1,
-            "teamB_wins": 2,
-            "teamA_goals": 4,
-            "teamB_goals": 8
-          }
-        },
-        "all_time": {
-          "matches": 6,
-          "stats": {
-            "matches": 6
-          }
-        },
-        "effect": 0
-      }
+      "home": "ＲＢライプツィヒ",
+      "away": "ボルシア・ドルトムント",
+      "available": false,
+      "reason": "overseas_model_unused"
     },
     {
       "number": 9,
-      "home": "福岡",
-      "away": "FC東京",
-      "h2h": {
-        "available": true,
-        "teamA": "福岡",
-        "teamB": "FC東京",
-        "recent5": {
-          "matches": 5,
-          "home_wins": 3,
-          "draws": 0,
-          "away_wins": 2,
-          "home_goals": 5,
-          "away_goals": 5,
-          "advantage": "HOME_ADVANTAGE",
-          "stats": {
-            "matches": 5,
-            "teamA_wins": 3,
-            "draws": 0,
-            "teamB_wins": 2,
-            "teamA_goals": 5,
-            "teamB_goals": 5
-          }
-        },
-        "all_time": {
-          "matches": 12,
-          "stats": {
-            "matches": 12
-          }
-        },
-        "effect": 0
-      }
+      "home": "ブライトンアンドホーヴアルビオ",
+      "away": "イプスウィッチ・タウン",
+      "available": false,
+      "reason": "overseas_model_unused"
     },
     {
       "number": 10,
-      "home": "Ｇ大阪",
-      "away": "東京Ｖ",
-      "h2h": {
-        "available": true,
-        "teamA": "Ｇ大阪",
-        "teamB": "東京Ｖ",
-        "recent5": {
-          "matches": 5,
-          "home_wins": 2,
-          "draws": 3,
-          "away_wins": 0,
-          "home_goals": 9,
-          "away_goals": 5,
-          "advantage": "HOME_ADVANTAGE",
-          "stats": {
-            "matches": 5,
-            "teamA_wins": 2,
-            "draws": 3,
-            "teamB_wins": 0,
-            "teamA_goals": 9,
-            "teamB_goals": 5
-          }
-        },
-        "all_time": {
-          "matches": 12,
-          "stats": {
-            "matches": 12
-          }
-        },
-        "effect": 0
-      }
+      "home": "マンチェスター・シティ",
+      "away": "ハル・シティ",
+      "available": false,
+      "reason": "overseas_model_unused"
     },
     {
       "number": 11,
-      "home": "いわき",
-      "away": "徳島",
-      "h2h": {
-        "available": true,
-        "teamA": "いわき",
-        "teamB": "徳島",
-        "recent5": {
-          "matches": 5,
-          "home_wins": 2,
-          "draws": 2,
-          "away_wins": 1,
-          "home_goals": 4,
-          "away_goals": 3,
-          "advantage": "HOME_ADVANTAGE",
-          "stats": {
-            "matches": 5,
-            "teamA_wins": 2,
-            "draws": 2,
-            "teamB_wins": 1,
-            "teamA_goals": 4,
-            "teamB_goals": 3
-          }
-        },
-        "all_time": {
-          "matches": 7,
-          "stats": {
-            "matches": 7
-          }
-        },
-        "effect": 0
-      }
+      "home": "リヴァプール",
+      "away": "トテナム・ホットスパー",
+      "available": false,
+      "reason": "overseas_model_unused"
     },
     {
       "number": 12,
-      "home": "鳥栖",
-      "away": "横浜FC",
-      "h2h": {
-        "available": true,
-        "teamA": "鳥栖",
-        "teamB": "横浜FC",
-        "recent5": {
-          "matches": 5,
-          "home_wins": 2,
-          "draws": 2,
-          "away_wins": 1,
-          "home_goals": 8,
-          "away_goals": 6,
-          "advantage": "HOME_ADVANTAGE",
-          "stats": {
-            "matches": 5,
-            "teamA_wins": 2,
-            "draws": 2,
-            "teamB_wins": 1,
-            "teamA_goals": 8,
-            "teamB_goals": 6
-          }
-        },
-        "all_time": {
-          "matches": 29,
-          "stats": {
-            "matches": 29
-          }
-        },
-        "effect": 0
-      }
+      "home": "リーズ・ユナイテッド",
+      "away": "フラム",
+      "available": false,
+      "reason": "overseas_model_unused"
     },
     {
       "number": 13,
-      "home": "山形",
-      "away": "八戸",
-      "h2h": {
-        "available": true,
-        "teamA": "山形",
-        "teamB": "八戸",
-        "recent5": {
-          "matches": 1,
-          "home_wins": 1,
-          "draws": 0,
-          "away_wins": 0,
-          "home_goals": 2,
-          "away_goals": 1,
-          "advantage": "HOME_ADVANTAGE",
-          "stats": {
-            "matches": 1,
-            "teamA_wins": 1,
-            "draws": 0,
-            "teamB_wins": 0,
-            "teamA_goals": 2,
-            "teamB_goals": 1
-          }
-        },
-        "all_time": {
-          "matches": 1,
-          "stats": {
-            "matches": 1
-          }
-        },
-        "effect": 0
-      }
+      "home": "ＡＦＣボーンマウス",
+      "away": "コヴェントリー・シティ",
+      "available": false,
+      "reason": "overseas_model_unused"
     }
   ],
-  "dataset_id": "ce6f312e1656d5d472fe64a91c48859e3de80c7b3d6f55692053b5756897c0a5"
+  "dataset_id": "90cd0eaa4434e2ca130404039f30ba0ba3ca0a6d17294906cd0a7878e5cf8350"
 }

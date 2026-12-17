@@ -1,142 +1,460 @@
 {
-  "state": "idle",
-  "reason": "unsupported_competition",
-  "checked_at": "2026-12-17T02:51:52.337Z",
-  "target_round_id": "1682",
-  "target_sales_close_at": "2026-12-19T19:00:00+09:00",
-  "unsupported_matches": [
+  "publication": {
+    "checked_at": "2026-12-17T05:06:43.360Z",
+    "sales_close_at": "2026-12-19T19:00:00+09:00",
+    "remaining_minutes": 3173.2773333333334,
+    "reserve_minutes": 30,
+    "on_time": true
+  },
+  "state": "success",
+  "started_at": "2026-12-17T05:06:43.113Z",
+  "checked_at": "2026-12-17T05:06:43.362Z",
+  "dataset_id": "90cd0eaa4434e2ca130404039f30ba0ba3ca0a6d17294906cd0a7878e5cf8350",
+  "round_id": "1682",
+  "product": "toto",
+  "product_id": "01",
+  "sales_open_at": "2026-12-12T08:00:00+09:00",
+  "sales_close_at": "2026-12-19T19:00:00+09:00",
+  "weather_available": false,
+  "data_quality": {
+    "prediction": 13,
+    "venue": 0,
+    "h2h_used": 0,
+    "weather": 0,
+    "weather_policy_blocked": 0,
+    "weather_used": false,
+    "rows": [
+      {
+        "number": 1,
+        "home": "バイヤー・レヴァークーゼン",
+        "away": "アイントラハト・フランクフルト",
+        "prediction": {
+          "state": "available",
+          "used": true
+        },
+        "venue": {
+          "state": "missing",
+          "stadium": null,
+          "kickoff": "23:30",
+          "used": false
+        },
+        "h2h": {
+          "state": "no_usable_history",
+          "used": false,
+          "label": "利用可能な対戦履歴なし・補正0（未対戦とは断定しません）"
+        },
+        "weather": {
+          "state": "unavailable",
+          "label": "未取得（予測に未使用）",
+          "used": false
+        }
+      },
+      {
+        "number": 2,
+        "home": "ＦＳＶマインツ０５",
+        "away": "１．ＦＣケルン",
+        "prediction": {
+          "state": "available",
+          "used": true
+        },
+        "venue": {
+          "state": "missing",
+          "stadium": null,
+          "kickoff": "23:30",
+          "used": false
+        },
+        "h2h": {
+          "state": "no_usable_history",
+          "used": false,
+          "label": "利用可能な対戦履歴なし・補正0（未対戦とは断定しません）"
+        },
+        "weather": {
+          "state": "unavailable",
+          "label": "未取得（予測に未使用）",
+          "used": false
+        }
+      },
+      {
+        "number": 3,
+        "home": "ＳＣフライブルク",
+        "away": "シュツットガルト",
+        "prediction": {
+          "state": "available",
+          "used": true
+        },
+        "venue": {
+          "state": "missing",
+          "stadium": null,
+          "kickoff": "23:30",
+          "used": false
+        },
+        "h2h": {
+          "state": "no_usable_history",
+          "used": false,
+          "label": "利用可能な対戦履歴なし・補正0（未対戦とは断定しません）"
+        },
+        "weather": {
+          "state": "unavailable",
+          "label": "未取得（予測に未使用）",
+          "used": false
+        }
+      },
+      {
+        "number": 4,
+        "home": "ウニオン・ベルリン",
+        "away": "ホッフェンハイム",
+        "prediction": {
+          "state": "available",
+          "used": true
+        },
+        "venue": {
+          "state": "missing",
+          "stadium": null,
+          "kickoff": "01:30",
+          "used": false
+        },
+        "h2h": {
+          "state": "no_usable_history",
+          "used": false,
+          "label": "利用可能な対戦履歴なし・補正0（未対戦とは断定しません）"
+        },
+        "weather": {
+          "state": "unavailable",
+          "label": "未取得（予測に未使用）",
+          "used": false
+        }
+      },
+      {
+        "number": 5,
+        "home": "シャルケ０４",
+        "away": "ボルシア・メンヘングラードバッ",
+        "prediction": {
+          "state": "available",
+          "used": true
+        },
+        "venue": {
+          "state": "missing",
+          "stadium": null,
+          "kickoff": "03:30",
+          "used": false
+        },
+        "h2h": {
+          "state": "no_usable_history",
+          "used": false,
+          "label": "利用可能な対戦履歴なし・補正0（未対戦とは断定しません）"
+        },
+        "weather": {
+          "state": "unavailable",
+          "label": "未取得（予測に未使用）",
+          "used": false
+        }
+      },
+      {
+        "number": 6,
+        "home": "ＦＣアウグスブルク",
+        "away": "ＳＣパーダーボルン",
+        "prediction": {
+          "state": "available",
+          "used": true
+        },
+        "venue": {
+          "state": "missing",
+          "stadium": null,
+          "kickoff": "23:30",
+          "used": false
+        },
+        "h2h": {
+          "state": "no_usable_history",
+          "used": false,
+          "label": "利用可能な対戦履歴なし・補正0（未対戦とは断定しません）"
+        },
+        "weather": {
+          "state": "unavailable",
+          "label": "未取得（予測に未使用）",
+          "used": false
+        }
+      },
+      {
+        "number": 7,
+        "home": "エルフェアスベルク",
+        "away": "ハンブルガー",
+        "prediction": {
+          "state": "available",
+          "used": true
+        },
+        "venue": {
+          "state": "missing",
+          "stadium": null,
+          "kickoff": "23:30",
+          "used": false
+        },
+        "h2h": {
+          "state": "no_usable_history",
+          "used": false,
+          "label": "利用可能な対戦履歴なし・補正0（未対戦とは断定しません）"
+        },
+        "weather": {
+          "state": "unavailable",
+          "label": "未取得（予測に未使用）",
+          "used": false
+        }
+      },
+      {
+        "number": 8,
+        "home": "ＲＢライプツィヒ",
+        "away": "ボルシア・ドルトムント",
+        "prediction": {
+          "state": "available",
+          "used": true
+        },
+        "venue": {
+          "state": "missing",
+          "stadium": null,
+          "kickoff": "02:30",
+          "used": false
+        },
+        "h2h": {
+          "state": "no_usable_history",
+          "used": false,
+          "label": "利用可能な対戦履歴なし・補正0（未対戦とは断定しません）"
+        },
+        "weather": {
+          "state": "unavailable",
+          "label": "未取得（予測に未使用）",
+          "used": false
+        }
+      },
+      {
+        "number": 9,
+        "home": "ブライトンアンドホーヴアルビオ",
+        "away": "イプスウィッチ・タウン",
+        "prediction": {
+          "state": "available",
+          "used": true
+        },
+        "venue": {
+          "state": "missing",
+          "stadium": null,
+          "kickoff": "23:00",
+          "used": false
+        },
+        "h2h": {
+          "state": "no_usable_history",
+          "used": false,
+          "label": "利用可能な対戦履歴なし・補正0（未対戦とは断定しません）"
+        },
+        "weather": {
+          "state": "unavailable",
+          "label": "未取得（予測に未使用）",
+          "used": false
+        }
+      },
+      {
+        "number": 10,
+        "home": "マンチェスター・シティ",
+        "away": "ハル・シティ",
+        "prediction": {
+          "state": "available",
+          "used": true
+        },
+        "venue": {
+          "state": "missing",
+          "stadium": null,
+          "kickoff": "00:00",
+          "used": false
+        },
+        "h2h": {
+          "state": "no_usable_history",
+          "used": false,
+          "label": "利用可能な対戦履歴なし・補正0（未対戦とは断定しません）"
+        },
+        "weather": {
+          "state": "unavailable",
+          "label": "未取得（予測に未使用）",
+          "used": false
+        }
+      },
+      {
+        "number": 11,
+        "home": "リヴァプール",
+        "away": "トテナム・ホットスパー",
+        "prediction": {
+          "state": "available",
+          "used": true
+        },
+        "venue": {
+          "state": "missing",
+          "stadium": null,
+          "kickoff": "02:30",
+          "used": false
+        },
+        "h2h": {
+          "state": "no_usable_history",
+          "used": false,
+          "label": "利用可能な対戦履歴なし・補正0（未対戦とは断定しません）"
+        },
+        "weather": {
+          "state": "unavailable",
+          "label": "未取得（予測に未使用）",
+          "used": false
+        }
+      },
+      {
+        "number": 12,
+        "home": "リーズ・ユナイテッド",
+        "away": "フラム",
+        "prediction": {
+          "state": "available",
+          "used": true
+        },
+        "venue": {
+          "state": "missing",
+          "stadium": null,
+          "kickoff": "00:00",
+          "used": false
+        },
+        "h2h": {
+          "state": "no_usable_history",
+          "used": false,
+          "label": "利用可能な対戦履歴なし・補正0（未対戦とは断定しません）"
+        },
+        "weather": {
+          "state": "unavailable",
+          "label": "未取得（予測に未使用）",
+          "used": false
+        }
+      },
+      {
+        "number": 13,
+        "home": "ＡＦＣボーンマウス",
+        "away": "コヴェントリー・シティ",
+        "prediction": {
+          "state": "available",
+          "used": true
+        },
+        "venue": {
+          "state": "missing",
+          "stadium": null,
+          "kickoff": "00:00",
+          "used": false
+        },
+        "h2h": {
+          "state": "no_usable_history",
+          "used": false,
+          "label": "利用可能な対戦履歴なし・補正0（未対戦とは断定しません）"
+        },
+        "weather": {
+          "state": "unavailable",
+          "label": "未取得（予測に未使用）",
+          "used": false
+        }
+      }
+    ]
+  },
+  "warnings": [
     {
+      "source": "weather",
       "number": 1,
-      "home": "バイヤー・レヴァークーゼン",
-      "away": "アイントラハト・フランクフルト",
-      "match_date": "2026-12-19",
-      "official_game_id": "58785",
-      "competition": "overseas_league",
-      "label": "ドイツ1部",
-      "source_url": "https://store.toto-dream.com/dcs/subos/screen/pi03/spin002/PGSPIN00201InitRivalTeamData.form?popup=disp&gameid=58785"
+      "reason": "overseas_model_unused",
+      "used_in_prediction": false,
+      "severity": "reference_only",
+      "state": "unavailable"
     },
     {
+      "source": "weather",
       "number": 2,
-      "home": "ＦＳＶマインツ０５",
-      "away": "１．ＦＣケルン",
-      "match_date": "2026-12-19",
-      "official_game_id": "58787",
-      "competition": "overseas_league",
-      "label": "ドイツ1部",
-      "source_url": "https://store.toto-dream.com/dcs/subos/screen/pi03/spin002/PGSPIN00201InitRivalTeamData.form?popup=disp&gameid=58787"
+      "reason": "overseas_model_unused",
+      "used_in_prediction": false,
+      "severity": "reference_only",
+      "state": "unavailable"
     },
     {
+      "source": "weather",
       "number": 3,
-      "home": "ＳＣフライブルク",
-      "away": "シュツットガルト",
-      "match_date": "2026-12-20",
-      "official_game_id": "58790",
-      "competition": "overseas_league",
-      "label": "ドイツ1部",
-      "source_url": "https://store.toto-dream.com/dcs/subos/screen/pi03/spin002/PGSPIN00201InitRivalTeamData.form?popup=disp&gameid=58790"
+      "reason": "overseas_model_unused",
+      "used_in_prediction": false,
+      "severity": "reference_only",
+      "state": "unavailable"
     },
     {
+      "source": "weather",
       "number": 4,
-      "home": "ウニオン・ベルリン",
-      "away": "ホッフェンハイム",
-      "match_date": "2026-12-21",
-      "official_game_id": "58791",
-      "competition": "overseas_league",
-      "label": "ドイツ1部",
-      "source_url": "https://store.toto-dream.com/dcs/subos/screen/pi03/spin002/PGSPIN00201InitRivalTeamData.form?popup=disp&gameid=58791"
+      "reason": "overseas_model_unused",
+      "used_in_prediction": false,
+      "severity": "reference_only",
+      "state": "unavailable"
     },
     {
+      "source": "weather",
       "number": 5,
-      "home": "シャルケ０４",
-      "away": "ボルシア・メンヘングラードバッ",
-      "match_date": "2026-12-21",
-      "official_game_id": "58792",
-      "competition": "overseas_league",
-      "label": "ドイツ1部",
-      "source_url": "https://store.toto-dream.com/dcs/subos/screen/pi03/spin002/PGSPIN00201InitRivalTeamData.form?popup=disp&gameid=58792"
+      "reason": "overseas_model_unused",
+      "used_in_prediction": false,
+      "severity": "reference_only",
+      "state": "unavailable"
     },
     {
+      "source": "weather",
       "number": 6,
-      "home": "ＦＣアウグスブルク",
-      "away": "ＳＣパーダーボルン",
-      "match_date": "2026-12-19",
-      "official_game_id": "58786",
-      "competition": "overseas_league",
-      "label": "ドイツ1部",
-      "source_url": "https://store.toto-dream.com/dcs/subos/screen/pi03/spin002/PGSPIN00201InitRivalTeamData.form?popup=disp&gameid=58786"
+      "reason": "overseas_model_unused",
+      "used_in_prediction": false,
+      "severity": "reference_only",
+      "state": "unavailable"
     },
     {
+      "source": "weather",
       "number": 7,
-      "home": "エルフェアスベルク",
-      "away": "ハンブルガー",
-      "match_date": "2026-12-19",
-      "official_game_id": "58788",
-      "competition": "overseas_league",
-      "label": "ドイツ1部",
-      "source_url": "https://store.toto-dream.com/dcs/subos/screen/pi03/spin002/PGSPIN00201InitRivalTeamData.form?popup=disp&gameid=58788"
+      "reason": "overseas_model_unused",
+      "used_in_prediction": false,
+      "severity": "reference_only",
+      "state": "unavailable"
     },
     {
+      "source": "weather",
       "number": 8,
-      "home": "ＲＢライプツィヒ",
-      "away": "ボルシア・ドルトムント",
-      "match_date": "2026-12-20",
-      "official_game_id": "58789",
-      "competition": "overseas_league",
-      "label": "ドイツ1部",
-      "source_url": "https://store.toto-dream.com/dcs/subos/screen/pi03/spin002/PGSPIN00201InitRivalTeamData.form?popup=disp&gameid=58789"
+      "reason": "overseas_model_unused",
+      "used_in_prediction": false,
+      "severity": "reference_only",
+      "state": "unavailable"
     },
     {
+      "source": "weather",
       "number": 9,
-      "home": "ブライトンアンドホーヴアルビオ",
-      "away": "イプスウィッチ・タウン",
-      "match_date": "2026-12-20",
-      "official_game_id": "58734",
-      "competition": "overseas_league",
-      "label": "イングランド1部",
-      "source_url": "https://store.toto-dream.com/dcs/subos/screen/pi03/spin002/PGSPIN00201InitRivalTeamData.form?popup=disp&gameid=58734"
+      "reason": "overseas_model_unused",
+      "used_in_prediction": false,
+      "severity": "reference_only",
+      "state": "unavailable"
     },
     {
+      "source": "weather",
       "number": 10,
-      "home": "マンチェスター・シティ",
-      "away": "ハル・シティ",
-      "match_date": "2026-12-20",
-      "official_game_id": "58731",
-      "competition": "overseas_league",
-      "label": "イングランド1部",
-      "source_url": "https://store.toto-dream.com/dcs/subos/screen/pi03/spin002/PGSPIN00201InitRivalTeamData.form?popup=disp&gameid=58731"
+      "reason": "overseas_model_unused",
+      "used_in_prediction": false,
+      "severity": "reference_only",
+      "state": "unavailable"
     },
     {
+      "source": "weather",
       "number": 11,
-      "home": "リヴァプール",
-      "away": "トテナム・ホットスパー",
-      "match_date": "2026-12-20",
-      "official_game_id": "58733",
-      "competition": "overseas_league",
-      "label": "イングランド1部",
-      "source_url": "https://store.toto-dream.com/dcs/subos/screen/pi03/spin002/PGSPIN00201InitRivalTeamData.form?popup=disp&gameid=58733"
+      "reason": "overseas_model_unused",
+      "used_in_prediction": false,
+      "severity": "reference_only",
+      "state": "unavailable"
     },
     {
+      "source": "weather",
       "number": 12,
-      "home": "リーズ・ユナイテッド",
-      "away": "フラム",
-      "match_date": "2026-12-20",
-      "official_game_id": "58730",
-      "competition": "overseas_league",
-      "label": "イングランド1部",
-      "source_url": "https://store.toto-dream.com/dcs/subos/screen/pi03/spin002/PGSPIN00201InitRivalTeamData.form?popup=disp&gameid=58730"
+      "reason": "overseas_model_unused",
+      "used_in_prediction": false,
+      "severity": "reference_only",
+      "state": "unavailable"
     },
     {
+      "source": "weather",
       "number": 13,
-      "home": "ＡＦＣボーンマウス",
-      "away": "コヴェントリー・シティ",
-      "match_date": "2026-12-20",
-      "official_game_id": "58729",
-      "competition": "overseas_league",
-      "label": "イングランド1部",
-      "source_url": "https://store.toto-dream.com/dcs/subos/screen/pi03/spin002/PGSPIN00201InitRivalTeamData.form?popup=disp&gameid=58729"
+      "reason": "overseas_model_unused",
+      "used_in_prediction": false,
+      "severity": "reference_only",
+      "state": "unavailable"
     }
-  ],
-  "previous_data_retained": true,
-  "result_error": null,
-  "message": "第1682回は未対応のドイツ1部・イングランド1部を13試合含むため、予測・購入候補を作成していません。表示中は前回の保存予測です。結果照合と定期確認は継続します。"
+  ]
 }
