@@ -1,15 +1,15 @@
 {
   "publication": {
-    "checked_at": "2026-12-17T05:06:43.360Z",
+    "checked_at": "2026-12-17T06:01:48.590Z",
     "sales_close_at": "2026-12-19T19:00:00+09:00",
-    "remaining_minutes": 3173.2773333333334,
+    "remaining_minutes": 3118.1901666666668,
     "reserve_minutes": 30,
     "on_time": true
   },
   "state": "success",
-  "started_at": "2026-12-17T05:06:43.113Z",
-  "checked_at": "2026-12-17T05:06:43.362Z",
-  "dataset_id": "90cd0eaa4434e2ca130404039f30ba0ba3ca0a6d17294906cd0a7878e5cf8350",
+  "started_at": "2026-12-17T06:01:48.357Z",
+  "checked_at": "2026-12-17T06:01:48.591Z",
+  "dataset_id": "446a1e965c20378dd0ac595c2ca790ec810b10eb7195f2ee05ee4b8c471da356",
   "round_id": "1682",
   "product": "toto",
   "product_id": "01",
