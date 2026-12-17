@@ -4,9 +4,9 @@
   "product_id": "01",
   "sales_open_at": "2026-12-12T08:00:00+09:00",
   "sales_close_at": "2026-12-19T19:00:00+09:00",
-  "source_fetched_at": "2026-12-17T19:46:49.997Z",
-  "source_digest": "cece937091f851b357cb1cdbc045d43efc90f11215f4d871769728b33cef1165",
-  "updated_at": "2026-12-17T19:46:49.997Z",
+  "source_fetched_at": "2026-12-17T23:07:23.235Z",
+  "source_digest": "a9da56408b460246c95187f1e2efbf51571ec81cb963b9c38992b20f09044dd7",
+  "updated_at": "2026-12-17T23:07:23.235Z",
   "model": {
     "name": "海外リーグ得失点モデル（検証中）",
     "version": "1.0",
@@ -438,5 +438,5 @@
       }
     }
   ],
-  "dataset_id": "0a56191431a34b92a7d74fbf134c29be656cb2f9345c287dde55928bed21a607"
+  "dataset_id": "1ee1c0c55b9d8c0617480605f476138feb44266149beb86f5653c410403fa819"
 }
