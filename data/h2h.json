@@ -2,95 +2,95 @@
   "matches": [
     {
       "number": 1,
-      "home": "バイヤー・レヴァークーゼン",
-      "away": "アイントラハト・フランクフルト",
+      "home": "ﾚｳﾞｧｰ",
+      "away": "ﾌﾗﾝｸﾌﾙ",
       "available": false,
       "reason": "overseas_model_unused"
     },
     {
       "number": 2,
-      "home": "ＦＳＶマインツ０５",
-      "away": "１．ＦＣケルン",
+      "home": "ﾏｲﾝﾂ",
+      "away": "ｹﾙﾝ",
       "available": false,
       "reason": "overseas_model_unused"
     },
     {
       "number": 3,
-      "home": "ＳＣフライブルク",
-      "away": "シュツットガルト",
+      "home": "ﾌﾗｲﾌﾞﾙ",
+      "away": "ｼｭﾂｯﾄ",
       "available": false,
       "reason": "overseas_model_unused"
     },
     {
       "number": 4,
-      "home": "ウニオン・ベルリン",
-      "away": "ホッフェンハイム",
+      "home": "ｳﾆｵﾝ",
+      "away": "ﾎｯﾌｪﾝ",
       "available": false,
       "reason": "overseas_model_unused"
     },
     {
       "number": 5,
-      "home": "シャルケ０４",
-      "away": "ボルシア・メンヘングラードバッ",
+      "home": "ｼｬﾙｹ",
+      "away": "ﾒﾝﾍﾝ",
       "available": false,
       "reason": "overseas_model_unused"
     },
     {
       "number": 6,
-      "home": "ＦＣアウグスブルク",
-      "away": "ＳＣパーダーボルン",
+      "home": "ｱｳｸﾞｽ",
+      "away": "ﾊﾟｰﾀﾞｰ",
       "available": false,
       "reason": "overseas_model_unused"
     },
     {
       "number": 7,
-      "home": "エルフェアスベルク",
-      "away": "ハンブルガー",
+      "home": "ｴﾙﾌｪｱ",
+      "away": "ﾊﾝﾌﾞﾙｶ",
       "available": false,
       "reason": "overseas_model_unused"
     },
     {
       "number": 8,
-      "home": "ＲＢライプツィヒ",
-      "away": "ボルシア・ドルトムント",
+      "home": "ﾗｲﾌﾟﾂｨ",
+      "away": "ﾄﾞﾙﾄ",
       "available": false,
       "reason": "overseas_model_unused"
     },
     {
       "number": 9,
-      "home": "ブライトンアンドホーヴアルビオ",
-      "away": "イプスウィッチ・タウン",
+      "home": "ﾌﾞﾗｲﾄﾝ",
+      "away": "ｲﾌﾟｽ",
       "available": false,
       "reason": "overseas_model_unused"
     },
     {
       "number": 10,
-      "home": "マンチェスター・シティ",
-      "away": "ハル・シティ",
+      "home": "ﾏﾝC",
+      "away": "ﾊﾙｼﾃｨ",
       "available": false,
       "reason": "overseas_model_unused"
     },
     {
       "number": 11,
-      "home": "リヴァプール",
-      "away": "トテナム・ホットスパー",
+      "home": "ﾘｳﾞｧﾌﾟ",
+      "away": "ﾄﾃﾅﾑ",
       "available": false,
       "reason": "overseas_model_unused"
     },
     {
       "number": 12,
-      "home": "リーズ・ユナイテッド",
-      "away": "フラム",
+      "home": "ﾘｰｽﾞ",
+      "away": "ﾌﾗﾑ",
       "available": false,
       "reason": "overseas_model_unused"
     },
     {
       "number": 13,
-      "home": "ＡＦＣボーンマウス",
-      "away": "コヴェントリー・シティ",
+      "home": "ﾎﾞﾝﾏｳｽ",
+      "away": "ｺｳﾞｪﾝﾄ",
       "available": false,
       "reason": "overseas_model_unused"
     }
   ],
-  "dataset_id": "3129a48183eb9a59310f54774ad4c73dca21243bac05590deebf7e0ce4954bbf"
+  "dataset_id": "bcdcede698f2b957aba33d2f4e1301f654af7ce3a150ee6112947003d1a01c5c"
 }
