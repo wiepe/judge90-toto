@@ -1,0 +1,1835 @@
+{
+  "decision": "collect_new_prospective_data",
+  "proposal_eligible": false,
+  "selected": "poisson",
+  "experiment_id": "e1f51e121e71c6e344b5f966fe084e08953d3d81360b61596048905286ebad7c",
+  "production_model_changed": false,
+  "checks": {},
+  "metrics": {
+    "current": {
+      "overall": {
+        "n": 230,
+        "hits": 108,
+        "accuracy": 0.46956521739130436,
+        "logloss": 1.0538121357151435,
+        "brier": 0.6342805228301166,
+        "draw_actual": 55,
+        "draw_picks": 0,
+        "draw_hits": 0,
+        "draw_precision": null,
+        "draw_recall": 0.0,
+        "calibration_bins": [
+          {
+            "lower": 0,
+            "upper": 0.4,
+            "n": 96,
+            "mean_probability": 0.3718809636906653,
+            "observed_accuracy": 0.40625
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 99,
+            "mean_probability": 0.45209994304372125,
+            "observed_accuracy": 0.5050505050505051
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 32,
+            "mean_probability": 0.5384912334132226,
+            "observed_accuracy": 0.53125
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "n": 3,
+            "mean_probability": 0.6175179505493749,
+            "observed_accuracy": 0.6666666666666666
+          }
+        ],
+        "draw_brier": 0.18225031778079961,
+        "draw_calibration": [
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 178,
+            "mean_probability": 0.27376227284637383,
+            "observed_draw_rate": 0.21910112359550563
+          },
+          {
+            "lower": 0.3,
+            "upper": 0.4,
+            "n": 52,
+            "mean_probability": 0.3053461872975269,
+            "observed_draw_rate": 0.3076923076923077
+          }
+        ]
+      },
+      "by_league": {
+        "J1": {
+          "n": 73,
+          "hits": 28,
+          "accuracy": 0.3835616438356164,
+          "logloss": 1.0935932067422551,
+          "brier": 0.6633948450368692,
+          "draw_actual": 23,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 25,
+              "mean_probability": 0.3713942316133978,
+              "observed_accuracy": 0.36
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 35,
+              "mean_probability": 0.45083999543820025,
+              "observed_accuracy": 0.4
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 12,
+              "mean_probability": 0.5466627000210982,
+              "observed_accuracy": 0.3333333333333333
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 1,
+              "mean_probability": 0.6270113377650361,
+              "observed_accuracy": 1.0
+            }
+          ],
+          "draw_brier": 0.21722673119542624,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 59,
+              "mean_probability": 0.2713852312345727,
+              "observed_draw_rate": 0.3050847457627119
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 14,
+              "mean_probability": 0.30579186290146054,
+              "observed_draw_rate": 0.35714285714285715
+            }
+          ]
+        },
+        "J2": {
+          "n": 79,
+          "hits": 44,
+          "accuracy": 0.5569620253164557,
+          "logloss": 1.0041143195524633,
+          "brier": 0.5987941250248788,
+          "draw_actual": 14,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 32,
+              "mean_probability": 0.37254946238278963,
+              "observed_accuracy": 0.4375
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 36,
+              "mean_probability": 0.4521148714147451,
+              "observed_accuracy": 0.5833333333333334
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 11,
+              "mean_probability": 0.5296165507401664,
+              "observed_accuracy": 0.8181818181818182
+            }
+          ],
+          "draw_brier": 0.1529164587677049,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 62,
+              "mean_probability": 0.27509007952480447,
+              "observed_draw_rate": 0.12903225806451613
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 17,
+              "mean_probability": 0.304903208773797,
+              "observed_draw_rate": 0.35294117647058826
+            }
+          ]
+        },
+        "J3": {
+          "n": 78,
+          "hits": 36,
+          "accuracy": 0.46153846153846156,
+          "logloss": 1.0669161009955617,
+          "brier": 0.6429738549521782,
+          "draw_actual": 18,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 39,
+              "mean_probability": 0.37164445968511944,
+              "observed_accuracy": 0.41025641025641024
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 28,
+              "mean_probability": 0.4536556839307349,
+              "observed_accuracy": 0.5357142857142857
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 9,
+              "mean_probability": 0.5384427789809014,
+              "observed_accuracy": 0.4444444444444444
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 2,
+              "mean_probability": 0.6127712569415442,
+              "observed_accuracy": 0.5
+            }
+          ],
+          "draw_brier": 0.17922591627780918,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 57,
+              "mean_probability": 0.27477843847854166,
+              "observed_draw_rate": 0.22807017543859648
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 21,
+              "mean_probability": 0.30540767189030504,
+              "observed_draw_rate": 0.23809523809523808
+            }
+          ]
+        }
+      }
+    },
+    "league_mean": {
+      "overall": {
+        "n": 230,
+        "hits": 100,
+        "accuracy": 0.43478260869565216,
+        "logloss": 1.0709407707620022,
+        "brier": 0.6483558580346864,
+        "draw_actual": 55,
+        "draw_picks": 0,
+        "draw_hits": 0,
+        "draw_precision": null,
+        "draw_recall": 0.0,
+        "calibration_bins": [
+          {
+            "lower": 0,
+            "upper": 0.4,
+            "n": 79,
+            "mean_probability": 0.38962103986251706,
+            "observed_accuracy": 0.4430379746835443
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 151,
+            "mean_probability": 0.4214767541109544,
+            "observed_accuracy": 0.4304635761589404
+          }
+        ],
+        "draw_brier": 0.1826092808594538,
+        "draw_calibration": [
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 230,
+            "mean_probability": 0.2613342150127787,
+            "observed_draw_rate": 0.2391304347826087
+          }
+        ]
+      },
+      "by_league": {
+        "J1": {
+          "n": 73,
+          "hits": 32,
+          "accuracy": 0.4383561643835616,
+          "logloss": 1.0827193883751873,
+          "brier": 0.6549718800782292,
+          "draw_actual": 23,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 73,
+              "mean_probability": 0.4142059794438201,
+              "observed_accuracy": 0.4383561643835616
+            }
+          ],
+          "draw_brier": 0.21777614621744865,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 73,
+              "mean_probability": 0.2719795633692307,
+              "observed_draw_rate": 0.3150684931506849
+            }
+          ]
+        },
+        "J2": {
+          "n": 79,
+          "hits": 35,
+          "accuracy": 0.4430379746835443,
+          "logloss": 1.0602843283538026,
+          "brier": 0.6419717418833765,
+          "draw_actual": 14,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 79,
+              "mean_probability": 0.38962103986251706,
+              "observed_accuracy": 0.4430379746835443
+            }
+          ],
+          "draw_brier": 0.1549128813693816,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 79,
+              "mean_probability": 0.2705445891254859,
+              "observed_draw_rate": 0.17721518987341772
+            }
+          ]
+        },
+        "J3": {
+          "n": 78,
+          "hits": 33,
+          "accuracy": 0.4230769230769231,
+          "logloss": 1.0707102562041204,
+          "brier": 0.6486299037625688,
+          "draw_actual": 18,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 78,
+              "mean_probability": 0.42828145347891333,
+              "observed_accuracy": 0.4230769230769231
+            }
+          ],
+          "draw_brier": 0.17774818327717304,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 78,
+              "mean_probability": 0.24204280494963962,
+              "observed_draw_rate": 0.23076923076923078
+            }
+          ]
+        }
+      }
+    },
+    "elo": {
+      "overall": {
+        "n": 230,
+        "hits": 105,
+        "accuracy": 0.45652173913043476,
+        "logloss": 1.0601666688133913,
+        "brier": 0.6372739724384483,
+        "draw_actual": 55,
+        "draw_picks": 0,
+        "draw_hits": 0,
+        "draw_precision": null,
+        "draw_recall": 0.0,
+        "calibration_bins": [
+          {
+            "lower": 0,
+            "upper": 0.4,
+            "n": 61,
+            "mean_probability": 0.3727928470453859,
+            "observed_accuracy": 0.39344262295081966
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 117,
+            "mean_probability": 0.4487243481592649,
+            "observed_accuracy": 0.4358974358974359
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 39,
+            "mean_probability": 0.5487013082904942,
+            "observed_accuracy": 0.5384615384615384
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "n": 13,
+            "mean_probability": 0.6390423541704815,
+            "observed_accuracy": 0.6923076923076923
+          }
+        ],
+        "draw_brier": 0.18310011520858846,
+        "draw_calibration": [
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 230,
+            "mean_probability": 0.28697515350615055,
+            "observed_draw_rate": 0.2391304347826087
+          }
+        ]
+      },
+      "by_league": {
+        "J1": {
+          "n": 73,
+          "hits": 31,
+          "accuracy": 0.4246575342465753,
+          "logloss": 1.0901212765955828,
+          "brier": 0.6616236199694813,
+          "draw_actual": 23,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 18,
+              "mean_probability": 0.37388859788023415,
+              "observed_accuracy": 0.3888888888888889
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 36,
+              "mean_probability": 0.4508185430359115,
+              "observed_accuracy": 0.4722222222222222
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 15,
+              "mean_probability": 0.5508785075011358,
+              "observed_accuracy": 0.4
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 4,
+              "mean_probability": 0.6450369123155325,
+              "observed_accuracy": 0.25
+            }
+          ],
+          "draw_brier": 0.21745668322176184,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 73,
+              "mean_probability": 0.2857535031883518,
+              "observed_draw_rate": 0.3150684931506849
+            }
+          ]
+        },
+        "J2": {
+          "n": 79,
+          "hits": 41,
+          "accuracy": 0.5189873417721519,
+          "logloss": 0.9994327333194707,
+          "brier": 0.5938535759490798,
+          "draw_actual": 14,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 19,
+              "mean_probability": 0.37303362813448776,
+              "observed_accuracy": 0.3684210526315789
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 45,
+              "mean_probability": 0.4433666039486105,
+              "observed_accuracy": 0.4666666666666667
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 10,
+              "mean_probability": 0.5561924068605275,
+              "observed_accuracy": 0.8
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 5,
+              "mean_probability": 0.6370283151632009,
+              "observed_accuracy": 1.0
+            }
+          ],
+          "draw_brier": 0.1553370371834052,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 79,
+              "mean_probability": 0.2876041610641377,
+              "observed_draw_rate": 0.17721518987341772
+            }
+          ]
+        },
+        "J3": {
+          "n": 78,
+          "hits": 33,
+          "accuracy": 0.4230769230769231,
+          "logloss": 1.0936448038892856,
+          "brier": 0.6584622679883803,
+          "draw_actual": 18,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 24,
+              "mean_probability": 0.3717804155570441,
+              "observed_accuracy": 0.4166666666666667
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 36,
+              "mean_probability": 0.45332733354593596,
+              "observed_accuracy": 0.3611111111111111
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 14,
+              "mean_probability": 0.5410178101576403,
+              "observed_accuracy": 0.5
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 4,
+              "mean_probability": 0.6355653447845315,
+              "observed_accuracy": 0.75
+            }
+          ],
+          "draw_brier": 0.1790649062217657,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 78,
+              "mean_probability": 0.2874814211486931,
+              "observed_draw_rate": 0.23076923076923078
+            }
+          ]
+        }
+      }
+    },
+    "poisson": {
+      "overall": {
+        "n": 230,
+        "hits": 101,
+        "accuracy": 0.4391304347826087,
+        "logloss": 1.0638400255504126,
+        "brier": 0.6424205656686194,
+        "draw_actual": 55,
+        "draw_picks": 2,
+        "draw_hits": 0,
+        "draw_precision": 0.0,
+        "draw_recall": 0.0,
+        "calibration_bins": [
+          {
+            "lower": 0,
+            "upper": 0.4,
+            "n": 49,
+            "mean_probability": 0.3759780771934906,
+            "observed_accuracy": 0.32653061224489793
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 103,
+            "mean_probability": 0.4433208651521247,
+            "observed_accuracy": 0.4368932038834951
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 58,
+            "mean_probability": 0.5446874866827854,
+            "observed_accuracy": 0.5
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "n": 19,
+            "mean_probability": 0.6390174175995134,
+            "observed_accuracy": 0.5789473684210527
+          },
+          {
+            "lower": 0.7,
+            "upper": 1,
+            "n": 1,
+            "mean_probability": 0.7038221417744199,
+            "observed_accuracy": 0.0
+          }
+        ],
+        "draw_brier": 0.18253327671017108,
+        "draw_calibration": [
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 7,
+            "mean_probability": 0.1859128845536385,
+            "observed_draw_rate": 0.0
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 202,
+            "mean_probability": 0.2519673402382516,
+            "observed_draw_rate": 0.2524752475247525
+          },
+          {
+            "lower": 0.3,
+            "upper": 0.4,
+            "n": 21,
+            "mean_probability": 0.31646297595413053,
+            "observed_draw_rate": 0.19047619047619047
+          }
+        ]
+      },
+      "by_league": {
+        "J1": {
+          "n": 73,
+          "hits": 28,
+          "accuracy": 0.3835616438356164,
+          "logloss": 1.1052278987792743,
+          "brier": 0.6741850875960471,
+          "draw_actual": 23,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 11,
+              "mean_probability": 0.3788353907808961,
+              "observed_accuracy": 0.09090909090909091
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 31,
+              "mean_probability": 0.4459921035867333,
+              "observed_accuracy": 0.41935483870967744
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 23,
+              "mean_probability": 0.5416126254023158,
+              "observed_accuracy": 0.5217391304347826
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 7,
+              "mean_probability": 0.6372244367096395,
+              "observed_accuracy": 0.2857142857142857
+            },
+            {
+              "lower": 0.7,
+              "upper": 1,
+              "n": 1,
+              "mean_probability": 0.7038221417744199,
+              "observed_accuracy": 0.0
+            }
+          ],
+          "draw_brier": 0.21868235744453177,
+          "draw_calibration": [
+            {
+              "lower": 0.1,
+              "upper": 0.2,
+              "n": 2,
+              "mean_probability": 0.19363814095417542,
+              "observed_draw_rate": 0.0
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 68,
+              "mean_probability": 0.250836497131359,
+              "observed_draw_rate": 0.3088235294117647
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 3,
+              "mean_probability": 0.30263177817108416,
+              "observed_draw_rate": 0.6666666666666666
+            }
+          ]
+        },
+        "J2": {
+          "n": 79,
+          "hits": 38,
+          "accuracy": 0.4810126582278481,
+          "logloss": 1.010258499265338,
+          "brier": 0.6033706548612057,
+          "draw_actual": 14,
+          "draw_picks": 1,
+          "draw_hits": 0,
+          "draw_precision": 0.0,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 18,
+              "mean_probability": 0.37456297301855795,
+              "observed_accuracy": 0.3333333333333333
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 41,
+              "mean_probability": 0.4430421757194235,
+              "observed_accuracy": 0.43902439024390244
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 17,
+              "mean_probability": 0.5477026251147471,
+              "observed_accuracy": 0.6470588235294118
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 3,
+              "mean_probability": 0.6236690987870271,
+              "observed_accuracy": 1.0
+            }
+          ],
+          "draw_brier": 0.1518564375083285,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 69,
+              "mean_probability": 0.25329486037900956,
+              "observed_draw_rate": 0.18840579710144928
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 10,
+              "mean_probability": 0.31320593502718197,
+              "observed_draw_rate": 0.1
+            }
+          ]
+        },
+        "J3": {
+          "n": 78,
+          "hits": 35,
+          "accuracy": 0.44871794871794873,
+          "logloss": 1.079373690048028,
+          "brier": 0.652242781733792,
+          "draw_actual": 18,
+          "draw_picks": 1,
+          "draw_hits": 0,
+          "draw_precision": 0.0,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 20,
+              "mean_probability": 0.3756801484778567,
+              "observed_accuracy": 0.45
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 31,
+              "mean_probability": 0.4410182159672172,
+              "observed_accuracy": 0.45161290322580644
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 18,
+              "mean_probability": 0.5457688453554217,
+              "observed_accuracy": 0.3333333333333333
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 9,
+              "mean_probability": 0.6455280645624665,
+              "observed_accuracy": 0.6666666666666666
+            }
+          ],
+          "draw_brier": 0.17977157675295613,
+          "draw_calibration": [
+            {
+              "lower": 0.1,
+              "upper": 0.2,
+              "n": 5,
+              "mean_probability": 0.18282278199342375,
+              "observed_draw_rate": 0.0
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 65,
+              "mean_probability": 0.2517411624160424,
+              "observed_draw_rate": 0.26153846153846155
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 8,
+              "mean_probability": 0.3257209762814587,
+              "observed_draw_rate": 0.125
+            }
+          ]
+        }
+      }
+    },
+    "dixon_coles": {
+      "overall": {
+        "n": 230,
+        "hits": 101,
+        "accuracy": 0.4391304347826087,
+        "logloss": 1.0634112548186812,
+        "brier": 0.6423556937430329,
+        "draw_actual": 55,
+        "draw_picks": 0,
+        "draw_hits": 0,
+        "draw_precision": null,
+        "draw_recall": 0.0,
+        "calibration_bins": [
+          {
+            "lower": 0,
+            "upper": 0.4,
+            "n": 46,
+            "mean_probability": 0.37944387504349086,
+            "observed_accuracy": 0.32608695652173914
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 105,
+            "mean_probability": 0.44567233958665764,
+            "observed_accuracy": 0.4380952380952381
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 57,
+            "mean_probability": 0.5453163910255775,
+            "observed_accuracy": 0.49122807017543857
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "n": 20,
+            "mean_probability": 0.6350989030975311,
+            "observed_accuracy": 0.6
+          },
+          {
+            "lower": 0.7,
+            "upper": 1,
+            "n": 2,
+            "mean_probability": 0.702965762843847,
+            "observed_accuracy": 0.0
+          }
+        ],
+        "draw_brier": 0.18244932110543452,
+        "draw_calibration": [
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 12,
+            "mean_probability": 0.18438139835476153,
+            "observed_draw_rate": 0.16666666666666666
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 204,
+            "mean_probability": 0.24682686336266593,
+            "observed_draw_rate": 0.25
+          },
+          {
+            "lower": 0.3,
+            "upper": 0.4,
+            "n": 14,
+            "mean_probability": 0.3144522558527983,
+            "observed_draw_rate": 0.14285714285714285
+          }
+        ]
+      },
+      "by_league": {
+        "J1": {
+          "n": 73,
+          "hits": 28,
+          "accuracy": 0.3835616438356164,
+          "logloss": 1.1049858157422634,
+          "brier": 0.6739790315638619,
+          "draw_actual": 23,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 11,
+              "mean_probability": 0.37810030492975494,
+              "observed_accuracy": 0.09090909090909091
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 31,
+              "mean_probability": 0.4454841151318266,
+              "observed_accuracy": 0.41935483870967744
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 23,
+              "mean_probability": 0.5411673220833775,
+              "observed_accuracy": 0.5217391304347826
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 7,
+              "mean_probability": 0.6366651253515387,
+              "observed_accuracy": 0.2857142857142857
+            },
+            {
+              "lower": 0.7,
+              "upper": 1,
+              "n": 1,
+              "mean_probability": 0.7030001833824265,
+              "observed_accuracy": 0.0
+            }
+          ],
+          "draw_brier": 0.21851578274263522,
+          "draw_calibration": [
+            {
+              "lower": 0.1,
+              "upper": 0.2,
+              "n": 2,
+              "mean_probability": 0.19582276768557863,
+              "observed_draw_rate": 0.0
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 66,
+              "mean_probability": 0.2503707199193963,
+              "observed_draw_rate": 0.3181818181818182
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 5,
+              "mean_probability": 0.30286165425101635,
+              "observed_draw_rate": 0.4
+            }
+          ]
+        },
+        "J2": {
+          "n": 79,
+          "hits": 38,
+          "accuracy": 0.4810126582278481,
+          "logloss": 1.0107216556103193,
+          "brier": 0.6038318463824562,
+          "draw_actual": 14,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 20,
+              "mean_probability": 0.3786919166373104,
+              "observed_accuracy": 0.35
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 39,
+              "mean_probability": 0.4474168960818837,
+              "observed_accuracy": 0.4358974358974359
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 16,
+              "mean_probability": 0.5460939989912675,
+              "observed_accuracy": 0.6875
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 4,
+              "mean_probability": 0.6188034760395824,
+              "observed_accuracy": 0.75
+            }
+          ],
+          "draw_brier": 0.1520856896221697,
+          "draw_calibration": [
+            {
+              "lower": 0.1,
+              "upper": 0.2,
+              "n": 1,
+              "mean_probability": 0.1981820104185848,
+              "observed_draw_rate": 0.0
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 71,
+              "mean_probability": 0.2521083127317692,
+              "observed_draw_rate": 0.19718309859154928
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 7,
+              "mean_probability": 0.31616620211682883,
+              "observed_draw_rate": 0.0
+            }
+          ]
+        },
+        "J3": {
+          "n": 78,
+          "hits": 35,
+          "accuracy": 0.44871794871794873,
+          "logloss": 1.0778668367422592,
+          "brier": 0.6517772358015592,
+          "draw_actual": 18,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 15,
+              "mean_probability": 0.38143177100180453,
+              "observed_accuracy": 0.4666666666666667
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 35,
+              "mean_probability": 0.4438951182948274,
+              "observed_accuracy": 0.45714285714285713
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 18,
+              "mean_probability": 0.5499267720377756,
+              "observed_accuracy": 0.2777777777777778
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 9,
+              "mean_probability": 0.6411231422590584,
+              "observed_accuracy": 0.7777777777777778
+            },
+            {
+              "lower": 0.7,
+              "upper": 1,
+              "n": 1,
+              "mean_probability": 0.7029313423052674,
+              "observed_accuracy": 0.0
+            }
+          ],
+          "draw_brier": 0.17944772094725855,
+          "draw_calibration": [
+            {
+              "lower": 0.1,
+              "upper": 0.2,
+              "n": 9,
+              "mean_probability": 0.18030547049637732,
+              "observed_draw_rate": 0.2222222222222222
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 67,
+              "mean_probability": 0.23773914040818037,
+              "observed_draw_rate": 0.23880597014925373
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 2,
+              "mean_probability": 0.3374299479331462,
+              "observed_draw_rate": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "ensemble": {
+      "overall": {
+        "n": 230,
+        "hits": 104,
+        "accuracy": 0.45217391304347826,
+        "logloss": 1.0597404619522297,
+        "brier": 0.6389270093584739,
+        "draw_actual": 55,
+        "draw_picks": 0,
+        "draw_hits": 0,
+        "draw_precision": null,
+        "draw_recall": 0.0,
+        "calibration_bins": [
+          {
+            "lower": 0,
+            "upper": 0.4,
+            "n": 61,
+            "mean_probability": 0.3793724706926536,
+            "observed_accuracy": 0.3442622950819672
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 98,
+            "mean_probability": 0.448698602916679,
+            "observed_accuracy": 0.46938775510204084
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 53,
+            "mean_probability": 0.5402137714349659,
+            "observed_accuracy": 0.5283018867924528
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "n": 18,
+            "mean_probability": 0.6356156096446449,
+            "observed_accuracy": 0.5
+          }
+        ],
+        "draw_brier": 0.18222727539751699,
+        "draw_calibration": [
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 2,
+            "mean_probability": 0.1925213214415205,
+            "observed_draw_rate": 0.0
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 213,
+            "mean_probability": 0.2608994029190297,
+            "observed_draw_rate": 0.24413145539906103
+          },
+          {
+            "lower": 0.3,
+            "upper": 0.4,
+            "n": 15,
+            "mean_probability": 0.3099231736827719,
+            "observed_draw_rate": 0.2
+          }
+        ]
+      },
+      "by_league": {
+        "J1": {
+          "n": 73,
+          "hits": 30,
+          "accuracy": 0.410958904109589,
+          "logloss": 1.0981858852600106,
+          "brier": 0.6686079908374779,
+          "draw_actual": 23,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 18,
+              "mean_probability": 0.37855180373394304,
+              "observed_accuracy": 0.2777777777777778
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 28,
+              "mean_probability": 0.4554864660315155,
+              "observed_accuracy": 0.4642857142857143
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 19,
+              "mean_probability": 0.5378051574930914,
+              "observed_accuracy": 0.5263157894736842
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 8,
+              "mean_probability": 0.6309704044146813,
+              "observed_accuracy": 0.25
+            }
+          ],
+          "draw_brier": 0.2178510538080573,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 70,
+              "mean_probability": 0.2615556151500901,
+              "observed_draw_rate": 0.3
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 3,
+              "mean_probability": 0.3017556993212412,
+              "observed_draw_rate": 0.6666666666666666
+            }
+          ]
+        },
+        "J2": {
+          "n": 79,
+          "hits": 39,
+          "accuracy": 0.4936708860759494,
+          "logloss": 1.0037859197174266,
+          "brier": 0.5982506792806561,
+          "draw_actual": 14,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 20,
+              "mean_probability": 0.37887141244068007,
+              "observed_accuracy": 0.3
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 42,
+              "mean_probability": 0.4459569110104955,
+              "observed_accuracy": 0.47619047619047616
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 14,
+              "mean_probability": 0.547004311280837,
+              "observed_accuracy": 0.7142857142857143
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 3,
+              "mean_probability": 0.6291271315359199,
+              "observed_accuracy": 1.0
+            }
+          ],
+          "draw_brier": 0.1527446882762228,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 72,
+              "mean_probability": 0.26447295009100524,
+              "observed_draw_rate": 0.18055555555555555
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 7,
+              "mean_probability": 0.3102386595250109,
+              "observed_draw_rate": 0.14285714285714285
+            }
+          ]
+        },
+        "J3": {
+          "n": 78,
+          "hits": 35,
+          "accuracy": 0.44871794871794873,
+          "logloss": 1.080431397017376,
+          "brier": 0.6523464763864261,
+          "draw_actual": 18,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 23,
+              "mean_probability": 0.3804504346185781,
+              "observed_accuracy": 0.43478260869565216
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 28,
+              "mean_probability": 0.4460232776611178,
+              "observed_accuracy": 0.4642857142857143
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 20,
+              "mean_probability": 0.5377485767876369,
+              "observed_accuracy": 0.4
+            },
+            {
+              "lower": 0.6,
+              "upper": 0.7,
+              "n": 7,
+              "mean_probability": 0.6437051919540567,
+              "observed_accuracy": 0.5714285714285714
+            }
+          ],
+          "draw_brier": 0.17874764153357853,
+          "draw_calibration": [
+            {
+              "lower": 0.1,
+              "upper": 0.2,
+              "n": 2,
+              "mean_probability": 0.1925213214415205,
+              "observed_draw_rate": 0.0
+            },
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 71,
+              "mean_probability": 0.25662855429147385,
+              "observed_draw_rate": 0.2535211267605634
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 5,
+              "mean_probability": 0.3143819781205558,
+              "observed_draw_rate": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "calibrated_ensemble": {
+      "overall": {
+        "n": 230,
+        "hits": 104,
+        "accuracy": 0.45217391304347826,
+        "logloss": 1.0565770944737265,
+        "brier": 0.6373740963975593,
+        "draw_actual": 55,
+        "draw_picks": 0,
+        "draw_hits": 0,
+        "draw_precision": null,
+        "draw_recall": 0.0,
+        "calibration_bins": [
+          {
+            "lower": 0,
+            "upper": 0.4,
+            "n": 69,
+            "mean_probability": 0.3785821194262831,
+            "observed_accuracy": 0.3333333333333333
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 126,
+            "mean_probability": 0.44173444266306294,
+            "observed_accuracy": 0.47619047619047616
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 35,
+            "mean_probability": 0.5411387901439019,
+            "observed_accuracy": 0.6
+          }
+        ],
+        "draw_brier": 0.18231451520979647,
+        "draw_calibration": [
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 226,
+            "mean_probability": 0.2647085145490871,
+            "observed_draw_rate": 0.24336283185840707
+          },
+          {
+            "lower": 0.3,
+            "upper": 0.4,
+            "n": 4,
+            "mean_probability": 0.3069691246827636,
+            "observed_draw_rate": 0.0
+          }
+        ]
+      },
+      "by_league": {
+        "J1": {
+          "n": 73,
+          "hits": 30,
+          "accuracy": 0.410958904109589,
+          "logloss": 1.089537907045198,
+          "brier": 0.661713778185942,
+          "draw_actual": 23,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 18,
+              "mean_probability": 0.3756870210149399,
+              "observed_accuracy": 0.2777777777777778
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 42,
+              "mean_probability": 0.44587293274425754,
+              "observed_accuracy": 0.47619047619047616
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 13,
+              "mean_probability": 0.5439819538834841,
+              "observed_accuracy": 0.38461538461538464
+            }
+          ],
+          "draw_brier": 0.2174546876771492,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 73,
+              "mean_probability": 0.2657207087035578,
+              "observed_draw_rate": 0.3150684931506849
+            }
+          ]
+        },
+        "J2": {
+          "n": 79,
+          "hits": 39,
+          "accuracy": 0.4936708860759494,
+          "logloss": 1.0127068787335112,
+          "brier": 0.6059175814571454,
+          "draw_actual": 14,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 27,
+              "mean_probability": 0.3812142026641961,
+              "observed_accuracy": 0.25925925925925924
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 43,
+              "mean_probability": 0.437098372698607,
+              "observed_accuracy": 0.5581395348837209
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 9,
+              "mean_probability": 0.5350202956240212,
+              "observed_accuracy": 0.8888888888888888
+            }
+          ],
+          "draw_brier": 0.15327864233782565,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 77,
+              "mean_probability": 0.26766452984412176,
+              "observed_draw_rate": 0.18181818181818182
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 2,
+              "mean_probability": 0.30508765559446555,
+              "observed_draw_rate": 0.0
+            }
+          ]
+        },
+        "J3": {
+          "n": 78,
+          "hits": 35,
+          "accuracy": 0.44871794871794873,
+          "logloss": 1.0701618089065417,
+          "brier": 0.6464544542147485,
+          "draw_actual": 18,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 24,
+              "mean_probability": 0.3777923495921383,
+              "observed_accuracy": 0.4583333333333333
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 41,
+              "mean_probability": 0.44235723351821965,
+              "observed_accuracy": 0.3902439024390244
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 13,
+              "mean_probability": 0.5425315072257756,
+              "observed_accuracy": 0.6153846153846154
+            }
+          ],
+          "draw_brier": 0.17883504555298807,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 76,
+              "mean_probability": 0.26074136519390256,
+              "observed_draw_rate": 0.23684210526315788
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 2,
+              "mean_probability": 0.3088505937710616,
+              "observed_draw_rate": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "calibrated_dc": {
+      "overall": {
+        "n": 230,
+        "hits": 101,
+        "accuracy": 0.4391304347826087,
+        "logloss": 1.0595030474869944,
+        "brier": 0.6398241691228134,
+        "draw_actual": 55,
+        "draw_picks": 0,
+        "draw_hits": 0,
+        "draw_precision": null,
+        "draw_recall": 0.0,
+        "calibration_bins": [
+          {
+            "lower": 0,
+            "upper": 0.4,
+            "n": 76,
+            "mean_probability": 0.3792006911858719,
+            "observed_accuracy": 0.27631578947368424
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 124,
+            "mean_probability": 0.44098177816098105,
+            "observed_accuracy": 0.49193548387096775
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 30,
+            "mean_probability": 0.5314981681330826,
+            "observed_accuracy": 0.6333333333333333
+          }
+        ],
+        "draw_brier": 0.18254174672076698,
+        "draw_calibration": [
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 221,
+            "mean_probability": 0.2620051100753877,
+            "observed_draw_rate": 0.248868778280543
+          },
+          {
+            "lower": 0.3,
+            "upper": 0.4,
+            "n": 9,
+            "mean_probability": 0.30940535584701123,
+            "observed_draw_rate": 0.0
+          }
+        ]
+      },
+      "by_league": {
+        "J1": {
+          "n": 73,
+          "hits": 28,
+          "accuracy": 0.3835616438356164,
+          "logloss": 1.0899638465005752,
+          "brier": 0.6621808083876664,
+          "draw_actual": 23,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 20,
+              "mean_probability": 0.3797490810381053,
+              "observed_accuracy": 0.2
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 41,
+              "mean_probability": 0.4424942172512063,
+              "observed_accuracy": 0.4634146341463415
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 12,
+              "mean_probability": 0.5314854980595157,
+              "observed_accuracy": 0.4166666666666667
+            }
+          ],
+          "draw_brier": 0.21675632805632228,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 72,
+              "mean_probability": 0.26734382682335245,
+              "observed_draw_rate": 0.3194444444444444
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 1,
+              "mean_probability": 0.3000703610537151,
+              "observed_draw_rate": 0.0
+            }
+          ]
+        },
+        "J2": {
+          "n": 79,
+          "hits": 38,
+          "accuracy": 0.4810126582278481,
+          "logloss": 1.0238397357499576,
+          "brier": 0.6142811223318703,
+          "draw_actual": 14,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 33,
+              "mean_probability": 0.37939818168613115,
+              "observed_accuracy": 0.24242424242424243
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 39,
+              "mean_probability": 0.43961909712868547,
+              "observed_accuracy": 0.6153846153846154
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 7,
+              "mean_probability": 0.5163753101766424,
+              "observed_accuracy": 0.8571428571428571
+            }
+          ],
+          "draw_brier": 0.15421699531778996,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 73,
+              "mean_probability": 0.266536557274959,
+              "observed_draw_rate": 0.1917808219178082
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 6,
+              "mean_probability": 0.30765320322371104,
+              "observed_draw_rate": 0.0
+            }
+          ]
+        },
+        "J3": {
+          "n": 78,
+          "hits": 35,
+          "accuracy": 0.44871794871794873,
+          "logloss": 1.067115397477181,
+          "brier": 0.6447711695093548,
+          "draw_actual": 18,
+          "draw_picks": 0,
+          "draw_hits": 0,
+          "draw_precision": null,
+          "draw_recall": 0.0,
+          "calibration_bins": [
+            {
+              "lower": 0,
+              "upper": 0.4,
+              "n": 23,
+              "mean_probability": 0.3784404745096449,
+              "observed_accuracy": 0.391304347826087
+            },
+            {
+              "lower": 0.4,
+              "upper": 0.5,
+              "n": 44,
+              "mean_probability": 0.44078029083280595,
+              "observed_accuracy": 0.4090909090909091
+            },
+            {
+              "lower": 0.5,
+              "upper": 0.6,
+              "n": 11,
+              "mean_probability": 0.5411356269128901,
+              "observed_accuracy": 0.7272727272727273
+            }
+          ],
+          "draw_brier": 0.17920829701999325,
+          "draw_calibration": [
+            {
+              "lower": 0.2,
+              "upper": 0.3,
+              "n": 76,
+              "mean_probability": 0.25259480413562235,
+              "observed_draw_rate": 0.23684210526315788
+            },
+            {
+              "lower": 0.3,
+              "upper": 0.4,
+              "n": 2,
+              "mean_probability": 0.3193293111135598,
+              "observed_draw_rate": 0.0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "limitations": [
+    "2025 remains an exposed historical audit, never a new candidate selection or confirmation set. Research current uses league-only H2H from 2022, unlike production's longer cup-inclusive H2H. No production promotion is automatic."
+  ],
+  "checked_at": "2026-12-21T06:24:51.842496+00:00",
+  "shadow_only": true,
+  "pending_forecasts": 260,
+  "source_id": "22e9320270db07c874dba320211e6885f0e08ba7201f12a56e16705f1e5af87c",
+  "training_cutoff": "2026-12-21",
+  "upcoming": [],
+  "status": "success"
+}
