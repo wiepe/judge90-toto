@@ -1,0 +1,23 @@
+{
+  "run_id": "507fa31a-3a35-4568-a9c8-7f7761bdb34b",
+  "events": [
+    {
+      "state": "started",
+      "trigger": "schedule",
+      "at": "2026-12-24T18:50:34.726Z"
+    },
+    {
+      "state": "results_success",
+      "attempt": 1,
+      "completed": 117,
+      "at": "2026-12-24T18:50:39.691Z"
+    },
+    {
+      "state": "idle",
+      "checked_at": "2026-12-24T18:50:42.881Z",
+      "message": "販売中の13試合totoを確認できません。前回予想を過去データとして保持します。",
+      "result_error": null,
+      "at": "2026-12-24T18:50:42.881Z"
+    }
+  ]
+}
