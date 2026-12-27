@@ -16,7 +16,7 @@
       "snapshot_id": "cb988514f0a986b22b05fb53e25face7efdc39e0622af1a15382e988ddd526c2"
     }
   ],
-  "checked_at": "2026-12-27T13:28:25.768Z",
+  "checked_at": "2026-12-27T18:37:11.371Z",
   "scope": "Verified Pages delivery before sales close and kickoff; unique fixtures, latest eligible round snapshot",
   "logloss_floor": 1e-15,
   "overall": {
@@ -7198,7 +7198,7 @@
     }
   ],
   "diagnostics": {
-    "as_of": "2026-12-27",
+    "as_of": "2026-12-28",
     "long_term": {
       "calibration": {
         "by_outcome": {
@@ -7371,19 +7371,19 @@
               {
                 "lower": 0.2,
                 "upper": 0.3,
-                "n": 29,
-                "mean_probability": 0.27474928943894467,
-                "observed_rate": 0.27586206896551724
+                "n": 25,
+                "mean_probability": 0.273720924000924,
+                "observed_rate": 0.28
               },
               {
                 "lower": 0.3,
                 "upper": 0.4,
-                "n": 10,
-                "mean_probability": 0.3041703912703913,
-                "observed_rate": 0.3
+                "n": 9,
+                "mean_probability": 0.30418932363376805,
+                "observed_rate": 0.3333333333333333
               }
             ],
-            "ece": 0.0018967825378081468
+            "ece": 0.01233155844920552
           },
           "1": {
             "bins": [
@@ -7404,16 +7404,16 @@
               {
                 "lower": 0.3,
                 "upper": 0.4,
-                "n": 16,
-                "mean_probability": 0.36114858271108274,
-                "observed_rate": 0.4375
+                "n": 14,
+                "mean_probability": 0.364406500692215,
+                "observed_rate": 0.35714285714285715
               },
               {
                 "lower": 0.4,
                 "upper": 0.5,
-                "n": 12,
-                "mean_probability": 0.4443684517851185,
-                "observed_rate": 0.5833333333333334
+                "n": 9,
+                "mean_probability": 0.44460238015793574,
+                "observed_rate": 0.5555555555555556
               },
               {
                 "lower": 0.5,
@@ -7430,7 +7430,7 @@
                 "observed_rate": 1
               }
             ],
-            "ece": 0.10878792735202987
+            "ece": 0.07217051469992646
           },
           "2": {
             "bins": [
@@ -7444,16 +7444,16 @@
               {
                 "lower": 0.2,
                 "upper": 0.3,
-                "n": 12,
-                "mean_probability": 0.2604219604219605,
-                "observed_rate": 0.25
+                "n": 10,
+                "mean_probability": 0.2590063525063525,
+                "observed_rate": 0.3
               },
               {
                 "lower": 0.3,
                 "upper": 0.4,
-                "n": 19,
-                "mean_probability": 0.33311644580065636,
-                "observed_rate": 0.21052631578947367
+                "n": 16,
+                "mean_probability": 0.33128781735031737,
+                "observed_rate": 0.25
               },
               {
                 "lower": 0.4,
@@ -7470,60 +7470,60 @@
                 "observed_rate": 1
               }
             ],
-            "ece": 0.12034091949476569
+            "ece": 0.11616357110474758
           }
         },
-        "macro_ece": 0.07700854312820123,
+        "macro_ece": 0.06688854808462652,
         "warning": "等幅10ビンの記述統計。少数例のECEだけで校正成功や改善を判定しない。"
       },
       "by_outcome": {
         "0": {
-          "actual": 11,
+          "actual": 10,
           "picks": 0,
           "hits": 0,
           "precision": null,
           "recall": 0
         },
         "1": {
-          "actual": 19,
-          "picks": 28,
-          "hits": 15,
-          "precision": 0.5357142857142857,
-          "recall": 0.7894736842105263
+          "actual": 15,
+          "picks": 24,
+          "hits": 12,
+          "precision": 0.5,
+          "recall": 0.8
         },
         "2": {
           "actual": 9,
-          "picks": 11,
+          "picks": 10,
           "hits": 3,
-          "precision": 0.2727272727272727,
+          "precision": 0.3,
           "recall": 0.3333333333333333
         }
       },
-      "n": 39,
-      "hits": 18,
-      "accuracy": 0.46153846153846156,
-      "logloss": 1.038889000389442,
-      "brier": 0.6232543924191988,
-      "draw_actual": 11,
+      "n": 34,
+      "hits": 15,
+      "accuracy": 0.4411764705882353,
+      "logloss": 1.0455846467236307,
+      "brier": 0.6278948493127825,
+      "draw_actual": 10,
       "draw_picks": 0,
       "draw_hits": 0,
       "draw_precision": null,
       "draw_recall": 0,
-      "draw_brier": 0.19894855602395536,
+      "draw_brier": 0.2037035675873991,
       "draw_calibration": [
         {
           "lower": 0.2,
           "upper": 0.3,
-          "n": 29,
-          "mean_probability": 0.27474928943894467,
-          "observed_draw_rate": 0.27586206896551724
+          "n": 25,
+          "mean_probability": 0.273720924000924,
+          "observed_draw_rate": 0.28
         },
         {
           "lower": 0.3,
           "upper": 0.4,
-          "n": 10,
-          "mean_probability": 0.3041703912703913,
-          "observed_draw_rate": 0.3
+          "n": 9,
+          "mean_probability": 0.30418932363376805,
+          "observed_draw_rate": 0.3333333333333333
         }
       ]
     },
