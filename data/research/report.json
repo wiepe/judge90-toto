@@ -1825,11 +1825,11 @@
   "limitations": [
     "2025 remains an exposed historical audit, never a new candidate selection or confirmation set. Research current uses league-only H2H from 2022, unlike production's longer cup-inclusive H2H. No production promotion is automatic."
   ],
-  "checked_at": "2026-12-21T06:24:51.842496+00:00",
+  "checked_at": "2026-12-28T07:28:04.140823+00:00",
   "shadow_only": true,
   "pending_forecasts": 260,
-  "source_id": "22e9320270db07c874dba320211e6885f0e08ba7201f12a56e16705f1e5af87c",
-  "training_cutoff": "2026-12-21",
+  "source_id": "61e0666f1874ff2fc0632fa1f9e1b0e8e2e8a510ed1ed194e5ea58021e9ca848",
+  "training_cutoff": "2026-12-28",
   "upcoming": [],
   "status": "success"
 }
