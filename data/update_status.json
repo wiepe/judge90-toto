@@ -1,6 +1,6 @@
 {
   "state": "error",
-  "checked_at": "2026-12-31T17:18:25.269Z",
+  "checked_at": "2026-12-31T20:44:34.993Z",
   "failed_step": "automatic_operation",
   "error": "HTTP 302: store.toto-dream.com",
   "previous_data_retained": true
