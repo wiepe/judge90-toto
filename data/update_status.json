@@ -1,7 +1,7 @@
 {
   "state": "error",
-  "checked_at": "2026-12-31T20:44:34.993Z",
+  "checked_at": "2026-12-31T23:40:30.769Z",
   "failed_step": "automatic_operation",
-  "error": "HTTP 302: store.toto-dream.com",
+  "error": "Unknown team: ボルシア・メンヘングラードバッ. Register a verified alias/ID before publishing.",
   "previous_data_retained": true
 }
