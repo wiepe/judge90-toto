@@ -1,0 +1,30 @@
+{
+  "run_id": "1b30498c-ce06-4429-ba59-be0c0478a9c0",
+  "events": [
+    {
+      "state": "started",
+      "trigger": "schedule",
+      "at": "2027-01-01T07:04:04.893Z"
+    },
+    {
+      "state": "results_success",
+      "attempt": 1,
+      "completed": 117,
+      "at": "2027-01-01T07:04:10.298Z"
+    },
+    {
+      "state": "attempt_error",
+      "attempt": 1,
+      "error": "Unknown team: ボルシア・メンヘングラードバッ. Register a verified alias/ID before publishing.",
+      "at": "2027-01-01T07:04:16.156Z"
+    },
+    {
+      "state": "error",
+      "checked_at": "2027-01-01T07:04:16.157Z",
+      "failed_step": "automatic_operation",
+      "error": "Unknown team: ボルシア・メンヘングラードバッ. Register a verified alias/ID before publishing.",
+      "previous_data_retained": true,
+      "at": "2027-01-01T07:04:16.157Z"
+    }
+  ]
+}
