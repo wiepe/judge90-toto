@@ -1,0 +1,34 @@
+name: Read-only overseas identity diagnosis
+on:
+  push:
+    branches: [diagnose/overseas-20270101]
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --ignore-scripts
+      - name: Inspect official current round and ordered identities without publishing
+        run: |
+          node --input-type=module <<'JS'
+          import {discover} from './scripts/operate.mjs';
+          import {fetchText} from './scripts/lib/http.mjs';
+          import {gameInfoURL} from './scripts/lib/round-support.mjs';
+          import {load} from 'cheerio';
+          const round=await discover();
+          if(!round || round.matches.length!==13)throw Error('No verified 13-match round');
+          console.log('CAPTURE_ROUND',JSON.stringify({at:new Date().toISOString(),round}));
+          for(const match of round.matches){
+            if(!match.official_game_id)continue;
+            const $=load(await fetchText(gameInfoURL(match.official_game_id)));
+            const table=$('#contents table.type1').first();
+            table.find('script,iframe').remove();
+            console.log('CAPTURE_GAME',JSON.stringify({number:match.number,id:match.official_game_id,home:match.home,away:match.away,title:table.find('thead').text().trim(),logos:table.find('tbody th img').map((_,e)=>({src:$(e).attr('src'),alt:$(e).attr('alt')})).get(),html:'<div id="contents">'+table.toString()+'</div>'}));
+          }
+          JS
