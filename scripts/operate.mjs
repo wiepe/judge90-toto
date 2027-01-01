@@ -58,8 +58,6 @@ export async function operate({root=process.cwd(),now=()=>new Date(),discoverRou
         const status={state:'idle',reason:'official_game_data_unavailable',checked_at:now().toISOString(),target_round_id:round.round_id,target_sales_close_at:round.sales_close_at,previous_data_retained:true,result_error:null,unavailable_matches:round.matches.map(({number,home,away,match_date})=>({number,home,away,match_date})),message:`第${round.round_id}回の13試合は確認できましたが、公式ページに対戦チームデータ・試合IDが提供されていないため、現行モデルでは予測できません。表示中は前回の保存予測です。購入候補は停止し、結果照合と次回開催回の定期確認を継続します。`};
         saveJSON(join(root,'data/update_status.json'),status);record(status);return status;
       }
-      const publication=publicationWindow(round,now());
-      if(!publication.on_time)throw new Error('Sales close is less than 30 minutes away; retaining last forecast');
       // Real discovery always supplies 13 parsed games; minimal injected test
       // doubles may omit matches. Never use stale fixtures for classification.
       let overseas;
@@ -67,10 +65,13 @@ export async function operate({root=process.cwd(),now=()=>new Date(),discoverRou
         const support=await checkSupport(round,verifiedFixtures ?? {leagues:[]},{now:now()});
         overseas=support.overseas;
         if(!support.supported){
+          if(resultError)throw new Error('Result reconciliation failed: '+resultError);
           const status={state:'idle',reason:'unsupported_competition',checked_at:now().toISOString(),target_round_id:round.round_id,target_sales_close_at:round.sales_close_at,unsupported_matches:support.unsupported,previous_data_retained:true,result_error:null,message:`第${round.round_id}回は未対応の${[...new Set(support.unsupported.map(m=>m.label))].join("・")}を${support.unsupported.length}試合含むため、予測・購入候補を作成していません。表示中は前回の保存予測です。結果照合と定期確認は継続します。`};
           saveJSON(join(root,'data/update_status.json'),status);record(status);return status;
         }
       }
+      const publication=publicationWindow(round,now());
+      if(!publication.on_time)throw new Error('Sales close is less than 30 minutes away; retaining last forecast');
       // Domestic updates re-fetch the round. Overseas games already have verified official pages.
       const old=process.env.JUDGE90_ROUND;process.env.JUDGE90_ROUND=round.round_id;
       let status;try{status=await updateRun({root,now,overseas:overseas && {round,records:overseas}});}finally{if(old===undefined)delete process.env.JUDGE90_ROUND;else process.env.JUDGE90_ROUND=old;}

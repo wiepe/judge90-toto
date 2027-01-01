@@ -34,7 +34,7 @@ export async function inspectRoundSupport(round,fixtures,{fetcher=fetchText,now=
     try{matchFixture(match,fixtures);}
     catch(e){
       if (/^Unknown team:/.test(e.message)) {
-        unsupported.push(await inspectOverseas(match, fetcher, e, now));
+        unsupported.push(await inspectOverseas(match, fetcher, now));
         continue;
       }
       // Ambiguous matches, completed games and registry errors need a fix.
@@ -44,7 +44,10 @@ export async function inspectRoundSupport(round,fixtures,{fetcher=fetchText,now=
   }
   if(unsupported.length===13 && unsupported.every(m=>m.season))
     return {supported:true,unsupported:[],overseas:unsupported};
-  return {supported:unsupported.length===0,unsupported:unsupported.map(({season,...m})=>m)};
+  const unavailable=unsupported.filter(m=>!m.season);
+  // Mixed domestic/overseas model bundles are still unsupported; do not return
+  // an empty reason list just because every overseas row has season data.
+  return {supported:unsupported.length===0,unsupported:(unavailable.length?unavailable:unsupported).map(({season,...m})=>m)};
 }
 
 // Public toto 1682 fixture list and its per-game data pages, checked 2026-12-13 JST.
@@ -53,8 +56,8 @@ export async function inspectRoundSupport(round,fixtures,{fetcher=fetchText,now=
 // team image IDs instead. Never register these aliases as J.League team IDs.
 const teams = new Map();
 function register(competition, rows) {
-  for (const [id, short, full] of rows) {
-    for (const name of [short, full]) {
+  for (const [id, ...names] of rows) {
+    for (const name of names) {
       const key = name.normalize('NFKC');
       if (teams.has(key) && teams.get(key).id !== id) throw new Error('Ambiguous overseas team alias: '+name);
       teams.set(key, {id, competition});
@@ -69,7 +72,8 @@ register('独1', [
   ['056','ｼｬﾙｹ','シャルケ０４'], ['064','ﾒﾝﾍﾝ','ボルシア・メンヘングラードバッ'],
   ['048','ｱｳｸﾞｽ','ＦＣアウグスブルク'], ['153','ﾊﾟｰﾀﾞｰ','ＳＣパーダーボルン'],
   ['488','ｴﾙﾌｪｱ','エルフェアスベルク'], ['060','ﾊﾝﾌﾞﾙｶ','ハンブルガー'],
-  ['206','ﾗｲﾌﾟﾂｨ','ＲＢライプツィヒ'], ['063','ﾄﾞﾙﾄ','ボルシア・ドルトムント']
+  ['206','ﾗｲﾌﾟﾂｨ','ＲＢライプツィヒ'], ['063','ﾄﾞﾙﾄ','ボルシア・ドルトムント'],
+  ['057','バイエルン・ミュンヘン']
 ]);
 register('英1', [
   ['098','ﾌﾞﾗｲﾄﾝ','ブライトンアンドホーヴアルビオ'], ['086','ｲﾌﾟｽ','イプスウィッチ・タウン'],
@@ -79,21 +83,35 @@ register('英1', [
   ['085','ﾎﾞﾝﾏｳｽ','ＡＦＣボーンマウス'], ['302','ｺｳﾞｪﾝﾄ','コヴェントリー・シティ']
 ]);
 
+// Verified via round 1688 and ordered official game logos on 2027-01-01.
+// These cup participants are identities only: no league membership is inferred.
+register(null, [
+  ['101','ボルトン・ワンダラーズ'], ['096','バーンリーＦＣ'],
+  ['071','クリスタル・パレス'], ['093','ノッティンガム・フォレスト'],
+  ['066','アストン・ヴィラ'], ['160','ブリストル・シティー'],
+  ['073','サンダーランド'], ['102','ミドルスブラ']
+]);
+
 export function knownOverseasRound(round) {
   return round.matches?.length===13 && round.matches.every(m=>
     [m.home,m.away].every(name=>teams.has(name.normalize('NFKC'))));
 }
 
-async function inspectOverseas(match, fetcher, originalError, now) {
+async function inspectOverseas(match, fetcher, now) {
   const [home, away] = [match.home, match.away].map(n => teams.get(n.normalize('NFKC')));
-  if (!home || !away || home.id === away.id || home.competition !== away.competition) throw originalError;
+  if(!home||!away){
+    const missing=[!home?match.home:null,!away?match.away:null].filter(Boolean);
+    throw new Error('Unknown team: '+missing.join(' / ')+' (official match '+match.number+', game '+match.official_game_id+'). Register a verified alias/ID before publishing.');
+  }
+  if(home.id===away.id)throw new Error('Overseas team identity mismatch');
   const source_url = gameInfoURL(match.official_game_id);
   const $ = load(await fetcher(source_url));
   const table = $('#contents table.type1').first();
   const heading = table.children('thead').find('th');
   const title = heading.text().replace(/\s+/g, ' ').trim();
-  const parts = /^(独1|英1) - 第\d+節 (\d{4})年(\d{1,2})月(\d{1,2})日 /.exec(title);
-  if (heading.length !== 1 || !parts || parts[1] !== home.competition ||
+  const parts = /^(独1|英1) - 第\d+節 (\d{4})年(\d{1,2})月(\d{1,2})日 /.exec(title)
+    || /^(FA杯) - (\d{4})年(\d{1,2})月(\d{1,2})日 /.exec(title);
+  if (heading.length !== 1 || !parts || (parts[1]!=='FA杯' && (parts[1]!==home.competition || parts[1]!==away.competition)) ||
       [parts[2],parts[3].padStart(2,'0'),parts[4].padStart(2,'0')].join('-') !== match.match_date) {
     throw new Error('Overseas competition or game date mismatch');
   }
@@ -102,6 +120,9 @@ async function inspectOverseas(match, fetcher, originalError, now) {
   if (images.length !== 2 || expected.some((src,i) => images.eq(i).attr('src') !== src)) {
     throw new Error('Overseas team identity mismatch');
   }
+  if(parts[1]==='FA杯')return {number:match.number,home:match.home,away:match.away,
+    match_date:match.match_date,official_game_id:match.official_game_id,
+    competition:'overseas_cup',label:'FAカップ',source_url};
   return {number:match.number, home:match.home, away:match.away, match_date:match.match_date,
     official_game_id:match.official_game_id, competition:'overseas_league',season:seasonData($,table,title,match,home,away,now),
     label:parts[1] === '独1' ? 'ドイツ1部' : 'イングランド1部', source_url};
